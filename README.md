@@ -19,7 +19,7 @@ python --version
 python -c "import sys; print(sys.executable)"
 ```
 
-Dự án đã chạy thành công với Python 3.11.16 trong `ml_env` trên máy hiện tại. Chương trình chỉ dùng thư viện chuẩn, chưa cần cài thêm gói.
+Dự án đã chạy thành công với Python 3.11.16 trong `ml_env` trên máy hiện tại. Các phần đọc/kiểm tra dữ liệu dùng thư viện chuẩn; bài tập TF-IDF tuần 2 dùng thêm `scikit-learn` trong `requirements.txt`.
 
 Khi chuyển sang máy khác chưa có `ml_env`, sau khi cài Conda có thể tạo môi trường cho phần chương trình hiện tại bằng:
 
@@ -82,7 +82,7 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
-Tự hoàn thành `filter_approved_rules(records)` theo [bài tập đọc dữ liệu](docs/DATA_LOADING_EXERCISE.md), rồi gửi code để được góp ý trước khi nối vào `app.py`. Trạng thái duyệt dữ liệu được hướng dẫn tại [docs/LAW11_REVIEW.md](docs/LAW11_REVIEW.md). Xem nhật ký tại `docs/PROGRESS.md`.
+Tuần 2, buổi 2: tự triển khai các TODO trong `src/tfidf_search.py` theo [bài tập TF-IDF](docs/TFIDF_EXERCISE.md). Danh sách `prepared_rules` của buổi 1 được dùng lại; khi người dùng báo hoàn thành mới kiểm tra truy vấn và góp ý lỗi để người dùng tự sửa. Xem nhật ký tại `docs/PROGRESS.md`.
 
 ## Buổi 2: kiểm tra dữ liệu JSON
 
@@ -130,7 +130,7 @@ Xem [docs/LAW11_REVIEW.md](docs/LAW11_REVIEW.md) để hiểu cách chia đoạn
 
 ## Bài tập đọc dữ liệu bằng Python
 
-Đã tạo `src/data_loader.py`: `load_rules(path)` đọc JSON bằng UTF-8 và trả về danh sách từ điển; `filter_approved_rules(records)` còn TODO để bạn tự viết bằng vòng lặp `for`. Phần đọc chưa lọc theo trạng thái và chưa nối vào `app.py`.
+Trong `src/data_loader.py`, `load_rules(path)` đọc JSON bằng UTF-8 và trả về danh sách từ điển; `filter_approved_rules(records)` hiện đã hoàn thành vòng lặp lọc mục `approved`. `app.py` đã gọi hai hàm để liệt kê mục đã duyệt. Lệnh chạy riêng `data_loader.py` dưới đây chỉ đọc dữ liệu, chưa gọi hàm lọc.
 
 ```powershell
 conda activate ml_env
@@ -138,4 +138,33 @@ python src/data_loader.py data/processed/rules.json
 python -m unittest discover -s tests -p test_data_loader.py -v
 ```
 
-Đọc giải thích dữ liệu đầu vào, ví dụ nhỏ, kết quả mong đợi và các lệnh thử JSON lỗi tại [docs/DATA_LOADING_EXERCISE.md](docs/DATA_LOADING_EXERCISE.md). Sau khi bạn gửi hàm đã viết, mới góp ý và tích hợp phần liệt kê mã, tiêu đề, nguồn của các mục đã duyệt vào ứng dụng.
+Đọc lại bài học ban đầu, ví dụ nhỏ và các lệnh thử JSON lỗi tại [docs/DATA_LOADING_EXERCISE.md](docs/DATA_LOADING_EXERCISE.md). Tài liệu đó mô tả bài tập ở thời điểm tạo khung; mã hiện tại và tiến độ ghi nhận phần đã hoàn thành.
+
+## Tuần 2, buổi 1: chuẩn bị văn bản
+
+Làm theo [docs/TEXT_PREPARATION_EXERCISE.md](docs/TEXT_PREPARATION_EXERCISE.md): xem luồng đọc/lọc, đầu vào thật, kết quả ghép mong đợi và cách đối chiếu. Phần một mục người dùng viết đã chạy đúng; tài liệu có mẫu vòng lặp để tự áp dụng cho toàn bộ mục. Chưa triển khai TF-IDF.
+
+```powershell
+conda activate ml_env
+python abc.py
+```
+
+`abc.py` là tệp thực hành hiện có; lệnh chạy nội dung bạn đã lưu trong tệp. Khi bắt đầu buổi này, tệp đang dùng một mẫu minh họa; bài tập hướng dẫn thay đầu vào bằng một mục đã duyệt từ dữ liệu thật.
+
+## Tuần 2, buổi 2: khung tìm kiếm TF-IDF
+
+Đọc [docs/TFIDF_EXERCISE.md](docs/TFIDF_EXERCISE.md). `src/text_preparation.py` dùng lại vòng lặp chuẩn bị văn bản; `src/tfidf_search.py` có TODO tạo ma trận, tính điểm câu hỏi và xếp hạng; `tfidf_demo.py` dùng để chạy sau khi hoàn thành. `app.py` hiện chưa tích hợp tìm kiếm.
+
+```powershell
+conda activate ml_env
+python -m pip install -r requirements.txt
+python -c "import sklearn; print(sklearn.__version__)"
+```
+
+Sau khi tự viết các TODO:
+
+```powershell
+python tfidf_demo.py "Nhận bóng trực tiếp từ ném biên có bị việt vị không?"
+```
+
+Khung còn TODO sẽ báo chưa hoàn thành; chưa thể coi đó là kết quả kiểm tra tìm kiếm.

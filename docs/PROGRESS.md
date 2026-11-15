@@ -1,5 +1,72 @@
 # Tiến độ dự án
 
+## 15/11/2026 — Tuần 2, buổi 2: tạo khung TF-IDF để tự triển khai
+
+### Đã làm
+
+- Đọc AGENTS, README, tiến độ, bài chuẩn bị văn bản và mã hiện có. `abc.py` hiện đã có vòng lặp chuẩn bị toàn bộ mục đã duyệt, giữ `search_text` cùng `id`, `section`, `source_url`, `edition`.
+- Tạo `src/text_preparation.py` để tái sử dụng đúng vòng lặp chuẩn bị văn bản đó trong một hàm; giữ nguyên `abc.py`, `app.py`, hàm đọc/lọc và dữ liệu luật.
+- Tạo `src/tfidf_search.py` với `build_search_index`, `search_rules`, `rank_results`; các phần fit/transform/cosine/lọc/xếp hạng/gắn nguồn đều là TODO, có đầu vào, đầu ra và gợi ý. TODO chưa được giải hộ.
+- Tạo `tfidf_demo.py`, `requirements.txt` và `docs/TFIDF_EXERCISE.md`; cập nhật README với cách chạy, lý do fit/transform khác nhau, ví dụ điểm A–D và tiêu chí kiểm tra sau khi người dùng báo hoàn thành.
+
+### Kiểm tra thực tế trong Conda `ml_env`
+
+- Python được dùng: `C:\Users\Lenovo\miniconda3\envs\ml_env\python.exe`.
+- Lần đầu `import sklearn` báo `ModuleNotFoundError`. Đã cài bằng `python -m pip install -r requirements.txt` với quyền được cấp để ghi vào môi trường Conda ngoài workspace: thành công, scikit-learn **1.9.1**. Ghi cố định phiên bản này trong `requirements.txt`.
+- Các phụ thuộc được cài cùng: scipy 1.17.1, joblib 1.6.0, threadpoolctl 3.8.0, narwhals 2.28.0, cloudpickle 3.1.2; numpy 2.4.6 đã có. `python -m pip check`: `No broken requirements found`.
+- Import `TfidfVectorizer` và `cosine_similarity`: thành công. Kiểm tra cú pháp ba tệp Python mới bằng `ast.parse`: đạt.
+- Chạy bài chuẩn bị văn bản hiện có trong `abc.py` và so với `prepare_rules()` mới: hai danh sách bằng nhau, **4 mục**, đúng thứ tự, văn bản và metadata; đầu vào rỗng cho `[]`.
+- `python tfidf_demo.py --help`: hiển thị câu hỏi và tham số đường dẫn, mã thoát `0`.
+- Chạy demo với chuỗi đánh dấu kiểm tra khung: dừng đúng ở TODO 1, thông báo chưa hoàn thành và mã thoát `2`. Gọi từng hàm khung xác nhận cả TODO 1, 2, 3 đều báo `NotImplementedError`. Đây chỉ là kiểm tra khung chưa triển khai, không phải kiểm tra chất lượng tìm kiếm.
+- Kiểm tra liên kết tệp cục bộ trong README và bài tập: tất cả tồn tại.
+- Đã đối chiếu API với tài liệu chính thức của scikit-learn cho `TfidfVectorizer` và `cosine_similarity`. Ví dụ điểm A–D là dữ liệu minh họa của đề bài, không phải điểm đo trên luật.
+
+### Phần chưa triển khai/kiểm tra
+
+- Chưa có thuật toán TF-IDF hoặc xếp hạng do người dùng viết. Chưa chạy kiểm thử tìm kiếm với câu hỏi việt vị, câu rỗng hoặc toàn từ ngoài từ vựng; không ghi các trường hợp này là đã đạt.
+- Khi người dùng báo hoàn thành: đọc code, đối chiếu TODO và chạy các trường hợp nêu trong bài tập. Nếu lỗi, báo vị trí/nguyên nhân để người dùng tự sửa trước; không tự ghi đè lời giải.
+
+## 13/11/2026 — Góp ý code ghép một mục và hướng dẫn vòng lặp
+
+### Đã hoàn thành và kiểm tra
+
+- Đọc lại hướng dẫn, README, tiến độ, bài học, `abc.py` và hàm đọc/lọc trước khi góp ý. Code người dùng gửi khớp bản đã lưu trong `abc.py`.
+- Chạy bản `abc.py` bằng `runpy.run_path` trong Conda `ml_env`, thu đầu ra và đối chiếu với JSON: đúng mục `law11-003`, khoản 11.3, trạng thái `approved`; `title`, `explanation` và toàn bộ `search_text` khớp dữ liệu gốc. Dòng in đúng ID + ` | ` + chuỗi ghép; kiểm tra đạt, mã thoát `0`.
+- Xác nhận bước tự ghép một mục thật đã hoàn thành. Cách dùng `title + ". " + explanation` đúng, giữ nguyên tiếng Việt, điều kiện và xuống dòng trong phần diễn giải.
+- Bổ sung mẫu vòng lặp vào phần 3 của `docs/TEXT_PREPARATION_EXERCISE.md`: mỗi lượt tạo một dict giữ `id`, `section`, `source_url`, `edition`, `search_text`, rồi thêm vào `prepared_rules`. Cập nhật bước tiếp theo trong README.
+- Chạy chính khối code mẫu vòng lặp trong tài liệu trên dữ liệu hiện có: tạo đủ **4 kết quả**, thứ tự và nội dung khớp các mục approved; metadata khớp cùng mục nguồn; mỗi kết quả là một dict riêng và đầu vào không bị sửa.
+- Chạy khối mẫu với danh sách approved rỗng: trả danh sách kết quả `[]`, không lỗi. Các kiểm tra đạt, mã thoát `0`.
+
+### Phạm vi và bước tiếp theo
+
+- Giữ nguyên `abc.py`, các hàm đọc/lọc, `app.py` và JSON dữ liệu. Vòng lặp mới được cung cấp và kiểm tra trong tài liệu hướng dẫn, chưa thay vào bài thực hành của người dùng.
+- Người dùng thay phần chọn một mục và in trong `abc.py` bằng vòng lặp đã được giải thích, chạy lại `python abc.py` rồi gửi code/kết quả để đối chiếu.
+- Sau khi bài thực hành xử lý toàn bộ mục chạy đúng, mới ghi nhận hoàn tất phần chuẩn bị dữ liệu của buổi này. Chưa triển khai TF-IDF hoặc tìm kiếm.
+
+## 13/11/2026 — Tuần 2, buổi 1: đọc/lọc dữ liệu và bài tập ghép một mục
+
+### Đã làm và kiểm tra
+
+- Đọc AGENTS, README, tiến độ và mã hiện có trong `src/data_loader.py`, `app.py`, `abc.py`. Mã hiện tại đã hoàn thành `filter_approved_rules` bằng vòng lặp và `return`; `app.py` đã có lời gọi đọc/lọc và liệt kê mục đã duyệt. Nhật ký TODO ngày 12/11 là trạng thái cũ, không còn phản ánh phần triển khai hiện tại.
+- Chạy `python abc.py` trong Conda `ml_env`: in `demo-11.1 | Vị trí việt vị. Khoản này mô tả cách xác định vị trí việt vị.`, mã thoát `0`. Đoạn ghép mẫu minh họa `title + ". " + explanation` của người dùng hoạt động đúng.
+- Gọi `load_rules('data/processed/rules.json')` và kiểm tra bằng `validate_data`: **4 mục**, không có lỗi cấu trúc. Gọi `filter_approved_rules`: **4 mục đã duyệt**, đủ ID `law11-001` đến `law11-004`. Đây là trạng thái bản lưu hiện tại, thay cho lần kiểm tra trước còn một mục draft.
+- Chọn mẫu thật `law11-003`, khoản 11.3, phiên bản 2026/27; lấy `id`, `title`, `explanation_vi` và nguồn `https://www.theifab.com/laws/latest/offside/#no-offence`.
+- Tạo kết quả tham chiếu cho một mục bằng tiêu đề + dấu phân cách `". "` + diễn giải. Kiểm tra phần đầu khớp tiêu đề và phần còn lại khớp nguyên chuỗi diễn giải, kể cả điều kiện và xuống dòng. Đây là kết quả mong đợi của bài tập, chưa phải code ghép mẫu thật do người dùng gửi lại.
+- Tạo `docs/TEXT_PREPARATION_EXERCISE.md`: giải thích list/dict và luồng đọc/lọc, đầu vào/kết quả mong đợi, gợi ý ghép một mục, định hướng giữ metadata cho vòng lặp sau đó và cách đối chiếu với JSON. Cập nhật README theo mã hiện có và lệnh chạy bài thực hành.
+- Kiểm tra lại tài liệu bằng Python: khối JSON đầu vào khớp đúng ba trường của `law11-003`; khối kết quả tham chiếu khớp chuỗi ghép từ dữ liệu thật; các liên kết tệp cục bộ trong README/bài học đều tồn tại. Tất cả đạt.
+
+### Giới hạn và phần đang chờ người dùng
+
+- Giữ nguyên `abc.py`, `src/data_loader.py`, `app.py` và `rules.json`; không ghi đè bài thực hành của người dùng.
+- Chưa có code ghép mẫu thật được gửi lại trong buổi này, chưa triển khai/kiểm tra việc tạo danh sách `search_text` cho toàn bộ mục. Không đánh dấu toàn bộ buổi 1 đã hoàn thành.
+- Chưa triển khai TF-IDF, tìm kiếm hoặc tích hợp AI. Việc chuẩn bị chuỗi không thay đổi nội dung luật đã duyệt.
+
+### Bước tiếp theo
+
+1. Người dùng tự lấy mục thật và viết đoạn ghép `search_text` cho một mục, gửi code để được góp ý.
+2. Khi phần một mục chạy đúng, dùng `for` xử lý `approved_rules`; mỗi kết quả là một dict giữ `search_text` cùng `id`, `section`, `source_url`, `edition` của chính mục đó.
+3. Chạy trên dữ liệu thật, đối chiếu một kết quả và metadata với cùng mục trong JSON, cập nhật tiến độ theo kết quả thực tế. TF-IDF dành cho buổi sau.
+
 ## 12/11/2026 — Hoàn tất TODO 3 trong hàm lọc
 
 - Phần kiểm tra `review_status == "approved"` và `results.append(record)` đã có trong mã; giữ nguyên và xóa chú thích TODO 3 đã hoàn thành.
