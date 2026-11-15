@@ -4,7 +4,7 @@ Dự án Project 1 cá nhân tại HUST, dự kiến thực hiện trong 8 tuầ
 
 ## Trạng thái hiện tại
 
-Đã khởi tạo chương trình dòng lệnh, bộ kiểm tra JSON, bản nguồn IFAB và dữ liệu Điều 11 ở bước 4. `data/processed/rules.json` có 4 mục diễn giải tiếng Việt; trạng thái duyệt hiện tại được ghi trong trường `review_status` của từng mục. Xem lịch sử kiểm tra và duyệt trong `docs/PROGRESS.md`. Chương trình **chưa trả lời câu hỏi về luật**, chưa có giao diện đồ họa, tìm kiếm hay tích hợp AI.
+Ứng dụng dòng lệnh đã tra cứu Điều 11 bằng TF-IDF, hiển thị số khoản, nội dung và URL nguồn từ các mục đã duyệt. `data/processed/rules.json` có 4 mục diễn giải tiếng Việt; trạng thái duyệt hiện tại được ghi trong trường `review_status` của từng mục. Buổi 4 tuần 2 có khung đánh giá Hit@3 để người dùng tự triển khai. Xem lịch sử kiểm tra và duyệt trong `docs/PROGRESS.md`.
 
 Phạm vi dự án: giải thích bằng tiếng Việt Điều 11–14 của luật bóng đá 11 người. Bộ dữ liệu đầu tiên chỉ gồm Điều 11 về việt vị; nguồn IFAB đã lưu là phiên bản **2026/27**, thu thập ngày **11/11/2026**. Xem mục tiêu và quy ước dữ liệu tại [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md).
 
@@ -38,9 +38,9 @@ Sau khi kích hoạt `ml_env`, chạy:
 python app.py
 ```
 
-Nhập `thoat`, `thoát`, `exit`, `quit` hoặc `q` rồi nhấn Enter để thoát. Cũng có thể nhấn `Ctrl+C`. Trong Windows, kết thúc đầu vào bằng `Ctrl+Z` rồi Enter cũng sẽ thoát.
+Ở menu, chọn `1` để Tra cứu luật. Nhập câu hỏi rồi nhấn Enter, tiếp tục nhập câu tiếp theo sau khi xem kết quả. Nhập `0` trong màn hình tra cứu để về menu, rồi nhập `0` ở menu để thoát.
 
-Nếu nhập câu hỏi, chương trình chỉ thông báo tính năng trả lời chưa được triển khai. Đây là hành vi dự kiến của bản khởi tạo, không phải câu trả lời về luật.
+Ở menu cũng có thể dùng `thoat`, `thoát`, `exit`, `quit`, `q` hoặc nhấn `Ctrl+C` để thoát. Câu chỉ có khoảng trắng trong màn hình tra cứu sẽ yêu cầu nhập lại; câu có danh sách kết quả rỗng sẽ hiện thông báo để hỏi lại.
 
 ## Kiểm tra nhanh
 
@@ -82,7 +82,7 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
-Tuần 2, buổi 2: tự triển khai các TODO trong `src/tfidf_search.py` theo [bài tập TF-IDF](docs/TFIDF_EXERCISE.md). Danh sách `prepared_rules` của buổi 1 được dùng lại; khi người dùng báo hoàn thành mới kiểm tra truy vấn và góp ý lỗi để người dùng tự sửa. Xem nhật ký tại `docs/PROGRESS.md`.
+Tuần 2, buổi 4: điền và xác nhận khoản kỳ vọng trong [bảng câu hỏi đánh giá](docs/RETRIEVAL_EVALUATION.md), tự viết hai TODO trong `evaluate_retrieval.py`, rồi gửi code để được góp ý trước khi đo bộ câu hỏi đã xác nhận. Xem nhật ký tại `docs/PROGRESS.md`.
 
 ## Buổi 2: kiểm tra dữ liệu JSON
 
@@ -153,7 +153,7 @@ python abc.py
 
 ## Tuần 2, buổi 2: khung tìm kiếm TF-IDF
 
-Đọc [docs/TFIDF_EXERCISE.md](docs/TFIDF_EXERCISE.md). `src/text_preparation.py` dùng lại vòng lặp chuẩn bị văn bản; `src/tfidf_search.py` có TODO tạo ma trận, tính điểm câu hỏi và xếp hạng; `tfidf_demo.py` dùng để chạy sau khi hoàn thành. `app.py` hiện chưa tích hợp tìm kiếm.
+Đọc lại [docs/TFIDF_EXERCISE.md](docs/TFIDF_EXERCISE.md). `src/text_preparation.py` dùng lại vòng lặp chuẩn bị văn bản; các hàm tạo ma trận, tính điểm và xếp hạng trong `src/tfidf_search.py` đã được triển khai. `tfidf_demo.py` chạy một câu hỏi từ dòng lệnh; `app.py` gọi bộ tìm kiếm qua menu Tra cứu luật.
 
 ```powershell
 conda activate ml_env
@@ -168,3 +168,18 @@ python tfidf_demo.py "Nhận bóng trực tiếp từ ném biên có bị việt
 ```
 
 Khung còn TODO sẽ báo chưa hoàn thành; chưa thể coi đó là kết quả kiểm tra tìm kiếm.
+
+## Tuần 2, buổi 4: đánh giá Hit@3
+
+[docs/RETRIEVAL_EVALUATION.md](docs/RETRIEVAL_EVALUATION.md) chứa bảng 15 câu hỏi và khoản kỳ vọng được đối chiếu từ dữ liệu đã duyệt trước khi chạy. Chương trình đọc trực tiếp bảng này. Hai hàm kiểm tra top 3 và tổng hợp Hit@3 trong `evaluate_retrieval.py` đã được triển khai và kiểm tra.
+
+Khi các nhãn đã được xác nhận và hai TODO đã hoàn thành, dùng các lệnh dưới đây để đánh giá bộ câu hỏi.
+
+```powershell
+conda activate ml_env
+python evaluate_retrieval.py
+```
+
+Kết quả thực tế sẽ được lưu trong `docs/results/`, gồm khoản kỳ vọng, khoản đứng đầu, top 3 kèm điểm/nguồn và đạt hay chưa đạt cho từng câu. Nhật ký tiến độ ghi riêng các phần đã kiểm tra và phần đang chờ người dùng.
+
+Lần chạy ngày 15/11/2026 đạt **Hit@3 = 15/15 = 100%**. Khoản kỳ vọng đứng đầu ở **14/15 câu**; Q14 có khoản 11.2 đứng thứ hai. [Báo cáo và phân tích Q14](docs/results/law11_hit_at_3_20261115_175822_191323.md).

@@ -1,5 +1,91 @@
 # Tiến độ dự án
 
+## 15/11/2026 — Hoàn thành đánh giá thực tế buổi 4, tuần 2
+
+- Người dùng đã chạy `evaluate_retrieval.py` và cung cấp báo cáo `docs/results/law11_hit_at_3_20261115_175822_191323.md`, thời điểm 17:58:22 UTC+07:00, Hit@3 = 15/15 = 100%.
+- Đọc báo cáo và mã đánh giá đã lưu, kiểm tra mã băm của bảng câu hỏi và `rules.json` đều khớp thông tin trong báo cáo. Chạy lại các hàm đánh giá trong Conda `ml_env` để đối chiếu từng dòng, giữ bảng của lần chạy người dùng làm mốc.
+- Cả 15 câu khớp câu hỏi/nhãn, khoản đứng đầu, thứ tự top 3, điểm làm tròn sáu chữ số và URL nguồn. Hàm đánh giá cũng kiểm tra nội dung/phiên bản với cùng mục nguồn. Tổng hợp đạt 15/15, mã thoát 0.
+- Đếm vị trí khoản kỳ vọng cho thấy 14 câu đứng đầu và 1 câu đứng thứ hai, tương ứng Hit@1 khoảng 93.33%. Q14 kỳ vọng khoản 11.2, thực tế xếp 11.4 (0.292418), 11.2 (0.243136), 11.3 (0.232266).
+- Phân tích Q14 bằng tích thành phần các vector đã chuẩn hóa l2. Với token `tiếp`, đóng góp cho 11.4 khoảng 0.047754 và cho 11.2 khoảng 0.011569. Token `đội` lần lượt khoảng 0.030358 và 0.011767. Cấu hình unigram ghi nhận các token chung trong “tiếp theo”/“tiếp xúc” và các ngữ cảnh khác, góp phần làm thứ hạng 11.4 cao hơn.
+- Bổ sung phần đối chiếu, chỉ số đứng đầu và phân tích Q14 vào cuối báo cáo thực tế, cập nhật README với kết quả. Phần bảng kết quả gốc và mã nguồn tìm kiếm vẫn là mốc của lần đo này.
+- Buổi 4 đã có bộ câu hỏi gán nhãn, code đánh giá qua kiểm tra ba trường hợp, bảng kết quả chạy thật và một trường hợp thứ hạng chưa tốt để phân tích. Bước tiếp theo là dùng kết quả này làm mốc khi học và đo một cải tiến ở buổi sau.
+
+## 15/11/2026 — Điền khoản kỳ vọng theo yêu cầu người dùng
+
+- Đọc lại hướng dẫn, README, tiến độ, bảng câu hỏi và dữ liệu Điều 11 đã duyệt. Theo yêu cầu điền giúp, đã gán đủ 15 khoản kỳ vọng bằng cách đối chiếu nội dung `original_text` và `explanation_vi`.
+- Q01, Q06, Q07 thuộc 11.1. Q02, Q03, Q08, Q09, Q14 thuộc 11.2. Q05, Q11, Q12, Q13 thuộc 11.3. Q04, Q10, Q15 thuộc 11.4.
+- Bổ sung căn cứ đối chiếu cho từng nhóm nhãn vào `docs/RETRIEVAL_EVALUATION.md`, ghi rõ nhãn do trợ lý điền theo yêu cầu và đang chờ người dùng xem lại, xác nhận.
+- Kiểm tra bằng `load_questions()` trong Conda `ml_env` cho đúng 15 mã duy nhất, đủ 15 ô nhãn và mọi khoản đều có trong dữ liệu đã duyệt. Kiểm tra đạt, mã thoát 0.
+- Bước tiếp theo là người dùng xác nhận bộ nhãn, sau đó chạy đánh giá, lưu bảng kết quả thực tế và phân tích câu tìm chưa tốt theo kế hoạch buổi 4.
+
+## 15/11/2026 — Kiểm tra hai TODO đánh giá người dùng đã viết
+
+- Đọc lại hướng dẫn, README, tiến độ và bản `evaluate_retrieval.py` đã lưu. `has_expected_section()` và `summarize_hits()` đã có phần triển khai do người dùng viết.
+- Chạy trực tiếp hai hàm bằng Python trong Conda `ml_env` trên ba đầu vào mô phỏng đã thống nhất. Khoản đúng đứng đầu trả `True`, đứng thứ hai trả `True`, danh sách kết quả rỗng trả `False`; kiểu trả về đều là bool.
+- Đưa ba dòng đó vào `summarize_hits()`, kết quả `total = 3`, `hits = 2`, `hit_at_3 = 0.6666666666666666`. Đây là phép kiểm tra code với ba đầu vào mô phỏng.
+- Kiểm tra `summarize_hits([])` cho `total = 0`, `hits = 0`, `hit_at_3 = 0.0`, xử lý được trường hợp danh sách rỗng. Tất cả kiểm tra đạt, mã thoát 0.
+- Bản bảng câu hỏi trên đĩa hiện có 0/15 ô khoản kỳ vọng được điền. Bước tiếp theo là người dùng điền, đối chiếu và xác nhận các nhãn, sau đó chạy bộ câu hỏi để lưu kết quả thực tế và phân tích một câu tìm chưa tốt.
+
+## 15/11/2026 — Tuần 2, buổi 4: bảng câu hỏi và khung đánh giá Hit@3
+
+### Đã đọc và kiểm tra lại buổi 3
+
+- Đọc AGENTS, README, tiến độ, PROJECT_BRIEF, các hàm đọc/lọc, chuẩn bị văn bản, TF-IDF và mã ứng dụng hiện có. Đọc toàn bộ diễn giải của 4 mục Điều 11 đã duyệt phiên bản 2026/27 để soạn câu hỏi.
+- Code người dùng trong `lookup_law()` và `display_search_results()` đã có đủ xử lý đầu vào và hiển thị. Chạy kiểm tra luồng `app.main()` với chọn Tra cứu luật, hai câu hợp lệ liên tiếp, chỉ khoảng trắng, câu `zzzxqvplm qqqjkvbn`, `0` về menu và `0` thoát.
+- Kết quả kiểm tra ứng dụng đạt, mã thoát 0. Hàm tìm kiếm chỉ nhận đúng hai câu hợp lệ và câu ngoài từ vựng; câu trắng yêu cầu nhập lại; câu ngoài từ vựng hiện thông báo hỏi lại. Các đoạn số khoản/nội dung/URL trên màn hình khớp các dict tìm kiếm, bộ tìm kiếm được khởi tạo một lần.
+- Cập nhật README với cách dùng menu ứng dụng đã chạy thành công và bước tiếp theo của buổi 4.
+
+### Khung đánh giá đã tạo
+
+- `docs/RETRIEVAL_EVALUATION.md` chứa bảng 15 câu hỏi từ dữ liệu đã duyệt, gồm 5 câu trực tiếp, 5 câu diễn đạt lại và 5 câu về ngoại lệ/điều kiện đặc biệt. Cột khoản kỳ vọng để trống cho người dùng điền và xác nhận trước khi đo.
+- Dùng chính bảng Markdown làm nguồn câu hỏi và nhãn để giữ một nơi cập nhật. Người dùng đối chiếu từng câu với `rules.json`, sửa câu mơ hồ nếu cần rồi lưu khoản kỳ vọng.
+- Tạo `evaluate_retrieval.py`, dùng lại `build_search_index()` và `search_rules()`. Hai phần tự viết là `has_expected_section()` và `summarize_hits()`, mỗi TODO có đầu vào, đầu ra và gợi ý. Định nghĩa Hit@3 là số câu có khoản kỳ vọng trong tối đa ba kết quả đầu chia tổng số câu được đánh giá.
+- Phần chạy và xuất báo cáo đã có khung dùng kết quả thật để lưu khoản kỳ vọng, khoản đứng đầu, top 3 kèm mã/điểm/URL và đạt hay chưa đạt. Báo cáo dự kiến lưu ở `docs/results/`, có thời gian UTC+07:00 và mã băm dữ liệu/câu hỏi.
+
+### Kiểm tra khung hiện tại
+
+- Phân tích cú pháp `evaluate_retrieval.py` thành công. Hàm đọc bảng lấy đúng 15 mã duy nhất, đủ 5 câu mỗi nhóm; cả 15 ô khoản kỳ vọng đang trống theo thiết kế bài tập.
+- Gọi `main()` với bảng hiện tại trả mã thoát 2 và liệt kê các mã cần điền từ Q01 đến Q15. Theo dõi lời gọi xác nhận bước này dừng trước `build_search_index()` và `search_rules()`; danh sách tệp kết quả giữ nguyên.
+- `evaluate_retrieval.py --help` hiển thị các tùy chọn đầu vào/đầu ra, mã thoát 0. Các liên kết tệp cục bộ trong README và tài liệu đánh giá đều tồn tại.
+- Các kiểm tra dùng trực tiếp Python 3.11.16 trong Conda `ml_env` tại `C:\Users\Lenovo\miniconda3\envs\ml_env\python.exe`.
+
+### Phần tiếp theo cần người dùng thực hiện
+
+1. Điền và xác nhận khoản kỳ vọng cho bộ câu hỏi trước khi chạy, đồng thời tự triển khai hai TODO rồi gửi code.
+2. Sau khi người dùng báo hoàn thành, đối chiếu code và thử khoản đúng đứng đầu, đúng đứng thứ hai, danh sách rỗng. Khi có lỗi sẽ chỉ vị trí/nguyên nhân để người dùng tự sửa.
+3. Khi các trường hợp thử đạt và bộ câu hỏi đã được xác nhận, chạy đủ bộ, lưu bảng thực tế và Hit@3, cùng phân tích một câu tìm chưa tốt dựa trên từ ngữ trong câu hỏi và các đoạn luật.
+
+## 15/11/2026 — Tuần 2, buổi 3: khung menu Tra cứu luật
+
+### Đã đọc và đối chiếu
+
+- Đọc AGENTS, README, tiến độ, `app.py`, hàm đọc/lọc, chuẩn bị văn bản, bộ tìm kiếm và demo. Các hàm TF-IDF buổi 2 hiện đã được người dùng triển khai.
+- `search_rules(question, index)` nhận chuỗi câu hỏi và dict chứa `rules`, `vectorizer`, `matrix`; trả danh sách tối đa ba dict theo điểm giảm dần, gồm `id`, `section`, `content`, `source_url`, `edition`, `score`. Chuỗi rỗng hoặc toàn từ ngoài từ vựng cho danh sách rỗng.
+- `app.py` ban đầu có vòng nhập lệnh và danh sách mục đã duyệt. Đã thêm lựa chọn menu `1. Tra cứu luật`, `0. Thoát`, đồng thời hỗ trợ các lệnh thoát cũ.
+
+### Khung đã tạo
+
+- Trong `main()`, đặt đọc/lọc/chuẩn bị dữ liệu và `build_search_index()` trước vòng lặp menu. Biến `index` được truyền cho nhánh tra cứu và dùng lại qua các lượt.
+- TODO 1 nằm trong vòng lặp `lookup_law(index)`, ghi rõ đầu vào, yêu cầu nhập lại khi câu trống, dùng `0` quay về menu, gọi `search_rules()` và chuyển kết quả sang hàm hiển thị.
+- TODO 2 nằm trong `display_search_results(results)`, ghi rõ cách xử lý danh sách rỗng và hiển thị tối đa ba mục theo thứ tự với số khoản, nội dung, URL của cùng mục.
+- Hai TODO dùng `NotImplementedError` để người dùng tự điền. Menu hiện báo phần bài tập cần hoàn thành khi mở nhánh này.
+
+### Kiểm tra thực tế
+
+- Lệnh `conda activate ml_env` trong phiên shell công cụ báo mã lỗi 9020. Đã gọi trực tiếp `C:\Users\Lenovo\miniconda3\envs\ml_env\python.exe` (Python 3.11.16) để chạy kiểm tra bằng đúng môi trường Conda.
+- Kiểm tra bộ tìm kiếm đã viết ở buổi 2 trên dữ liệu thật, ma trận `(4, 270)`. Câu hỏi về nhận bóng trực tiếp từ ném biên cho ba mục xếp theo thứ tự `law11-003`, `law11-004`, `law11-002`, điểm lần lượt khoảng 0.638044, 0.277055, 0.266656. Đã so ID, số khoản, nội dung, URL và phiên bản với cùng mục trong dữ liệu chuẩn bị; tất cả khớp, điểm dương và giảm dần.
+- Kiểm tra trực tiếp hàm tìm kiếm với chuỗi rỗng và chỉ khoảng trắng, kết quả `[]`. Chuỗi `zzzxqvplm qqqjkvbn` được xác nhận vector có `nnz == 0`, kết quả tìm kiếm `[]`.
+- Ví dụ A–D với điểm 0.18, 0, 0.72, 0.34 cho đúng thứ tự C, D, A và nguồn tương ứng. Các kiểm tra bộ tìm kiếm đạt, mã thoát 0.
+- Kiểm tra khung `main()` bằng đầu vào menu `1`, `1`, `0` và theo dõi lời gọi hàm khởi tạo. `build_search_index()` được gọi đúng một lần; hai lần mở nhánh báo TODO 1 rồi trở lại menu; cuối cùng thoát thành công. Đây là kiểm tra điều hướng khung, chưa phải hai câu hỏi hợp lệ liên tiếp.
+- Lệnh thoát `QUIT` vẫn hoạt động. TODO 2 còn báo `NotImplementedError` đúng trạng thái bài tập.
+- Chạy trực tiếp `app.py` với đầu vào `0`, hiển thị menu và thoát, mã thoát 0.
+
+### Bước tiếp theo và phần chờ kiểm tra
+
+1. Người dùng tự viết TODO 1 và TODO 2 rồi báo hoàn thành.
+2. Đọc code và kiểm tra luồng ứng dụng với hai câu hợp lệ liên tiếp, chỉ khoảng trắng, câu không có kết quả và `0` quay về menu. So thứ tự, số khoản và URL trên màn hình với các dict do hàm tìm kiếm trả về.
+3. Nếu phát hiện lỗi, chỉ rõ vị trí và nguyên nhân để người dùng sửa trước. Sau khi kiểm tra ứng dụng thành công mới cập nhật hướng dẫn chạy trong README và bổ sung kết quả vào nhật ký.
+
 ## 15/11/2026 — Tuần 2, buổi 2: tạo khung TF-IDF để tự triển khai
 
 ### Đã làm

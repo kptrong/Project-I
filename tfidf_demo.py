@@ -1,5 +1,3 @@
-"""Chạy bài tập tìm kiếm sau khi hoàn thành các TODO trong src/tfidf_search.py."""
-
 import argparse
 
 from src.data_loader import load_rules, filter_approved_rules

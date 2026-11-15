@@ -1,5 +1,4 @@
 
-
 def prepare_rules(approved_rules: list[dict]) -> list[dict]:
     """Nhận các mục đã lọc approved; giữ thứ tự và nguồn đi cùng văn bản."""
     prepared_rules = []
