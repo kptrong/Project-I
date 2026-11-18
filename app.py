@@ -44,7 +44,7 @@ def main() -> None:
         "Phạm vi dự kiến: giải thích các luật cơ bản của bóng đá sân 11 người "
         "bằng tiếng Việt, dựa trên tài liệu có nguồn và phiên bản rõ ràng."
     )
-    print("Trạng thái: khung Tra cứu luật đang chờ hoàn thành TODO nhập và hiển thị.")
+    print("Trạng thái: tra cứu Điều 11 và Điều 12 bằng TF-IDF từ dữ liệu đã duyệt.")
     print("Ở menu, nhập 0, thoat, thoát, exit, quit hoặc q để thoát; hoặc nhấn Ctrl+C.")
 
     # Đọc, lọc, chuẩn bị và fit một lần trước vòng lặp menu.

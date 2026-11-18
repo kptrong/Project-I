@@ -38,3 +38,20 @@ Khi đối chiếu, dùng Ctrl+F tìm `id="indirect-free-kick"`, rồi tìm tiê
 ## Trạng thái nội dung
 
 Nguồn, phiên bản và vị trí đã được kiểm tra. Bản diễn giải tiếng Việt được chuẩn bị cho người dùng tự đối chiếu trong [đầu vào bài tập](../drafts/law12_starter_input.json). Trạng thái của mục mới khi ánh xạ là `draft`; việc duyệt nội dung được ghi nhận sau khi người dùng xác nhận.
+
+## Mở rộng các nhóm còn lại ngày 19/11/2026
+
+Mục `law12-001` đã được người dùng xác nhận và chuyển sang `approved`. Phần văn bản còn lại của Điều 12 được chia thành 30 mục, ban đầu là `draft`. Ngày 19/11/2026, các mục còn lại đã được trợ lý đối chiếu và duyệt theo yêu cầu người dùng. Bảng vị trí và kết quả duyệt nằm trong [LAW12_REVIEW.md](../../docs/LAW12_REVIEW.md).
+
+| Khoản | Tiêu đề chính thức | ID khối HTML |
+|---|---|---|
+| Introduction | Introduction | `introduction` |
+| 12.1 | Direct free kick | `direct-free-kick` |
+| 12.2 | Indirect free kick | `indirect-free-kick` |
+| 12.3 | Corner kick | `corner-kick` |
+| 12.4 | Disciplinary action | `disciplinary-action` |
+| 12.5 | Restart of play after fouls and misconduct | `restart-of-play-after-fouls-and-misconduct` |
+
+Bản HTML tại thời điểm mở rộng dùng xuống dòng CRLF, kích thước 653458 byte, SHA-256 `f83f0ee45bdd05e6ee7744283c2e3a431f0b9e4afffbef42bd9c2bb21fc79681`. Sau khi chuẩn hóa CRLF về LF, SHA-256 khớp chính xác mã `bd581ecbc1945566fab73b8fe45d20f443cc115f9c8280c2ea380750e78d06ad` của bản thu thập ban đầu. Hai mốc mã băm giúp kiểm tra bản lưu khi cách xuống dòng thay đổi.
+
+Nguồn hiển thị cả nội dung bổ sung và nội dung bị gạch bỏ khi sửa luật. Khi trích phần có hiệu lực của phiên bản 2026/27, giữ chữ trong `addedexplanation`, loại chữ trong `deletedexplanation` và giữ các nhãn “competition option”. Ảnh minh họa về ranh giới cánh tay được xem trực tiếp trong bản HTML.

@@ -4,7 +4,7 @@ Dự án Project 1 cá nhân tại HUST, dự kiến thực hiện trong 8 tuầ
 
 ## Trạng thái hiện tại
 
-Ứng dụng dòng lệnh tra cứu bằng TF-IDF từ 5 mục đã duyệt trong `data/processed/rules.json`, gồm 4 mục Điều 11 và một nhóm thuộc khoản 12.2 về cản trở đối phương khi không có tiếp xúc. Ứng dụng hiển thị số khoản, nội dung và URL nguồn. Người dùng xác nhận duyệt mục `law12-001` ngày 18/11/2026. Xem lịch sử kiểm tra và duyệt trong `docs/PROGRESS.md`.
+Dữ liệu `data/processed/rules.json` có 35 mục đã duyệt, gồm 4 mục Điều 11 và 31 mục Điều 12, cùng phiên bản `2026/27`. Các mục Điều 12 đã được đối chiếu và chuyển sang `approved` theo yêu cầu người dùng, hoàn thành buổi 3.1 ngày 19/11/2026. Ứng dụng tra cứu TF-IDF từ các mục `approved`, hiển thị số khoản, nội dung và URL nguồn. Xem [bảng đối chiếu Điều 12](docs/LAW12_REVIEW.md) và lịch sử kiểm tra trong `docs/PROGRESS.md`.
 
 Phạm vi dự án: giải thích bằng tiếng Việt Điều 11–14 của luật bóng đá 11 người. Bộ dữ liệu đầu tiên chỉ gồm Điều 11 về việt vị; nguồn IFAB đã lưu là phiên bản **2026/27**, thu thập ngày **11/11/2026**. Xem mục tiêu và quy ước dữ liệu tại [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md).
 
@@ -82,7 +82,7 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
-Tiếp tục bổ sung từng nhóm Điều 12 theo [bài tập dữ liệu Điều 12](docs/LAW12_DRAFT_EXERCISE.md). Mỗi nhóm cần ID riêng, phiên bản `2026/27`, điều kiện/ngoại lệ đầy đủ, kiểm tra cấu trúc và xác nhận duyệt từng mục. Kết quả đánh giá Điều 11 đã lưu trong `docs/results/`; cần đo lại khi đánh giá ảnh hưởng của dữ liệu mới.
+Buổi 3.1 đã hoàn thành phần dữ liệu Điều 12. Tiếp theo, xây dựng bộ câu hỏi đánh giá Điều 12 và cải thiện xếp hạng khi tìm chung Điều 11–12. Lần kiểm tra sau mở rộng vẫn đạt Hit@3 = 15/15 trên bộ câu hỏi Điều 11, với 10/15 câu có khoản kỳ vọng đứng đầu. Năm câu thử Điều 12 đều trả đúng nhóm đứng đầu. Xem kết quả cụ thể trong [bảng đối chiếu và kiểm tra Điều 12](docs/LAW12_REVIEW.md).
 
 ## Buổi 2: kiểm tra dữ liệu JSON
 
@@ -101,7 +101,7 @@ python src/validate_data.py data/examples/law11_illustration_invalid.json
 - Không đọc được tệp hoặc JSON sai cú pháp: báo lỗi và trả mã thoát `2`.
 - Có thể thay đường dẫn bằng tệp khác; đặt đường dẫn trong dấu ngoặc kép nếu có khoảng trắng. Tệp phải là danh sách JSON không rỗng với các trường nêu trong `docs/PROJECT_BRIEF.md`.
 
-`draft` nghĩa là chờ bạn duyệt; chỉ đặt `approved` sau khi bạn đã kiểm tra nội dung với nguồn. Chương trình chỉ kiểm tra tên trạng thái, không tự duyệt hay xác minh nội dung luật.
+`draft` nghĩa là chờ đối chiếu và duyệt. Chỉ đặt `approved` sau khi nội dung đã được kiểm tra với nguồn. Người dùng có thể tự duyệt hoặc yêu cầu trợ lý đối chiếu và duyệt các mục cụ thể. Chương trình kiểm tra tên trạng thái, còn việc đối chiếu nội dung được ghi trong nhật ký tiến độ.
 
 Để phát hiện mã trùng, chương trình lưu từng `id` cùng vị trí đầu tiên vào một từ điển Python. Khi gặp lại cùng mã, nó báo mục hiện tại và mục đã dùng mã đó. Phiên bản được đối chiếu với mục đầu tiên có `edition` là chuỗi không rỗng.
 
@@ -200,4 +200,6 @@ Tệp đầu vào nằm tại `data/drafts/law12_starter_input.json`. Sau khi á
 
 Ngày 18/11/2026, người dùng đã xác nhận mục `law12-001`. Mục này đã được đưa vào `data/processed/rules.json` với trạng thái `approved`. Chạy lại bài tập với cùng nội dung sẽ báo mục đã được tích hợp. Bản preview lưu giai đoạn ghép thử có mục Điều 12 ở trạng thái `draft`.
 
-Để dùng dữ liệu đã duyệt, chạy lại `python app.py` để ứng dụng khởi tạo chỉ mục từ 5 mục. Có thể thử câu “Cản trở đối phương không có tiếp xúc”. Kiểm tra dữ liệu chính thức bằng `python src/validate_data.py data/processed/rules.json`.
+Để dùng dữ liệu đã duyệt, chạy lại `python app.py` để ứng dụng khởi tạo chỉ mục từ 35 mục đã duyệt. Có thể thử câu “Cản trở đối phương không có tiếp xúc” hoặc “Thủ môn giữ bóng quá tám giây thì bị xử phạt thế nào?”. Kiểm tra dữ liệu chính thức bằng `python src/validate_data.py data/processed/rules.json`.
+
+Phần văn bản còn lại của Điều 12 đã được chia thành 30 mục `law12-002` đến `law12-031`, gồm các nhóm thuộc khoản 12.1–12.5. Các mục có nguyên văn, diễn giải tiếng Việt, nguồn, phiên bản và trạng thái duyệt riêng. [LAW12_REVIEW.md](docs/LAW12_REVIEW.md) ghi vị trí nguồn, điều kiện/ngoại lệ cần giữ và kết quả duyệt từng mục. Dữ liệu hiện có tổng cộng 35 mục, đều là `approved`.

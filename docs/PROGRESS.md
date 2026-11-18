@@ -1,5 +1,42 @@
 # Tiến độ dự án
 
+## 19/11/2026 — Hoàn thành buổi 3.1, duyệt toàn bộ dữ liệu Điều 12 theo yêu cầu
+
+- Người dùng yêu cầu trợ lý kiểm tra và hoàn thành toàn bộ các mục draft còn lại để kết thúc buổi 3.1. Đã đối chiếu 29 mục còn lại theo phạm vi được giao và duyệt từng mục đạt kiểm tra.
+- Đọc lại hướng dẫn, README, tiến độ, bảng duyệt, hồ sơ nguồn và mã đọc/lọc/kiểm tra/tìm kiếm/ứng dụng/đánh giá. Mở trang IFAB chính thức phiên bản 2026/27, sử dụng bản HTML đã lưu có mã băm sau chuẩn hóa xuống dòng khớp bản nguồn ban đầu.
+- Đối chiếu nguyên văn của đủ 31 mục Điều 12 với các đoạn văn/tiêu đề có hiệu lực của HTML, bao phủ 181 đoạn văn. Kiểm tra số khoản, anchor URL, phiên bản và bản diễn giải theo từng loại lỗi, người thực hiện, trạng thái bóng, vị trí, hình thức bắt đầu lại, mức kỷ luật và ngoại lệ. Giữ rõ các quy định tùy chọn theo giải đấu.
+- Trước khi duyệt, sửa cách diễn giải ở tám mục. `law12-002` làm rõ việc trọng tài đánh giá mức độ. `law12-003` tách danh sách và ngoại lệ thủ môn. `law12-004` sửa quan hệ điều kiện về tư thế tay thành vừa không phải hệ quả chuyển động vừa không thể biện minh bởi chuyển động ấy. `law12-016` làm rõ hai hành vi đáng nhận hai thẻ vàng. `law12-017` tách các ngoại lệ phạt đền. `law12-019` tách DOGSO và các tùy chọn theo giải đấu. `law12-023` tách danh sách nhắc nhở. `law12-027` làm rõ thuật ngữ physical offence.
+- Chuyển 29 mục draft còn lại sang approved. Tổng dữ liệu có 35 mục approved, gồm 4 mục Điều 11 và 31 mục Điều 12. Đối chiếu trước/sau xác nhận sáu mục đã duyệt trước đó khớp hoàn toàn, nguyên văn và metadata của các mục vừa duyệt giữ đúng dữ liệu nguồn.
+- Chạy CLI `validate_data.py` bằng Conda `ml_env`, 35 mục hợp lệ, mã thoát 0. ID duy nhất và phiên bản thống nhất. Bộ lọc trả đủ 35 mục, ma trận TF-IDF `(35, 543)`. Câu trắng và câu ngoài từ vựng trả danh sách rỗng. Bản sao trong bộ nhớ có toàn trạng thái draft được lọc thành danh sách rỗng.
+- Năm câu thử cho khoản 12.1–12.5 đều trả đúng nhóm đứng đầu. Đã đối chiếu thứ tự điểm giảm dần, giới hạn ba kết quả, nội dung, số khoản, URL và phiên bản với JSON. Bảng câu hỏi/kết quả cụ thể lưu tại `docs/LAW12_REVIEW.md`.
+- Chạy trực tiếp `app.py` với hai câu hợp lệ liên tiếp về thủ môn giữ bóng và ăn mừng cởi áo, câu trắng, câu ngoài từ vựng, `0` về menu và `0` thoát. Luồng đạt, mã thoát 0, số khoản và URL khớp. Cập nhật thông báo trạng thái ứng dụng cho phần tra cứu đã hoạt động.
+- Đánh giá lại bộ 15 câu Điều 11 bằng các hàm đánh giá hiện có trên tập 35 mục. Hit@3 vẫn đạt 15/15. Khoản kỳ vọng đứng đầu ở 10/15 câu (66.67%), so với 14/15 khi chỉ có bốn mục Điều 11. Các câu Q02, Q04, Q08, Q09 và Q14 có khoản kỳ vọng ở vị trí sau trong top 3. Ghi nhận ảnh hưởng của dữ liệu mới lên thứ hạng để học tiếp ở buổi sau.
+- Cập nhật README, hồ sơ nguồn, bảng duyệt và nhật ký. Buổi 3.1 hoàn thành phần dữ liệu Điều 12. Bước tiếp theo là xây dựng bộ câu hỏi đánh giá Điều 12 đa dạng hơn và cải thiện xếp hạng trên tập Điều 11–12 dựa trên kết quả thực tế.
+
+## 19/11/2026 — Đối chiếu và duyệt riêng `law12-011` theo yêu cầu người dùng
+
+- Người dùng yêu cầu trợ lý kiểm tra mục đang được hướng dẫn là `law12-011`, sau đó chuyển riêng mục này sang `approved`. Thực hiện đối chiếu và duyệt trong phạm vi yêu cầu này.
+- Đọc mục dữ liệu, hướng dẫn duyệt, hồ sơ nguồn và bản HTML IFAB 2026/27. Mã băm của HTML sau chuẩn hóa xuống dòng khớp bản nguồn đã xác minh. Mở lại nguồn chính thức khoản 12.3 và đối chiếu nội dung.
+- Nguyên văn của mục khớp tám đoạn nguồn, gồm Introduction/P001 và `corner-kick`/P001–P007. Đối chiếu bản diễn giải giữ đúng điều kiện bóng trong cuộc, thủ môn trong khu phạt đền của mình, kiểm soát bằng bàn tay/cánh tay hơn tám giây trước khi thả bóng và hình thức phạt góc cho đối phương.
+- Đã kiểm tra ba dạng kiểm soát bóng, thẩm quyền xác định thời điểm bắt đầu của trọng tài, giơ tay đếm năm giây cuối và việc đối phương không được tranh chấp khi thủ môn đang kiểm soát bóng bằng tay. Bản diễn giải hiện có khớp các ý của nguồn.
+- Trong dữ liệu JSON, chỉ đổi `review_status` của `law12-011` từ `draft` thành `approved`. Đối chiếu toàn bộ dữ liệu trước/sau xác nhận đây là thay đổi duy nhất. Tổng số mục vẫn là 35, gồm 6 mục `approved` và 29 mục `draft`.
+- Chạy `validate_data.py` bằng Python của Conda `ml_env`, 35 mục hợp lệ, mã thoát 0. Luồng lọc và TF-IDF nhận đúng sáu mã đã duyệt, ma trận `(6, 295)`, loại đủ 29 mã nháp.
+- Câu thử “Thủ môn giữ bóng quá tám giây thì bị xử phạt thế nào?” trả `law12-011` / 12.3 đứng đầu, điểm 0.385464. Nội dung, số khoản và URL khớp JSON. Chạy trực tiếp luồng `app.py` với câu hỏi này, quay về menu rồi thoát, mã thoát 0, hiển thị đúng khoản và nguồn.
+- Cập nhật số lượng và trạng thái trong README, bảng duyệt Điều 12. Bước tiếp theo là đối chiếu từng mục còn lại rồi duyệt theo yêu cầu hoặc xác nhận cụ thể cho từng mục, sau đó đánh giá thêm câu hỏi Điều 12.
+
+## 19/11/2026 — Bổ sung các nhóm Điều 12 còn lại theo yêu cầu người dùng
+
+- Đọc lại hướng dẫn, README, tiến độ, dữ liệu hiện có, hồ sơ nguồn Điều 12 và các hàm kiểm tra/đọc/lọc/chuẩn bị/tìm kiếm. Mở lại trang IFAB chính thức và dùng bản HTML phiên bản `2026/27` đã thu thập ngày 18/11/2026 làm mốc trích dữ liệu.
+- Bản HTML hiện dùng CRLF, kích thước 653458 byte, SHA-256 `f83f0ee45bdd05e6ee7744283c2e3a431f0b9e4afffbef42bd9c2bb21fc79681`. Chuẩn hóa xuống dòng về LF cho mã băm khớp bản thu thập ban đầu. Ghi cả hai mốc vào hồ sơ nguồn để truy lại bản lưu.
+- Thêm 30 mục `law12-002` đến `law12-031` vào `data/processed/rules.json`, đều là `draft`, cùng phiên bản `2026/27`. Tổng dữ liệu có 35 mục, gồm 4 mục Điều 11 và 31 mục Điều 12. Năm mục đã duyệt trước đó được đối chiếu và giữ đúng dữ liệu.
+- Số nhóm Điều 12 theo khoản gồm 4 nhóm 12.1, 6 nhóm 12.2 (gồm `law12-001` đã duyệt), 1 nhóm 12.3, 15 nhóm 12.4 và 5 nhóm 12.5. Chia theo nhóm ý và giữ điều kiện/ngoại lệ cùng nhau, đặc biệt lỗi dùng tay của thủ môn, DOGSO, lợi thế, các tùy chọn theo giải đấu và vị trí bắt đầu lại trận đấu.
+- `original_text` trích câu chữ từ HTML, giải mã ký tự và chuẩn hóa khoảng trắng, giữ các đoạn còn hiệu lực và nội dung bổ sung, loại chữ trong `deletedexplanation`. Đối chiếu đủ nguyên văn của 30 mục mới và kiểm tra độ bao phủ 181 đoạn văn có hiệu lực trong sáu khối nguồn. Ảnh minh họa ranh giới cánh tay được xem ở bản HTML.
+- Viết diễn giải tiếng Việt cho từng nhóm, tạo `docs/LAW12_REVIEW.md` với bảng mã/khoản/vị trí đoạn nguồn/điều kiện cần giữ và cách duyệt. Cập nhật README về số mục, trạng thái và bước tiếp theo.
+- Chạy CLI `validate_data.py` trên `rules.json` bằng Python trong Conda `ml_env`, 35 mục hợp lệ, mã thoát 0. Các mã duy nhất, chín trường đầy đủ và phiên bản thống nhất. Bộ lọc trả đúng 5 mục đã duyệt và loại đủ 30 mục nháp. Chỉ mục TF-IDF vẫn có kích thước `(5, 278)`.
+- Chạy tìm kiếm với câu hợp lệ, câu trắng và câu ngoài từ vựng. Câu “Cản trở đối phương không có tiếp xúc” trả `law12-001` đứng đầu với điểm 0.500075, số khoản và nguồn khớp JSON. Câu trắng và câu ngoài từ vựng trả danh sách rỗng. Bản danh sách chỉ gồm draft được lọc thành danh sách rỗng.
+- Chạy trực tiếp luồng `app.py` chọn Tra cứu luật, nhập câu hợp lệ, `0` về menu và `0` thoát. Ứng dụng hiện khoản 12.2 và đúng nguồn, mã thoát 0. Các mục nháp được loại trước khi tạo chỉ mục và liệt kê dữ liệu trên màn hình.
+- Bản diễn giải của 30 mục mới đang chờ người dùng tự đối chiếu và xác nhận duyệt từng mục. Sau khi duyệt thêm, chạy lại công cụ kiểm tra, khởi động lại ứng dụng và xây dựng bộ câu hỏi Điều 12 để đánh giá chất lượng tìm kiếm cùng ảnh hưởng lên Điều 11.
+
 ## 18/11/2026 — Người dùng xác nhận duyệt mục Điều 12 đầu tiên
 
 - Người dùng gửi “xác nhận” sau khi được yêu cầu đối chiếu và xác nhận mục `law12-001`. Đã đưa riêng mục này vào `data/processed/rules.json` với trạng thái `approved`, thuộc khoản 12.2, phiên bản `2026/27`. Đối chiếu trước khi tích hợp xác nhận bản preview khớp dữ liệu chính thức cũ cộng mục đã xác nhận.
