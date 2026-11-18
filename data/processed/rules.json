@@ -42,5 +42,16 @@
     "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
     "edition": "2026/27",
     "review_status": "approved"
+  },
+  {
+    "id": "law12-001",
+    "law_number": 12,
+    "section": "12.2",
+    "title": "Cản trở sự di chuyển của đối phương khi không có tiếp xúc",
+    "original_text": "Direct and indirect free kicks and penalty kicks can only be awarded for offences committed when the ball is in play.\n\nAn indirect free kick is awarded if a player:\n\n- impedes the progress of an opponent without any contact being made\n\nImpeding the progress of an opponent means moving into the opponent’s path to obstruct, block, slow down or force a change of direction when the ball is not within playing distance of either player.\n\nAll players have a right to their position on the field of play; being in the way of an opponent is not the same as moving into the way of an opponent.\n\nA player may shield the ball by taking a position between an opponent and the ball if the ball is within playing distance and the opponent is not held off with the arms or body. If the ball is within playing distance, the player may be fairly charged by an opponent.",
+    "explanation_vi": "Phạt trực tiếp, phạt gián tiếp và phạt đền chỉ được cho đối với lỗi xảy ra khi bóng đang trong cuộc.\n\nMột cầu thủ cản trở sự di chuyển của đối phương mà không có tiếp xúc thì bị xử phạt bằng quả phạt gián tiếp.\n\nCản trở ở đây là di chuyển vào đường đi của đối phương để chắn, chặn, làm chậm hoặc buộc họ đổi hướng, khi bóng ở ngoài tầm có thể chơi của cả hai cầu thủ.\n\nMọi cầu thủ đều có quyền đối với vị trí của mình trên sân. Việc đang ở trên đường đi của đối phương cần được phân biệt với việc di chuyển vào đường đi của họ.\n\nCầu thủ được phép che bóng bằng cách đứng giữa đối phương và bóng nếu bóng ở trong tầm có thể chơi và cầu thủ không dùng cánh tay hoặc thân người để giữ đối phương lại. Khi bóng ở trong tầm có thể chơi, cầu thủ đó có thể bị đối phương tì người hợp lệ.",
+    "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+    "edition": "2026/27",
+    "review_status": "approved"
   }
 ]

@@ -1,5 +1,56 @@
 # Tiến độ dự án
 
+## 18/11/2026 — Người dùng xác nhận duyệt mục Điều 12 đầu tiên
+
+- Người dùng gửi “xác nhận” sau khi được yêu cầu đối chiếu và xác nhận mục `law12-001`. Đã đưa riêng mục này vào `data/processed/rules.json` với trạng thái `approved`, thuộc khoản 12.2, phiên bản `2026/27`. Đối chiếu trước khi tích hợp xác nhận bản preview khớp dữ liệu chính thức cũ cộng mục đã xác nhận.
+- Dữ liệu chính thức có 5 mục đã duyệt. Bốn mục Điều 11 khớp dữ liệu trước lần tích hợp. Bản preview lưu trạng thái ghép thử với mục Điều 12 là `draft`.
+- Bổ sung xử lý chạy lại trong script bài tập để nhận ra mục có cùng nội dung đã được duyệt trong dữ liệu chính thức. Trường hợp này kiểm tra dữ liệu hiện có rồi báo đã tích hợp, mã thoát 0. Đây là điều chỉnh phục vụ việc chạy lại sau khi hoàn thành bài tập.
+- Chạy công cụ `validate_data.py` trên dữ liệu chính thức bằng Python của Conda `ml_env`, 5 mục hợp lệ, mã thoát 0. Tất cả ID duy nhất và phiên bản thống nhất `2026/27`.
+- Luồng đọc/lọc/chuẩn bị/TF-IDF nhận đủ 5 mục, ma trận `(5, 278)`. Câu thử “Cản trở đối phương không có tiếp xúc” trả `law12-001` / 12.2 đứng đầu, điểm 0.500075. Hai mục tiếp theo là `law11-002` (0.205512) và `law11-001` (0.200675). Đã đối chiếu nội dung, số khoản, URL và phiên bản của mục đứng đầu với JSON.
+- Chạy trực tiếp `app.py` với đầu vào chọn Tra cứu luật, câu hỏi trên, `0` về menu và `0` thoát. Ứng dụng hiển thị khoản 12.2 và đúng URL IFAB, mã thoát 0. Phép thử trên bản sao trong bộ nhớ xác nhận bộ lọc vẫn loại mục khi trạng thái là `draft`.
+- Cập nhật README về 5 mục đã duyệt, cách chạy và bước tiếp theo. Buổi 3.1 hoàn thành với một nhóm Điều 12. Chất lượng tìm kiếm Điều 12 mới được thử trên một câu; kết quả Hit@3 cũ thuộc bộ dữ liệu Điều 11 trước lần bổ sung.
+- Khi học tiếp phần còn lại của Điều 12, chọn từng nhóm có ngữ cảnh đầy đủ từ nguồn đã lưu, giữ điều kiện/ngoại lệ trong cùng mục khi cần, cấp ID mới, ánh xạ đủ 9 trường và đặt `draft`. Ghép thử, chạy bộ kiểm tra, đối chiếu với nguồn và xác nhận riêng từng mục trước khi chuyển sang `approved`.
+
+## 18/11/2026 — Kiểm tra phần triển khai buổi 3.1
+
+- Người dùng đã hoàn thành `to_rule_record()` trong `law12_draft_exercise.py`. Đối chiếu đủ 9 trường với đầu vào, nguyên văn và diễn giải được giữ đúng, URL/phiên bản lấy từ `reference`, trạng thái mục mới là `draft`.
+- Chạy `python law12_draft_exercise.py` bằng Python của Conda `ml_env`, mã thoát 0. Bản ghép thử có 5 mục gồm 4 mục Điều 11 và `law12-001` thuộc khoản 12.2. Tệp preview khớp dữ liệu ghép từ đầu vào hiện tại.
+- Chạy `python src/validate_data.py data/drafts/rules_law12_preview.json`, 5 mục đạt kiểm tra cấu trúc, mã thoát 0. Tất cả ID duy nhất và dùng phiên bản `2026/27`. Hai phép thử biến đổi dữ liệu trong bộ nhớ xác nhận bộ kiểm tra phát hiện ID trùng và phiên bản khác.
+- Dùng luồng `filter_approved_rules()` → `prepare_rules()` → `build_search_index()` trên bản ghép thử. Chỉ mục chứa đúng 4 mã Điều 11, ma trận có kích thước `(4, 270)`. Mục `law12-001` ở trạng thái `draft` được loại trước khi tạo chỉ mục.
+- Chạy tìm kiếm với câu “Cản trở đối phương không có tiếp xúc” và “Nhận bóng trực tiếp từ ném biên có bị việt vị không?”. Cả hai chỉ trả các mã Điều 11, số khoản và URL khớp mục trong chỉ mục. Kết quả này kiểm tra bộ lọc trạng thái, chưa đánh giá chất lượng tìm kiếm Điều 12.
+- Hoàn thành phần ánh xạ và kiểm tra kỹ thuật cho nhóm Điều 12 đầu tiên của buổi 3.1. Nội dung mới đang chờ người dùng tự đối chiếu với nguồn và xác nhận duyệt. Dữ liệu chính thức hiện có 4 mục Điều 11 đã duyệt, mục Điều 12 nằm trong bản ghép thử.
+- Bước tiếp theo là người dùng đối chiếu nhóm 12.2 theo bảng điều kiện trong `docs/LAW12_DRAFT_EXERCISE.md`. Sau khi xác nhận, chuyển riêng mục đã duyệt sang `approved` và tích hợp vào dữ liệu chính thức. Khi mở rộng Điều 12, xử lý từng nhóm, cấp ID riêng, giữ nguyên điều kiện/ngoại lệ và kiểm tra lại sau mỗi lần ghép.
+
+## 18/11/2026 — Buổi 3.1: nguồn Điều 12 và khung ánh xạ dữ liệu
+
+### Đã đọc và xác minh
+
+- Đọc AGENTS, README, tiến độ, PROJECT_BRIEF, hồ sơ Điều 11, cấu trúc `rules.json`, `validate_data`, hàm lọc `approved` và phần chuẩn bị văn bản. Dữ liệu hiện có gồm 4 mục Điều 11 đã duyệt, đều dùng phiên bản `2026/27`.
+- Mở nguồn IFAB `https://www.theifab.com/laws/latest/fouls-and-misconduct/` bằng công cụ web. Lượt tải shell trong sandbox bị chặn proxy; lượt tải với quyền được cấp thành công, HTTP 200.
+- Lưu bản HTML tại `data/raw/ifab_law12_source_2026-11-18.html`, phản hồi HTTP và hồ sơ `data/raw/IFAB_LAW12_SOURCE.md`. HTML có nút phiên bản đang chọn `2026/27`, khớp Điều 11; kích thước 652632 byte, SHA-256 `bd581ecbc1945566fab73b8fe45d20f443cc115f9c8280c2ea380750e78d06ad`.
+
+### Phần chuẩn bị cho người dùng tự làm
+
+- Chọn một nhóm nhỏ thuộc khoản 12.2 về cản trở đối phương khi không có tiếp xúc, mã nội bộ đề xuất `law12-001`. Nhóm giữ định nghĩa, điều kiện bóng ngoài tầm có thể chơi, quyền đối với vị trí, điều kiện che bóng và tì người hợp lệ cùng nhau.
+- Tạo `data/drafts/law12_starter_input.json`, gồm nguyên văn từ sáu đoạn nguồn và diễn giải tiếng Việt đang chờ đối chiếu. Ngữ cảnh lấy từ Introduction và phần thích hợp của khoản 12.2, vị trí các đoạn ghi rõ trong hồ sơ nguồn.
+- Tạo `docs/LAW12_DRAFT_EXERCISE.md` hướng dẫn chia mục, các điều kiện cần giữ, bản diễn giải và cách tự đối chiếu. Mã đề xuất đã được kiểm tra với các ID hiện có và chưa trùng.
+- Tạo `law12_draft_exercise.py` với một TODO trong `to_rule_record(source_item)`. Người dùng tự ánh xạ đủ 9 trường, lấy phiên bản/URL từ dict lồng và đặt trạng thái `draft`. Phần chạy dùng lại `validate_data()` và `filter_approved_rules()`, sau khi đạt sẽ ghi bản ghép thử tại `data/drafts/rules_law12_preview.json`.
+- Cập nhật README với lệnh chạy bài tập và công cụ kiểm tra trên bản thử.
+
+### Kiểm tra thực tế trong Conda `ml_env`
+
+- Dùng Python trực tiếp tại `C:\Users\Lenovo\miniconda3\envs\ml_env\python.exe`. Kiểm tra cú pháp script mới đạt.
+- Kiểm tra kích thước/mã băm nguồn, đối chiếu từng đoạn trong `english_text` với các đoạn văn lấy từ HTML, đủ 6 đoạn. Bản diễn giải trong tệp đầu vào khớp bản trình bày trong tài liệu bài tập.
+- Kiểm tra số điều 12, khoản 12.2, phiên bản 2026/27, thuộc tính ID nguồn và các liên kết tệp cục bộ. Tất cả đạt.
+- Gọi khung bài tập hiện tại dừng rõ ở `NotImplementedError`, main trả mã 2; trạng thái tệp preview giữ nguyên. Phần ánh xạ đang chờ người dùng tự viết.
+- Chạy công cụ cũ trên `data/processed/rules.json`, 4 mục đạt kiểm tra cấu trúc, mã thoát 0.
+
+### Bước tiếp theo
+
+1. Người dùng đối chiếu diễn giải với nguồn và tự triển khai TODO rồi báo hoàn thành.
+2. Đối chiếu từng trường được ánh xạ, chạy script tạo bản ghép thử và CLI `validate_data.py` trên bản đó. Kiểm tra mã trùng, phiên bản và việc mục draft được lọc trước khi chuẩn bị dữ liệu cho tìm kiếm.
+3. Chỉ đổi trạng thái các mục đã được người dùng xác nhận sang `approved`. Sau đó mở rộng từng nhóm Điều 12 theo cùng quy trình, cấp ID mới và giữ điều kiện/ngoại lệ cùng ngữ cảnh cần thiết.
+
 ## 15/11/2026 — Hoàn thành đánh giá thực tế buổi 4, tuần 2
 
 - Người dùng đã chạy `evaluate_retrieval.py` và cung cấp báo cáo `docs/results/law11_hit_at_3_20261115_175822_191323.md`, thời điểm 17:58:22 UTC+07:00, Hit@3 = 15/15 = 100%.

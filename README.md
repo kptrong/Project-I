@@ -4,7 +4,7 @@ Dự án Project 1 cá nhân tại HUST, dự kiến thực hiện trong 8 tuầ
 
 ## Trạng thái hiện tại
 
-Ứng dụng dòng lệnh đã tra cứu Điều 11 bằng TF-IDF, hiển thị số khoản, nội dung và URL nguồn từ các mục đã duyệt. `data/processed/rules.json` có 4 mục diễn giải tiếng Việt; trạng thái duyệt hiện tại được ghi trong trường `review_status` của từng mục. Buổi 4 tuần 2 có khung đánh giá Hit@3 để người dùng tự triển khai. Xem lịch sử kiểm tra và duyệt trong `docs/PROGRESS.md`.
+Ứng dụng dòng lệnh tra cứu bằng TF-IDF từ 5 mục đã duyệt trong `data/processed/rules.json`, gồm 4 mục Điều 11 và một nhóm thuộc khoản 12.2 về cản trở đối phương khi không có tiếp xúc. Ứng dụng hiển thị số khoản, nội dung và URL nguồn. Người dùng xác nhận duyệt mục `law12-001` ngày 18/11/2026. Xem lịch sử kiểm tra và duyệt trong `docs/PROGRESS.md`.
 
 Phạm vi dự án: giải thích bằng tiếng Việt Điều 11–14 của luật bóng đá 11 người. Bộ dữ liệu đầu tiên chỉ gồm Điều 11 về việt vị; nguồn IFAB đã lưu là phiên bản **2026/27**, thu thập ngày **11/11/2026**. Xem mục tiêu và quy ước dữ liệu tại [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md).
 
@@ -82,7 +82,7 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
-Tuần 2, buổi 4: điền và xác nhận khoản kỳ vọng trong [bảng câu hỏi đánh giá](docs/RETRIEVAL_EVALUATION.md), tự viết hai TODO trong `evaluate_retrieval.py`, rồi gửi code để được góp ý trước khi đo bộ câu hỏi đã xác nhận. Xem nhật ký tại `docs/PROGRESS.md`.
+Tiếp tục bổ sung từng nhóm Điều 12 theo [bài tập dữ liệu Điều 12](docs/LAW12_DRAFT_EXERCISE.md). Mỗi nhóm cần ID riêng, phiên bản `2026/27`, điều kiện/ngoại lệ đầy đủ, kiểm tra cấu trúc và xác nhận duyệt từng mục. Kết quả đánh giá Điều 11 đã lưu trong `docs/results/`; cần đo lại khi đánh giá ảnh hưởng của dữ liệu mới.
 
 ## Buổi 2: kiểm tra dữ liệu JSON
 
@@ -183,3 +183,21 @@ python evaluate_retrieval.py
 Kết quả thực tế sẽ được lưu trong `docs/results/`, gồm khoản kỳ vọng, khoản đứng đầu, top 3 kèm điểm/nguồn và đạt hay chưa đạt cho từng câu. Nhật ký tiến độ ghi riêng các phần đã kiểm tra và phần đang chờ người dùng.
 
 Lần chạy ngày 15/11/2026 đạt **Hit@3 = 15/15 = 100%**. Khoản kỳ vọng đứng đầu ở **14/15 câu**; Q14 có khoản 11.2 đứng thứ hai. [Báo cáo và phân tích Q14](docs/results/law11_hit_at_3_20261115_175822_191323.md).
+
+## Buổi 3.1: bắt đầu dữ liệu Điều 12
+
+Đã chuẩn bị nguồn IFAB phiên bản 2026/27 và bản diễn giải nháp cho nhóm cản trở đối phương khi không có tiếp xúc, thuộc khoản 12.2. Xem [hồ sơ nguồn](data/raw/IFAB_LAW12_SOURCE.md) và [bài tập ánh xạ dict](docs/LAW12_DRAFT_EXERCISE.md).
+
+Hoàn thành TODO trong `to_rule_record()` của `law12_draft_exercise.py`, đặt mục mới là `draft`, rồi chạy:
+
+```powershell
+conda activate ml_env
+python law12_draft_exercise.py
+python src/validate_data.py data/drafts/rules_law12_preview.json
+```
+
+Tệp đầu vào nằm tại `data/drafts/law12_starter_input.json`. Sau khi ánh xạ và kiểm tra đạt, chương trình tạo bản ghép thử `data/drafts/rules_law12_preview.json` để đối chiếu cùng dữ liệu Điều 11. Người dùng xác nhận nội dung từng mục trước khi chuyển trạng thái sang `approved`.
+
+Ngày 18/11/2026, người dùng đã xác nhận mục `law12-001`. Mục này đã được đưa vào `data/processed/rules.json` với trạng thái `approved`. Chạy lại bài tập với cùng nội dung sẽ báo mục đã được tích hợp. Bản preview lưu giai đoạn ghép thử có mục Điều 12 ở trạng thái `draft`.
+
+Để dùng dữ liệu đã duyệt, chạy lại `python app.py` để ứng dụng khởi tạo chỉ mục từ 5 mục. Có thể thử câu “Cản trở đối phương không có tiếp xúc”. Kiểm tra dữ liệu chính thức bằng `python src/validate_data.py data/processed/rules.json`.
