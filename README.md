@@ -4,7 +4,7 @@ Dự án Project 1 cá nhân tại HUST, dự kiến thực hiện trong 8 tuầ
 
 ## Trạng thái hiện tại
 
-Dữ liệu `data/processed/rules.json` có 35 mục đã duyệt, gồm 4 mục Điều 11 và 31 mục Điều 12, cùng phiên bản `2026/27`. Các mục Điều 12 đã được đối chiếu và chuyển sang `approved` theo yêu cầu người dùng, hoàn thành buổi 3.1 ngày 19/11/2026. Ứng dụng tra cứu TF-IDF từ các mục `approved`, hiển thị số khoản, nội dung và URL nguồn. Xem [bảng đối chiếu Điều 12](docs/LAW12_REVIEW.md) và lịch sử kiểm tra trong `docs/PROGRESS.md`.
+Dữ liệu `data/processed/rules.json` có **71 mục `approved`, không còn `draft`**, cùng phiên bản `2026/27`: 4 mục Điều 11, 31 mục Điều 12, 11 mục Điều 13 và 25 mục Điều 14. Theo yêu cầu người dùng, trợ lý đã đối chiếu và duyệt 35 mục cuối của Điều 13–14 ngày **29/11/2026**; giữ nguyên nguyên văn và chỉnh rõ ba diễn giải. Ứng dụng chỉ tra cứu TF-IDF từ các mục `approved`, hiển thị số khoản, nội dung và URL nguồn. Bộ đánh giá hiện có 15 câu Điều 11 và 15 câu Điều 12, chấm theo `expected_ids`. Xem [hướng dẫn buổi 3.2 và lệnh chạy](docs/SESSION_3_2.md), [bảng đối chiếu Điều 13–14](docs/LAW13_14_REVIEW.md), [bảng Điều 12](docs/LAW12_REVIEW.md) và [hướng dẫn chấm theo ID](docs/RETRIEVAL_EVALUATION_BY_ID.md).
 
 Phạm vi dự án: giải thích bằng tiếng Việt Điều 11–14 của luật bóng đá 11 người. Bộ dữ liệu đầu tiên chỉ gồm Điều 11 về việt vị; nguồn IFAB đã lưu là phiên bản **2026/27**, thu thập ngày **11/11/2026**. Xem mục tiêu và quy ước dữ liệu tại [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md).
 
@@ -82,7 +82,17 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
-Buổi 3.1 đã hoàn thành phần dữ liệu Điều 12. Tiếp theo, xây dựng bộ câu hỏi đánh giá Điều 12 và cải thiện xếp hạng khi tìm chung Điều 11–12. Lần kiểm tra sau mở rộng vẫn đạt Hit@3 = 15/15 trên bộ câu hỏi Điều 11, với 10/15 câu có khoản kỳ vọng đứng đầu. Năm câu thử Điều 12 đều trả đúng nhóm đứng đầu. Xem kết quả cụ thể trong [bảng đối chiếu và kiểm tra Điều 12](docs/LAW12_REVIEW.md).
+**Buổi 3.2 hoàn thành ngày 29/11/2026:** hai TODO đã được kiểm tra; dữ liệu Điều 13–14 đã đối chiếu và duyệt; ứng dụng đã tạo chỉ mục từ 71 mục và chạy năm câu Điều 13/14/11. Cả năm câu đạt top 3, bốn câu đúng ở vị trí đầu. Câu hỏi vị trí chân thủ môn có law14-003 ở hạng 3, cần cải thiện xếp hạng sau này. Xem [kết quả thực tế](docs/results/session_3_2_after_approval_20261129_153247_533044.md) và [hướng dẫn chạy lại](docs/SESSION_3_2.md). Bộ năm câu chỉ là kiểm tra nhỏ, chưa đại diện chất lượng tổng thể.
+
+```powershell
+python src/validate_data.py data/processed/rules.json
+python law13_14_draft_exercise.py
+python app.py
+```
+
+Hai TODO đã có code. Chương trình bài tập chỉ tạo bản ghép thử mới trong `data/drafts/`, không sửa dữ liệu chính và từ chối ghi đè preview đã tồn tại. Lệnh kiểm tra bản ghép và đổi tên đầu ra nằm trong hướng dẫn buổi 3.2. Preview là bản chụp tại lúc tạo, có thể khác trạng thái duyệt của dữ liệu chính sau này.
+
+Mốc trước khi thêm draft: bộ 30 câu Điều 11–12 ngày 24/11 đạt Hit@3 theo ID 30/30, mã đúng đứng đầu 25/30. Xem [báo cáo lịch sử](docs/RETRIEVAL_EVALUATION_BY_ID.md). Các kết quả tuần 2 vẫn được giữ nguyên.
 
 ## Buổi 2: kiểm tra dữ liệu JSON
 
@@ -171,16 +181,18 @@ Khung còn TODO sẽ báo chưa hoàn thành; chưa thể coi đó là kết qu�
 
 ## Tuần 2, buổi 4: đánh giá Hit@3
 
-[docs/RETRIEVAL_EVALUATION.md](docs/RETRIEVAL_EVALUATION.md) chứa bảng 15 câu hỏi và khoản kỳ vọng được đối chiếu từ dữ liệu đã duyệt trước khi chạy. Chương trình đọc trực tiếp bảng này. Hai hàm kiểm tra top 3 và tổng hợp Hit@3 trong `evaluate_retrieval.py` đã được triển khai và kiểm tra.
+[docs/RETRIEVAL_EVALUATION.md](docs/RETRIEVAL_EVALUATION.md) giữ bảng 15 câu hỏi và khoản kỳ vọng của tuần 2. Từ ngày 20/11/2026, `evaluate_retrieval.py` đọc mặc định [data/evaluation/retrieval_questions.json](data/evaluation/retrieval_questions.json), chấm theo danh sách `expected_ids` của các nhãn `confirmed`. `expected_section` được giữ để đối chiếu ngữ cảnh. Chi tiết tại [hướng dẫn đánh giá theo ID](docs/RETRIEVAL_EVALUATION_BY_ID.md).
 
-Khi các nhãn đã được xác nhận và hai TODO đã hoàn thành, dùng các lệnh dưới đây để đánh giá bộ câu hỏi.
+Ngày 24/11/2026, bộ JSON được mở rộng thành 30 câu, gồm Q01–Q15 Điều 11 và Q16–Q30 Điều 12. Theo yêu cầu người dùng, trợ lý đã đối chiếu toàn bộ các mã đáp án với dữ liệu luật đã duyệt, xác nhận 15 nhãn mới và ghi kết quả trong label_note. Cả 30 câu hiện có label_status là confirmed. [Báo cáo chấm đủ 30 câu](docs/results/by_id/hit_at_3_ids_20261124_150225_120880.md).
+
+Sau khi đối chiếu mã mục cho một câu, sửa riêng `label_status` của câu đó thành `confirmed`. Chạy các lệnh dưới đây để đánh giá bộ nhãn hiện có.
 
 ```powershell
 conda activate ml_env
 python evaluate_retrieval.py
 ```
 
-Kết quả thực tế sẽ được lưu trong `docs/results/`, gồm khoản kỳ vọng, khoản đứng đầu, top 3 kèm điểm/nguồn và đạt hay chưa đạt cho từng câu. Nhật ký tiến độ ghi riêng các phần đã kiểm tra và phần đang chờ người dùng.
+Kết quả theo ID được tạo riêng trong `docs/results/by_id/`, gồm `expected_ids`, trạng thái nhãn, mã đứng đầu, top 3 kèm điểm/nguồn và đạt/chưa đạt hoặc lý do chờ xác nhận. Báo cáo ghi rõ số câu đủ điều kiện làm mẫu số. Khi mẫu số bằng 0, chương trình ghi chưa công bố tỷ lệ. `summarize_hits([])` trả tỷ lệ nội bộ 0.0 để tránh chia cho 0.
 
 Lần chạy ngày 15/11/2026 đạt **Hit@3 = 15/15 = 100%**. Khoản kỳ vọng đứng đầu ở **14/15 câu**; Q14 có khoản 11.2 đứng thứ hai. [Báo cáo và phân tích Q14](docs/results/law11_hit_at_3_20261115_175822_191323.md).
 
@@ -202,4 +214,4 @@ Ngày 18/11/2026, người dùng đã xác nhận mục `law12-001`. Mục này 
 
 Để dùng dữ liệu đã duyệt, chạy lại `python app.py` để ứng dụng khởi tạo chỉ mục từ 35 mục đã duyệt. Có thể thử câu “Cản trở đối phương không có tiếp xúc” hoặc “Thủ môn giữ bóng quá tám giây thì bị xử phạt thế nào?”. Kiểm tra dữ liệu chính thức bằng `python src/validate_data.py data/processed/rules.json`.
 
-Phần văn bản còn lại của Điều 12 đã được chia thành 30 mục `law12-002` đến `law12-031`, gồm các nhóm thuộc khoản 12.1–12.5. Các mục có nguyên văn, diễn giải tiếng Việt, nguồn, phiên bản và trạng thái duyệt riêng. [LAW12_REVIEW.md](docs/LAW12_REVIEW.md) ghi vị trí nguồn, điều kiện/ngoại lệ cần giữ và kết quả duyệt từng mục. Dữ liệu hiện có tổng cộng 35 mục, đều là `approved`.
+Phần văn bản còn lại của Điều 12 đã được chia thành 30 mục `law12-002` đến `law12-031`, gồm các nhóm thuộc khoản 12.1–12.5. Các mục có nguyên văn, diễn giải tiếng Việt, nguồn, phiên bản và trạng thái duyệt riêng. [LAW12_REVIEW.md](docs/LAW12_REVIEW.md) ghi vị trí nguồn, điều kiện/ngoại lệ cần giữ và kết quả duyệt từng mục. Hai mục `law12-016`, `law12-017` đã được đối chiếu và duyệt lại ngày 20/11/2026 theo yêu cầu người dùng.

@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-24",
+  "edition": "2026/27",
+  "total": 71,
+  "approved": 35,
+  "new_draft": 36,
+  "law_counts": {
+    "11": 4,
+    "12": 31,
+    "13": 11,
+    "14": 25
+  },
+  "previous_35_sha256": "ba2544d9f898dfe42c2553c129e93589c7c8d469d2d1809965ef68a908183ee3",
+  "rules_sha256": "abd8a393c0928354116ff224c1c15e3795f6a5f1272e6f3ed577652249ca9ebd",
+  "source_coverage": {
+    "13": 27,
+    "14": 52,
+    "table_rows": 10
+  },
+  "matrix_shape": [
+    35,
+    558
+  ],
+  "offside_question": "Có bị việt vị khi nhận bóng trực tiếp từ quả ném biên không?",
+  "offside_results": [
+    {
+      "id": "law11-003",
+      "section": "11.3",
+      "content": "Các trường hợp nhận bóng trực tiếp không bị phạt việt vị. Không có lỗi việt vị nếu cầu thủ nhận bóng trực tiếp từ một trong ba tình huống:\n- Phát bóng từ cầu môn.\n- Ném biên.\n- Phạt góc.\n\nĐiều kiện 'nhận bóng trực tiếp' áp dụng cho cả ba trường hợp và phải được giữ khi giải thích ngoại lệ này.",
+      "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+      "edition": "2026/27",
+      "score": 0.614486042641838
+    },
+    {
+      "id": "law11-004",
+      "section": "11.4",
+      "content": "Xử phạt việt vị và cầu thủ ở ngoài sân. Khi có lỗi việt vị, trọng tài cho đội đối phương hưởng quả phạt gián tiếp tại nơi hành vi việt vị xảy ra, kể cả khi vị trí đó nằm trong nửa sân của chính cầu thủ phạm lỗi.\n\nCầu thủ phòng ngự rời sân khi chưa được trọng tài cho phép vẫn được coi là ở trên đường biên ngang cuối sân hoặc đường biên dọc để xét việt vị. Cách xác định này kéo dài đến lần bóng ngừng cuộc tiếp theo, hoặc đến khi đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó. Nếu cố ý rời sân, cầu thủ phải bị cảnh cáo khi bóng ra ngoài cuộc tiếp theo.\n\nCầu thủ tấn công có thể bước ra hoặc ở ngoài sân để không tham gia tích cực vào tình huống. Nếu quay lại từ đường biên ngang cuối sân và tham gia vào tình huống trước khi xảy ra một trong hai mốc sau: lần bóng ngừng cuộc tiếp theo; hoặc đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó, thì cầu thủ này được coi là đứng trên đường biên ngang cuối sân để xét việt vị.\n\nCầu thủ cố ý rời sân rồi trở lại khi chưa được trọng tài cho phép, không bị phạt việt vị và giành được lợi thế thì phải bị cảnh cáo.\n\nNếu một cầu thủ tấn công đứng yên giữa hai cột dọc và ở bên trong cầu môn khi bóng đi vào cầu môn, phải công nhận bàn thắng, trừ khi cầu thủ đó phạm lỗi việt vị hoặc lỗi theo Điều 12. Nếu có lỗi, trận đấu được bắt đầu lại bằng quả phạt gián tiếp hoặc trực tiếp tùy lỗi tương ứng.",
+      "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+      "edition": "2026/27",
+      "score": 0.4036944814425256
+    },
+    {
+      "id": "law11-001",
+      "section": "11.1",
+      "content": "Vị trí việt vị. Chỉ đứng ở vị trí việt vị chưa phải là một lỗi.\n\nMột cầu thủ ở vị trí việt vị khi đồng thời có các điều kiện sau:\n- Có phần đầu, thân hoặc bàn chân ở nửa sân đối phương; đường giữa sân không được tính vào nửa sân đối phương.\n- Có phần đầu, thân hoặc bàn chân gần đường biên ngang cuối sân của đối phương hơn cả bóng và cầu thủ đối phương thứ hai tính từ đường biên ngang đó.\n\nKhông tính bàn tay và cánh tay của bất kỳ cầu thủ nào, kể cả thủ môn, khi xác định vị trí việt vị. Ranh giới phía trên của cánh tay được xác định ngang với đáy nách.\n\nCầu thủ không ở vị trí việt vị nếu ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân, hoặc ngang hàng với hai cầu thủ đối phương cuối cùng.",
+      "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+      "edition": "2026/27",
+      "score": 0.36717226079796866
+    }
+  ],
+  "pending": "Hai TODO chưa được người dùng viết; 36 mục chờ duyệt. Chưa chạy bộ năm câu Điều 13/14/11 sau duyệt.",
+  "table_cells_and_headers_verified": true,
+  "regression_tests_passed": 31,
+  "app_exit_code": 0,
+  "exercise_exit_code": 2,
+  "exercise_todos_implemented": false
+}

@@ -1,0 +1,333 @@
+[
+  {
+    "id": "Q01",
+    "category": "Trực tiếp",
+    "question": "Những điều kiện nào xác định một cầu thủ đang ở vị trí việt vị?",
+    "expected_section": "11.1",
+    "expected_ids": [
+      "law11-001"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Các điều kiện vị trí và bộ phận cơ thể được xét nằm trong law11-001. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q02",
+    "category": "Trực tiếp",
+    "question": "Thời điểm nào được dùng để xác định vị trí việt vị khi đồng đội chạm bóng?",
+    "expected_section": "11.2",
+    "expected_ids": [
+      "law11-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Thời điểm đồng đội chơi/chạm bóng và mốc tiếp xúc được nêu trong law11-002. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q03",
+    "category": "Trực tiếp",
+    "question": "Chủ động chơi bóng được xác định dựa trên những dấu hiệu nào?",
+    "expected_section": "11.2",
+    "expected_ids": [
+      "law11-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Các dấu hiệu kiểm soát bóng để xác định chủ động chơi bóng nằm trong law11-002. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q04",
+    "category": "Trực tiếp",
+    "question": "Lỗi việt vị bị xử phạt bằng quả phạt nào và tại vị trí nào?",
+    "expected_section": "11.4",
+    "expected_ids": [
+      "law11-004"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Phạt gián tiếp và nơi thực hiện khi có lỗi việt vị nằm trong law11-004. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q05",
+    "category": "Trực tiếp",
+    "question": "Những trường hợp nhận bóng trực tiếp nào được miễn phạt việt vị?",
+    "expected_section": "11.3",
+    "expected_ids": [
+      "law11-003"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Ba ngoại lệ nhận bóng trực tiếp được liệt kê trong law11-003. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q06",
+    "category": "Diễn đạt lại",
+    "question": "Nếu tôi ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân thì vị trí của tôi được xét ra sao?",
+    "expected_section": "11.1",
+    "expected_ids": [
+      "law11-001"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Ngoại lệ vị trí khi ngang hàng cầu thủ đối phương thứ hai nằm trong law11-001. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q07",
+    "category": "Diễn đạt lại",
+    "question": "Chỉ có cánh tay nhô về phía khung thành thì phần đó có được tính để bắt việt vị không?",
+    "expected_section": "11.1",
+    "expected_ids": [
+      "law11-001"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Loại bàn tay/cánh tay khỏi việc xác định vị trí nằm trong law11-001. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q08",
+    "category": "Diễn đạt lại",
+    "question": "Tôi đứng ở vị trí việt vị, không chạm bóng nhưng chắn tầm nhìn thủ môn thì có thể bị thổi phạt không?",
+    "expected_section": "11.2",
+    "expected_ids": [
+      "law11-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Can thiệp đối phương bằng che chắn rõ ràng tầm nhìn nằm trong law11-002. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q09",
+    "category": "Diễn đạt lại",
+    "question": "Đối phương đã kiểm soát bóng rồi chuyền hỏng cho tôi khi tôi đứng ở vị trí việt vị thì có bị phạt không?",
+    "expected_section": "11.2",
+    "expected_ids": [
+      "law11-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Chủ động chơi bóng không mất tính chất vì chuyền hỏng, cùng ngoại lệ cố ý cứu thua, nằm trong law11-002. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q10",
+    "category": "Diễn đạt lại",
+    "question": "Một hậu vệ tự bước ra ngoài đường biên khi chưa được trọng tài cho phép thì còn được tính khi xét việt vị không?",
+    "expected_section": "11.4",
+    "expected_ids": [
+      "law11-004"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Cầu thủ phòng ngự rời sân và khoảng thời gian vẫn được tính nằm trong law11-004. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q11",
+    "category": "Ngoại lệ",
+    "question": "Đang ở vị trí việt vị mà nhận bóng trực tiếp từ một quả ném biên thì có bị phạt không?",
+    "expected_section": "11.3",
+    "expected_ids": [
+      "law11-003"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Nhận bóng trực tiếp từ ném biên nằm trong law11-003. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q12",
+    "category": "Ngoại lệ",
+    "question": "Nhận bóng trực tiếp từ quả phạt góc có bị xử phạt việt vị không?",
+    "expected_section": "11.3",
+    "expected_ids": [
+      "law11-003"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Nhận bóng trực tiếp từ phạt góc nằm trong law11-003. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q13",
+    "category": "Ngoại lệ",
+    "question": "Tôi nhận bóng trực tiếp từ quả phát bóng từ cầu môn khi đứng ở vị trí việt vị thì xử lý thế nào?",
+    "expected_section": "11.3",
+    "expected_ids": [
+      "law11-003"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Nhận bóng trực tiếp từ phát bóng cầu môn nằm trong law11-003. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q14",
+    "category": "Ngoại lệ",
+    "question": "Thủ môn ném bóng cho đồng đội thì xét vị trí việt vị ở lần tiếp xúc đầu hay lần tiếp xúc cuối?",
+    "expected_section": "11.2",
+    "expected_ids": [
+      "law11-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Ngoại lệ dùng lần tiếp xúc cuối khi thủ môn ném bóng nằm trong law11-002. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q15",
+    "category": "Ngoại lệ",
+    "question": "Cầu thủ tấn công đứng yên giữa hai cột dọc và trong cầu môn khi bóng vào lưới thì bàn thắng được xét thế nào?",
+    "expected_section": "11.4",
+    "expected_ids": [
+      "law11-004"
+    ],
+    "label_status": "confirmed",
+    "label_note": "Cầu thủ tấn công đứng trong cầu môn khi bóng vào lưới cùng ngoại lệ lỗi nằm trong law11-004. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q16",
+    "category": "Trực tiếp",
+    "question": "Ba mức độ bất cẩn, liều lĩnh và dùng lực quá mức khi phạm lỗi với đối phương khác nhau thế nào?",
+    "expected_section": "12.1",
+    "expected_ids": [
+      "law12-002"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-002 giải thích đủ ba mức độ cùng yêu cầu cảnh cáo hoặc truất quyền thi đấu. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q17",
+    "category": "Trực tiếp",
+    "question": "Khi nào thủ môn bị phạt gián tiếp vì dùng tay bắt bóng do đồng đội cố ý đá về?",
+    "expected_section": "12.2",
+    "expected_ids": [
+      "law12-010"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-010 nêu điều kiện thủ môn trong khu phạt đền và ngoại lệ đã rõ ràng đá hoặc cố đá để đưa bóng vào cuộc. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q18",
+    "category": "Trực tiếp",
+    "question": "Thủ môn kiểm soát bóng bằng tay trong khu phạt đền của mình quá tám giây thì bị xử lý thế nào, trọng tài đếm ra sao?",
+    "expected_section": "12.3",
+    "expected_ids": [
+      "law12-011"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-011 nêu phạt góc, các dạng kiểm soát bóng và cách trọng tài đếm năm giây cuối. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q19",
+    "category": "Trực tiếp",
+    "question": "Những hành vi ăn mừng bàn thắng nào khiến cầu thủ phải nhận thẻ vàng?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-018"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-018 liệt kê các hành vi ăn mừng bị cảnh cáo và điều kiện kể cả bàn thắng bị từ chối. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q20",
+    "category": "Trực tiếp",
+    "question": "Chạm bóng bằng giày đang cầm trong tay có thể dẫn đến phạt trực tiếp hay phạt đền không?",
+    "expected_section": "12.5",
+    "expected_ids": [
+      "law12-030"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-030 nêu vật đang cầm trong tay, bóng trong cuộc và phạt trực tiếp hoặc phạt đền. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q21",
+    "category": "Diễn đạt lại",
+    "question": "Bóng vô tình chạm tay tôi có phải lúc nào cũng là lỗi không, và tư thế tay được xét như thế nào?",
+    "expected_section": "12.1",
+    "expected_ids": [
+      "law12-004"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-004 phân biệt chạm tay với lỗi dùng tay, tư thế làm cơ thể lớn lên bất thường và chủ ý chạm bóng. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q22",
+    "category": "Diễn đạt lại",
+    "question": "Đá cắt kéo hoặc ngả bàn đèn được phép trong trường hợp nào?",
+    "expected_section": "12.2",
+    "expected_ids": [
+      "law12-006"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-006 nêu điều kiện động tác không nguy hiểm cho đối phương và liên hệ lỗi có tiếp xúc. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q23",
+    "category": "Diễn đạt lại",
+    "question": "Tôi cố dùng lời nói làm đối phương mất tập trung lúc bóng đang lăn, có thể bị thẻ vàng không?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-017"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-017 nêu dùng lời nói làm đối phương mất tập trung khi bóng trong cuộc hoặc khi bắt đầu lại trận đấu. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q24",
+    "category": "Diễn đạt lại",
+    "question": "Một cầu thủ cố tình mang bóng đi sau khi trọng tài dừng trận đấu, khiến việc bắt đầu lại bị trì hoãn quá mức. Cầu thủ đó có bị cảnh cáo không?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-016"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-016 có hành vi đá hoặc mang bóng đi và điều kiện trì hoãn quá mức, đúng bản 2026/27. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q25",
+    "category": "Diễn đạt lại",
+    "question": "Trọng tài dừng trận đấu vì cầu thủ phạm lỗi với người ngoài cuộc ngay trong sân khi bóng còn trong cuộc thì bắt đầu lại bằng gì?",
+    "expected_section": "12.5",
+    "expected_ids": [
+      "law12-028"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-028 nêu thả bóng khi phạm lỗi với tác nhân ngoài cuộc và ngoại lệ tự ý rời sân. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q26",
+    "category": "Ngoại lệ",
+    "question": "Thủ môn nhận bóng do đồng đội cố ý đá về, rõ ràng cố đá để đưa bóng vào cuộc nhưng đá hụt rồi dùng tay bắt lại trong khu phạt đền. Trường hợp này có ngoại lệ không?",
+    "expected_section": "12.2",
+    "expected_ids": [
+      "law12-010"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-010 giữ ngoại lệ thủ môn đã rõ ràng đá hoặc cố đá để đưa bóng vào cuộc. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q27",
+    "category": "Ngoại lệ",
+    "question": "Nếu bàn thắng bị từ chối, cầu thủ đã cởi áo ăn mừng có còn bị cảnh cáo không?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-018"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-018 yêu cầu cảnh cáo hành vi cởi áo ăn mừng kể cả khi bàn thắng bị từ chối. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q28",
+    "category": "Ngoại lệ",
+    "question": "Hậu vệ phạm lỗi tước cơ hội ghi bàn rõ rệt trong khu phạt đền của mình và trọng tài cho phạt đền. Khi nào hậu vệ nhận thẻ vàng thay vì thẻ đỏ?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-019"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-019 phân biệt cố chơi hoặc tranh chấp bóng với giữ, kéo, đẩy hay không có khả năng chơi bóng. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q29",
+    "category": "Ngoại lệ",
+    "question": "Cầu thủ cố ý dùng tay ngăn bàn nhưng đội đối phương vẫn ghi bàn nhờ trọng tài cho lợi thế. Có phải nhận thẻ vàng vì nỗ lực ngăn bàn đó không?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-017",
+      "law12-014"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-017 có ghi chú sửa luật và đoạn lợi thế. law12-014 cũng giải thích ngoại lệ không kỷ luật khi đội đối phương ghi bàn nhờ lợi thế sau lỗi DOGSO. Mỗi mục đủ căn cứ cho câu này. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  },
+  {
+    "id": "Q30",
+    "category": "Ngoại lệ",
+    "question": "Hậu vệ bắt đầu giữ tiền đạo ngoài khu phạt đền rồi tiếp tục giữ khi cả hai đã vào trong khu phạt đền, lúc bóng đang trong cuộc. Trọng tài cho quả phạt nào?",
+    "expected_section": "12.4",
+    "expected_ids": [
+      "law12-015"
+    ],
+    "label_status": "confirmed",
+    "label_note": "law12-015 nêu trường hợp giữ liên tục từ ngoài vào trong khu phạt đền và yêu cầu cho phạt đền. Đã được trợ lý đối chiếu với nội dung luật phiên bản 2026/27 theo yêu cầu người dùng ngày 24/11/2026."
+  }
+]

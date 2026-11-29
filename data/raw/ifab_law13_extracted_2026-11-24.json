@@ -1,0 +1,199 @@
+{
+  "law": 13,
+  "blocks": [
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "h2",
+      "text": "13.1 Types of free kick",
+      "ref": "H"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "Direct and indirect free kicks are awarded to the opposing team of a player, substitute, substituted or sent-off player, or team official guilty of an offence.",
+      "ref": "P001"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "h3",
+      "text": "Indirect free kick signal",
+      "ref": "H"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "The referee indicates an indirect free kick by raising the arm above the head; this signal is maintained until the kick has been taken and the ball touches another player, goes out of play or it is clear that a goal cannot be scored directly.",
+      "ref": "P002"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "An indirect free kick must be retaken if the referee fails to signal that the kick is indirect and the ball is kicked directly into the goal.",
+      "ref": "P003"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "h3",
+      "text": "Ball enters the goal",
+      "ref": "H"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "if a direct free kick is kicked directly into the opponents’ goal, a goal is awarded",
+      "ref": "P004"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "if an indirect free kick is kicked directly into the opponents’ goal, a goal kick is awarded",
+      "ref": "P005"
+    },
+    {
+      "anchor": "types-of-free-kick",
+      "tag": "p",
+      "text": "if a direct or indirect free kick is kicked directly into the team’s own goal, a corner kick is awarded",
+      "ref": "P006"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "h2",
+      "text": "13.2 Procedure",
+      "ref": "H"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "All free kicks are taken from the place where the offence occurred, except:",
+      "ref": "P007"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "indirect free kicks to the attacking team for an offence inside the opponents’ goal area are taken from the nearest point on the goal area line which runs parallel to the goal line",
+      "ref": "P008"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "free kicks to the defending team in their goal area may be taken from anywhere in that area",
+      "ref": "P009"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "free kicks for offences involving a player entering, re-entering or leaving the field of play without permission are taken from the position of the ball when play was stopped. However, if a player commits an offence off the field of play, play is restarted with a free kick taken on the boundary line nearest to where the offence occurred; for direct free kick offences, a penalty kick is awarded if this is within the offender’s penalty area",
+      "ref": "P010"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "where the Law designates another position (see Laws 3, 11, 12)",
+      "ref": "P011"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "The ball:",
+      "ref": "P012"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "must be stationary and the kicker must not touch the ball again until it has touched another player",
+      "ref": "P013"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "is in play when it is kicked and clearly moves",
+      "ref": "P014"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "Until the ball is in play, all opponents must remain:",
+      "ref": "P015"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "at least 9.15 m (10 yds) from the ball, unless they are on their own goal line between the goalposts",
+      "ref": "P016"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "outside the penalty area for free kicks inside the opponents’ penalty area",
+      "ref": "P017"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "Where three or more defending team players form a ‘wall’, all attacking team players must remain at least 1 m (1 yd) from the ‘wall’ until the ball is in play.",
+      "ref": "P018"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "A free kick can be taken by lifting the ball with a foot or both feet simultaneously.",
+      "ref": "P019"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "Feinting to take a free kick to confuse opponents is permitted as part of football.",
+      "ref": "P020"
+    },
+    {
+      "anchor": "procedure",
+      "tag": "p",
+      "text": "If a player, while correctly taking a free kick, deliberately kicks the ball at an opponent in order to play the ball again but not in a careless or reckless manner or using excessive force, the referee allows play to continue.",
+      "ref": "P021"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "h2",
+      "text": "13.3 Offences and sanctions",
+      "ref": "H"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "If, when a free kick is taken, an opponent is closer to the ball than the required distance, the kick is retaken unless the advantage can be applied; but if a player takes a free kick quickly and an opponent who is less than 9.15 m (10 yds) from the ball intercepts it, the referee allows play to continue. However, an opponent who deliberately prevents a free kick being taken quickly must be cautioned for delaying the restart of play.",
+      "ref": "P022"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "If, when a free kick is taken, an attacking team player is less than 1 m (1 yd) from a ‘wall’ formed by three or more defending team players, an indirect free kick is awarded.",
+      "ref": "P023"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "If, when a free kick is taken by the defending team inside its penalty area, any opponents are inside the penalty area because they did not have time to leave, the referee allows play to continue. If an opponent who is in the penalty area when the free kick is taken, or enters the penalty area before the ball is in play, touches or challenges for the ball before it is in play, the free kick is retaken.",
+      "ref": "P024"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "If, after the ball is in play, the kicker touches the ball again before it has touched another player, an indirect free kick is awarded; if the kicker commits a handball offence:",
+      "ref": "P025"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "a direct free kick is awarded",
+      "ref": "P026"
+    },
+    {
+      "anchor": "offences-and-sanctions",
+      "tag": "p",
+      "text": "a penalty kick is awarded if the offence occurred inside the kicker’s penalty area unless the kicker was the goalkeeper in which case an indirect free kick is awarded",
+      "ref": "P027"
+    }
+  ],
+  "changes": [],
+  "images": []
+}

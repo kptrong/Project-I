@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Server: keycdn
+Date: Tue, 24 Nov 2026 08:43:46 GMT
+Content-Length: 189974
+Connection: keep-alive
+Last-Modified: Fri, 15 May 2026 08:12:36 GMT
+Vary: Accept-Encoding
+ETag: "6a06d574-2e616"
+Cache-Control: max-age=604800
+Access-Control-Allow-Headers: *
+Access-Control-Allow-Methods: *
+Expires: Tue, 01 Dec 2026 08:43:46 GMT
+X-Edge-Location: sgsg
+Access-Control-Allow-Origin: *
+Content-Type: application/octet-stream
+Content-Disposition: attachment
+Accept-Ranges: bytes
+

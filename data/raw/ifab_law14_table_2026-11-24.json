@@ -1,0 +1,182 @@
+{
+  "edition": "2026/27",
+  "collected_on": "2026-11-24",
+  "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+  "image_path": "data/raw/ifab_law14_summary_2026-11-24.png",
+  "image_url": "https://static-3eb8.kxcdn.com/images/section/052026/PMMYExHYfkfkOKG.png",
+  "headers_en": [
+    "Outcome of the penalty kick",
+    "Goal scored from the kick",
+    "No goal scored from the kick"
+  ],
+  "transcription_note": "Chép chữ từ ảnh đã quan sát; xuống dòng nội bộ ô được chuẩn hóa. Gạch chân trong ảnh là nhấn mạnh/thay đổi, không phải gạch bỏ. Các context_en là nguyên văn bổ sung để giữ điều kiện, ngoại lệ. Không có bảng HTML trong khoản 14.3.",
+  "rows": [
+    {
+      "row_id": "R01",
+      "proposed_id": "law14-016",
+      "title_vi": "Bảng phạt đền: chỉ cầu thủ tấn công vào sớm",
+      "condition_en": "Encroachment only by attacking player(s)",
+      "goal_scored_en": "Impact: penalty is retaken\nNo impact: goal",
+      "no_goal_en": "Impact: indirect free kick\nNo impact: no retake",
+      "context_en": "a team-mate of the player taking the penalty kick is penalised for encroachment only if:\nthe encroachment clearly impacted on the goalkeeper; or\nthe encroaching player plays the ball or challenges an opponent for the ball and then scores, attempts to score or creates a goal-scoring opportunity",
+      "explanation_vi": "Chỉ cầu thủ tấn công vào sớm. Nếu bóng vào trực tiếp: có tác động thì đá lại, không tác động thì công nhận bàn. Nếu bóng không vào: có tác động thì phạt gián tiếp, không tác động thì không đá lại vì vào sớm. Tác động phải xét theo 14.2: ảnh hưởng rõ ràng tới thủ môn, hoặc cầu thủ vào sớm chơi/tranh bóng rồi ghi bàn, cố ghi bàn hoặc tạo cơ hội ghi bàn. Các lỗi đặc biệt như giả sút không hợp lệ được xử lý riêng.",
+      "context_refs": [
+        "P023",
+        "P024",
+        "P025"
+      ]
+    },
+    {
+      "row_id": "R02",
+      "proposed_id": "law14-017",
+      "title_vi": "Bảng phạt đền: chỉ cầu thủ phòng ngự vào sớm",
+      "condition_en": "Encroachment only by defending player(s)",
+      "goal_scored_en": "Impact: goal\nNo impact: goal",
+      "no_goal_en": "Impact: penalty is retaken\nNo impact: no retake",
+      "context_en": "a team-mate of the goalkeeper is penalised for encroachment only if:\nthe encroachment clearly impacted on the kicker; or\nthe encroaching player plays the ball or challenges an opponent for the ball and this prevents the opponents from scoring, attempting to score or creating a goal-scoring opportunity",
+      "explanation_vi": "Chỉ cầu thủ phòng ngự vào sớm. Nếu bóng vào trực tiếp, công nhận bàn dù có hay không có tác động. Nếu bóng không vào, có tác động thì đá lại; không tác động thì không đá lại vì vào sớm. Chỉ phạt khi việc vào sớm ảnh hưởng rõ ràng tới người sút, hoặc cầu thủ vào sớm chơi/tranh bóng và ngăn việc ghi bàn, cố ghi bàn hoặc tạo cơ hội ghi bàn.",
+      "context_refs": [
+        "P026",
+        "P027",
+        "P028"
+      ]
+    },
+    {
+      "row_id": "R03",
+      "proposed_id": "law14-018",
+      "title_vi": "Bảng phạt đền: hai đội vào sớm, phân biệt bên gây tác động",
+      "condition_en": "Encroachment by defending and attacking player(s)",
+      "goal_scored_en": "Impact by both defending and attacking player(s): penalty is retaken\nImpact by defending player(s) only: goal\nImpact by attacking player(s) only: penalty is retaken\nNo impact: goal",
+      "no_goal_en": "Impact by both defending and attacking player(s): penalty is retaken\nImpact by defending player(s) only: penalty is retaken\nImpact by attacking player(s) only: no retake\nNo impact: no retake",
+      "context_en": "a team-mate of the player taking the penalty kick is penalised for encroachment only if:\nthe encroachment clearly impacted on the goalkeeper; or\nthe encroaching player plays the ball or challenges an opponent for the ball and then scores, attempts to score or creates a goal-scoring opportunity\na team-mate of the goalkeeper is penalised for encroachment only if:\nthe encroachment clearly impacted on the kicker; or\nthe encroaching player plays the ball or challenges an opponent for the ball and this prevents the opponents from scoring, attempting to score or creating a goal-scoring opportunity\nthe player taking the penalty kick or a team-mate offends:\nif the ball enters the goal from the kick, the kick is retaken\nif the ball does not enter the goal from the kick, the referee stops play and restarts with an indirect free kick\nexcept for the following when play will be stopped and restarted with an indirect free kick, regardless of whether or not a goal is scored:\na penalty kick is kicked backwards\na team-mate of the identified kicker takes the kick; the referee cautions the player who took the kick\nfeinting to kick the ball once the kicker has completed the run-up (feinting in the run-up is permitted); the referee cautions the kicker\na player of both teams offends, the kick is retaken unless a player commits a more serious offence (e.g. 'illegal' feinting)",
+      "explanation_vi": "Cầu thủ cả hai đội vào sớm: nếu cả hai bên đều gây tác động thì đá lại, dù bóng có vào trực tiếp hay không. Nếu chỉ bên phòng ngự gây tác động: có bàn thì công nhận, không có bàn thì đá lại. Nếu chỉ bên tấn công gây tác động: có bàn thì đá lại; không có bàn thì bảng ghi không đá lại, nhưng vẫn xử phạt gián tiếp theo 14.2 khi lỗi tấn công thuộc diện bị phạt. Nếu không bên nào gây tác động: có bàn thì công nhận, không có bàn thì không đá lại vì vào sớm. Không hiểu no retake là luôn cho trận đấu tiếp tục. Tiêu chí tác động của từng bên ở 14.2 vẫn áp dụng; nếu có lỗi nghiêm trọng hơn, như giả sút không hợp lệ, xử lý lỗi đó.",
+      "context_refs": [
+        "P023",
+        "P024",
+        "P025",
+        "P026",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035",
+        "P044"
+      ]
+    },
+    {
+      "row_id": "R04",
+      "proposed_id": "law14-019",
+      "title_vi": "Bảng phạt đền: chỉ thủ môn vi phạm",
+      "condition_en": "Offence only by goalkeeper",
+      "goal_scored_en": "Goal",
+      "no_goal_en": "Not saved: penalty is not retaken (unless kicker is clearly impacted)\nSaved: penalty is retaken and warning for goalkeeper; caution for any further offence(s)",
+      "context_en": "the goalkeeper offends:\nif the ball enters the goal from the kick, a goal is awarded\nif the ball misses the goal or rebounds from the crossbar or goalpost(s), the kick is only retaken if the goalkeeper’s offence clearly impacted on the kicker\nif the ball is prevented from entering the goal by the goalkeeper, the kick is retaken\nIf the goalkeeper’s offence results in the kick being retaken, the goalkeeper is warned for the first offence in the game and cautioned for any subsequent offence(s) in the game",
+      "explanation_vi": "Chỉ thủ môn vi phạm: bóng vào trực tiếp thì công nhận bàn. Bóng không vào và không do thủ môn cứu (sút ra ngoài hoặc bật cột/xà): không đá lại, trừ khi lỗi thủ môn ảnh hưởng rõ ràng tới người sút. Bóng được thủ môn cứu: đá lại, lần đầu nhắc nhở thủ môn, các lần sau trong trận thẻ vàng. Theo 14.2, kỷ luật này áp dụng khi lỗi thủ môn làm quả sút phải đá lại, kể cả trường hợp sút hỏng bị ảnh hưởng rõ ràng.",
+      "context_refs": [
+        "P036",
+        "P037",
+        "P038",
+        "P039",
+        "P040"
+      ]
+    },
+    {
+      "row_id": "R05",
+      "proposed_id": "law14-020",
+      "title_vi": "Bảng phạt đền: thủ môn và người sút cùng vi phạm, xét ngoại lệ",
+      "condition_en": "Goalkeeper and kicker offend at the same time",
+      "goal_scored_en": "Penalty is retaken unless kicker commits one of the offences below",
+      "no_goal_en": "Penalty is retaken unless kicker commits one of the offences below",
+      "context_en": "Outcome of the penalty kick\nDouble touch by kicker\nGoal scored from the kick\nAccidental: penalty is retaken\nDeliberate: indirect free kick\nNo goal scored from the kick\nAccidental: indirect free kick; penalty is retaken if goalkeeper also offends\nDeliberate: indirect free kick\nOutcome of the penalty kick\nBall kicked backwards\nGoal scored from the kick\nIndirect free kick\nNo goal scored from the kick\nIndirect free kick\nOutcome of the penalty kick\n‘Illegal’ feinting\nGoal scored from the kick\nIndirect free kick and caution for kicker\nNo goal scored from the kick\nIndirect free kick and caution for kicker\nOutcome of the penalty kick\nWrong kicker\nGoal scored from the kick\nIndirect free kick and caution for wrong kicker\nNo goal scored from the kick\nIndirect free kick and caution for wrong kicker\nOutcome of the penalty kick\nUnsporting behaviour by kicker\nGoal scored from the kick\nIndirect free kick and caution for kicker\nNo goal scored from the kick\nIndirect free kick and caution for kicker\nthe player taking the penalty kick or a team-mate offends:\nif the ball enters the goal from the kick, the kick is retaken\nif the ball does not enter the goal from the kick, the referee stops play and restarts with an indirect free kick\nexcept for the following when play will be stopped and restarted with an indirect free kick, regardless of whether or not a goal is scored:\na penalty kick is kicked backwards\na team-mate of the identified kicker takes the kick; the referee cautions the player who took the kick\nfeinting to kick the ball once the kicker has completed the run-up (feinting in the run-up is permitted); the referee cautions the kicker\nIf, after the penalty kick has been taken:\nthe kicker deliberately touches the ball again before it has touched another player:\nan indirect free kick (or direct free kick for a handball offence) is awarded",
+      "explanation_vi": "Thủ môn và người sút cùng vi phạm: bảng quy định đá lại ở cả cột có bàn và không có bàn, trừ khi người sút phạm một trong các lỗi được liệt kê ở các hàng phía dưới. Phải đối chiếu từng hàng: hai chạm, đá ngược, giả sút không hợp lệ, sai người sút, hành vi phi thể thao của người sút. Với hai chạm vô tình: có bàn thì đá lại; không có bàn và thủ môn cũng vi phạm thì đá lại. Với cố ý hai chạm thì phạt gián tiếp (lỗi dùng tay: phạt trực tiếp theo 14.2). Đá ngược: phạt gián tiếp. Giả sút không hợp lệ, sai người sút hoặc hành vi phi thể thao của người sút: phạt gián tiếp kèm thẻ vàng cho người tương ứng. Không tự động phạt thẻ vàng chỉ vì hai người cùng vi phạm.",
+      "context_refs": [
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035",
+        "P045",
+        "P046",
+        "P047"
+      ]
+    },
+    {
+      "row_id": "R06",
+      "proposed_id": "law14-021",
+      "title_vi": "Bảng phạt đền: hai chạm vô tình hoặc cố ý",
+      "condition_en": "Double touch by kicker",
+      "goal_scored_en": "Accidental: penalty is retaken\nDeliberate: indirect free kick",
+      "no_goal_en": "Accidental: indirect free kick; penalty is retaken if goalkeeper also offends\nDeliberate: indirect free kick",
+      "context_en": "If, before the ball is in play, one of the following occurs:\nthe kicker accidentally kicks the ball with both feet simultaneously or the ball touches their non-kicking foot or leg immediately after the kick:\nif the ball enters the goal from the kick, the kick is retaken\nif the ball does not enter the goal from the kick, an indirect free kick is awarded\nIf, after the penalty kick has been taken:\nthe kicker deliberately touches the ball again before it has touched another player:\nan indirect free kick (or direct free kick for a handball offence) is awarded",
+      "explanation_vi": "Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.",
+      "context_refs": [
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P045",
+        "P046",
+        "P047"
+      ]
+    },
+    {
+      "row_id": "R07",
+      "proposed_id": "law14-022",
+      "title_vi": "Bảng phạt đền: sút ngược về phía sau",
+      "condition_en": "Ball kicked backwards",
+      "goal_scored_en": "Indirect free kick",
+      "no_goal_en": "Indirect free kick",
+      "context_en": "except for the following when play will be stopped and restarted with an indirect free kick, regardless of whether or not a goal is scored:\na penalty kick is kicked backwards",
+      "explanation_vi": "Đá phạt đền ngược về phía sau: phạt gián tiếp cho đội phòng ngự bất kể có hay không có bàn. Không tự thêm thẻ vàng chỉ từ lỗi đá ngược; hai cột của bảng đều ghi phạt gián tiếp.",
+      "context_refs": [
+        "P032",
+        "P033"
+      ]
+    },
+    {
+      "row_id": "R08",
+      "proposed_id": "law14-023",
+      "title_vi": "Bảng phạt đền: giả sút không hợp lệ sau chạy đà",
+      "condition_en": "‘Illegal’ feinting",
+      "goal_scored_en": "Indirect free kick and caution for kicker",
+      "no_goal_en": "Indirect free kick and caution for kicker",
+      "context_en": "except for the following when play will be stopped and restarted with an indirect free kick, regardless of whether or not a goal is scored:\nfeinting to kick the ball once the kicker has completed the run-up (feinting in the run-up is permitted); the referee cautions the kicker",
+      "explanation_vi": "Giả sút khi đã kết thúc chạy đà: phạt gián tiếp cho đội phòng ngự và thẻ vàng cho người sút, dù bóng có vào hay không. Động tác giả trong khi đang chạy đà được phép; phải giữ phân biệt này.",
+      "context_refs": [
+        "P032",
+        "P035"
+      ]
+    },
+    {
+      "row_id": "R09",
+      "proposed_id": "law14-024",
+      "title_vi": "Bảng phạt đền: đồng đội sút thay người đã xác định",
+      "condition_en": "Wrong kicker",
+      "goal_scored_en": "Indirect free kick and caution for wrong kicker",
+      "no_goal_en": "Indirect free kick and caution for wrong kicker",
+      "context_en": "except for the following when play will be stopped and restarted with an indirect free kick, regardless of whether or not a goal is scored:\na team-mate of the identified kicker takes the kick; the referee cautions the player who took the kick",
+      "explanation_vi": "Đồng đội của người sút đã được xác định lại thực hiện quả sút: phạt gián tiếp cho đội phòng ngự và thẻ vàng cho người đã sút sai, dù bóng có vào hay không. Thẻ được áp dụng cho người thực sự sút sai, không mặc nhiên cho người ban đầu được chỉ định.",
+      "context_refs": [
+        "P032",
+        "P034"
+      ]
+    },
+    {
+      "row_id": "R10",
+      "proposed_id": "law14-025",
+      "title_vi": "Bảng phạt đền: hành vi phi thể thao của người sút",
+      "condition_en": "Unsporting behaviour by kicker",
+      "goal_scored_en": "Indirect free kick and caution for kicker",
+      "no_goal_en": "Indirect free kick and caution for kicker",
+      "context_en": "",
+      "explanation_vi": "Hàng cuối bảng 14.3 quy định hành vi phi thể thao của người sút bị phạt gián tiếp và thẻ vàng cho người sút ở cả hai cột có bàn và không có bàn. Hàng này không nêu thêm ví dụ cụ thể; không tự suy rộng rằng mọi vi phạm của người sút đều thuộc hành vi phi thể thao.",
+      "context_refs": []
+    }
+  ]
+}

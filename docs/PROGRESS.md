@@ -1,5 +1,125 @@
 # Tiến độ dự án
 
+## 29/11/2026 — Hoàn thành buổi 3.2: chạy ứng dụng và năm câu sau duyệt
+
+- Người dùng báo đã hoàn thành bước 2. Đọc lại hướng dẫn, dữ liệu và mã hiện có; chạy bước 3 đã được yêu cầu từ đầu buổi. Dùng Python Conda ml_env, giữ nguyên bộ tìm kiếm, dữ liệu, nhãn câu hỏi và các báo cáo lịch sử.
+- Đọc/lọc đủ 71 mục approved, validator không có lỗi; khởi tạo lại TF-IDF bằng build_search_index trên tập hiện tại, ma trận (71, 618). Chạy đúng hai câu Điều 13, hai câu Điều 14 và câu Q11 việt vị tuần 2 đã chuẩn bị trong SESSION_3_2.md.
+- S01 top 3: law13-003 (0,5789), law12-001 (0,2490), law13-011 (0,2232). S02: law13-009 (0,6717), law13-008 (0,2589), law12-017 (0,2278). S03: law14-008 (0,4162), law14-021 (0,3914), law14-014 (0,3774). S04: law14-012 (0,4408), law14-021 (0,4089), law14-003 (0,4086). S05: law11-003 (0,5643), law11-001 (0,4877), law11-004 (0,4168).
+- Kết quả bộ năm câu: Hit@3 5/5, mã chấp nhận đứng đầu 4/5. Tất cả 15 kết quả có điểm dương, xếp giảm dần, tối đa ba mỗi câu; ID, khoản, nội dung, URL và phiên bản khớp dữ liệu nguồn. Đây là kiểm tra nhỏ, không suy rộng thành độ chính xác toàn bộ chatbot.
+- Chạy app.py bằng subprocess mới, đi qua menu 1, nhập liên tiếp năm câu, nhập 0 về menu rồi 0 thoát; mã thoát 0. Ứng dụng nạp 71 mục; phần hiển thị từng kết quả và thứ tự khớp hàm search_rules, gồm số khoản và URL. Lưu nguyên đầu ra dòng lệnh để truy lại.
+- Phân tích S04 chưa tốt: hỏi vị trí chân thủ môn nhưng mục đúng law14-003 ở hạng 3. Tính đóng góp TF-IDF thực tế: law14-012 được điểm nhiều từ đá/môn/thì/thủ; law14-021 được điểm cao từ chân/đá/thì. Các từ chung làm mục về hậu quả vi phạm và hai chạm đứng trước mục về vị trí. Chưa chỉnh thuật toán hoặc nhãn để thay đổi kết quả; cải thiện xử lý cụm từ/tách từ là hướng thử cho buổi sau và cần đánh giá lại.
+- Lưu báo cáo Markdown, JSON chi tiết và bản ghi app tại docs/results/session_3_2_after_approval_20261129_153247_533044.md, .json và .app.txt. Cập nhật README và SESSION_3_2 với trạng thái thực tế. **Buổi 3.2 đã hoàn thành các đầu ra được yêu cầu**; hạn chế còn lại là xếp hạng S04 và chất lượng chưa được đo trên tập Điều 13–14 rộng hơn.
+
+## 29/11/2026 — Hoàn thành bước 1: đối chiếu và duyệt 35 mục Điều 13–14 còn lại
+
+- Theo yêu cầu người dùng, thực hiện bước 1 để hoàn thành phần đối chiếu/duyệt của buổi 3.2. Đọc lại AGENTS, README, tiến độ, bảng đối chiếu, dữ liệu, validator và bộ lọc. Không sửa mã hai TODO người dùng đã hoàn thành.
+- Mở lại trang Điều 13, Điều 14 và thay đổi luật IFAB, xác nhận hiển thị 2026/27. Kiểm tra mã băm hai HTML và ảnh bảng 14.3 đã lưu khớp hồ sơ nguồn; phân tích độc lập các article, loại phần gạch bỏ, giữ phần thêm. Bản trích khớp đủ 27 đoạn Điều 13 và 52 đoạn Điều 14. Mở lại ảnh chính thức, đọc đủ 10 hàng và hai cột kết quả với các nhánh tác động, hai chạm, cùng vi phạm và kỷ luật.
+- Đối chiếu từng mục với nguyên văn/diễn giải, ID, khoản, URL và phiên bản. Không đưa câu tự động cảnh cáo khi thủ môn/người sút cùng vi phạm đã bị xóa trở lại. Giữ nguyên ngoại lệ no retake vẫn phải xét phạt gián tiếp và ngoại lệ thủ môn cùng vi phạm khi vô tình hai chạm. Bảng LAW13_14_REVIEW.md có ghi chú đối chiếu riêng cho cả 35 mục trong đợt này.
+- Chỉnh đúng ba trường explanation_vi: law14-007 thay “sút lại” bằng ra tín hiệu lần nữa cho thực hiện quả phạt đền (quả sút chưa diễn ra); law14-008 và law14-021 thay cách dịch hẹp “cẳng chân” bằng “bàn chân hoặc phần chân không dùng sút” để bao quát foot or leg. Đồng bộ duy nhất explanation_vi của R06 trong bản chép bảng đầu vào bài tập. Không sửa ô nguyên văn, ảnh, HTML, ID, section, original_text, source_url hoặc edition.
+- Chuyển đúng 35 mục còn draft sang approved sau đối chiếu. 35 mục Điều 11–12 và law13-009 đã duyệt trước đó giữ nguyên. Preview cũ và ánh xạ nguồn giữ nguyên. Dữ liệu chính hiện có 71 approved, 0 draft: Điều 11 có 4, Điều 12 có 31, Điều 13 có 11, Điều 14 có 25.
+- Chạy CLI validate_data.py trong Conda ml_env: 71 mục hợp lệ, mã thoát 0. Kiểm tra bộ lọc: lấy đủ 71 approved; trên bản sao trong bộ nhớ, chuyển một mục thành draft thì mục đó bị loại và còn 70 mục. Chạy lại hai hàm bài tập với nguồn vào đã đồng bộ: 10/10 hàng khớp từng trường sau chuẩn hóa khoảng trắng. Không cần tạo preview mới hoặc thay đổi môi trường.
+- Lưu mã băm trước/sau, danh sách 35 ID, các trường thay đổi, ghi chú từng mục và kết quả kiểm tra tại docs/results/session_3_2_review_20261129.json. Cập nhật README, SESSION_3_2, bảng đối chiếu và hồ sơ nguồn; báo cáo trước duyệt giữ nguyên làm lịch sử.
+- **Bước 1 hoàn thành.** Còn bước khởi động lại ứng dụng để tạo lại chỉ mục và chạy/lưu bộ năm câu sau duyệt (hai Điều 13, hai Điều 14, một việt vị tuần 2). Chưa chạy bộ năm câu trong nhiệm vụ này, chưa công bố chất lượng tìm kiếm Điều 13–14 hoặc kết luận toàn bộ buổi 3.2 hoàn thành.
+
+## 24/11/2026 — Đối chiếu và duyệt riêng law13-009 theo yêu cầu người dùng
+
+- Người dùng giao trợ lý thực hiện việc đối chiếu vừa hướng dẫn cho law13-009. Đọc lại hướng dẫn, tài liệu liên quan, dữ liệu và công cụ kiểm tra; phạm vi duyệt là đúng mục này.
+- Mở lại nguồn IFAB chính thức khoản 13.3: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions, trang hiển thị bản 2026/27. Kiểm tra bản HTML đã lưu có SHA-256 khớp hồ sơ nguồn, mùa đang chọn 2026/27; nguyên văn mục khớp đoạn P022 trong article offences-and-sanctions, không có thẻ thêm/xóa trong đoạn.
+- Đối chiếu diễn giải: giữ quy tắc đá lại khi đối phương không đủ khoảng cách và ngoại lệ lợi thế; giữ ngoại lệ cho tiếp tục khi chủ động đá nhanh bị đối phương cách dưới 9,15 m chặn bóng; giữ thẻ vàng vì trì hoãn khi đối phương cố ý ngăn đá nhanh. Nguyên văn và diễn giải hiện có đầy đủ, không cần sửa nội dung.
+- Chỉ đổi review_status của law13-009 từ draft sang approved bằng thay thế byte cục bộ. So sánh trước/sau: các trường khác của mục này và toàn bộ 70 mục khác giữ nguyên. Không sửa bản preview.
+- Chạy CLI validate_data.py bằng Python Conda ml_env: 71 mục hợp lệ, mã thoát 0. Kiểm tra filter_approved_rules: 36 approved, có law13-009; còn 35 draft. Cập nhật trạng thái trong bảng đối chiếu, README và phần đầu hướng dẫn buổi học.
+- Bước tiếp theo: đối chiếu 10 mục Điều 13 và 25 mục Điều 14 còn draft. Chưa chạy bộ năm câu sau duyệt vì các mục kỳ vọng khác còn chưa duyệt; buổi 3.2 chưa hoàn thành toàn bộ.
+
+## 24/11/2026 — Kiểm tra hai hàm bài tập Điều 14 đã được người dùng hoàn thành
+
+- Đọc lại hướng dẫn, trạng thái dự án, mã bài tập và bản ghép thử hiện có. Cả row_to_original_text() và to_rule_record() đã có phần triển khai; giữ nguyên code người dùng.
+- Chạy kiểm tra trực tiếp trong Conda ml_env với đủ 10 hàng bảng: nguyên văn và các trường ánh xạ khớp từng mục đã chuẩn bị sau chuẩn hóa khoảng trắng; giữ đúng thứ tự hai cột, ngữ cảnh, ID, khoản, URL, phiên bản và trạng thái draft. Các bản ghép trong bộ nhớ đều đạt validate_data và mục bài tập được loại khỏi danh sách approved.
+- Chạy CLI validate_data.py cho data/processed/rules.json và data/drafts/rules_law14_table_preview.json: cả hai có 71 mục hợp lệ, mã thoát 0. Bản preview hiện khớp dữ liệu chính; 35 approved và 36 draft. Mã băm hai tệp trước/sau kiểm tra không đổi. Không tạo thêm preview, không ghi đè hoặc tự duyệt dữ liệu.
+- Phần code hai TODO đã được kiểm tra. Bước tiếp theo: người dùng đối chiếu từng mục Điều 13–14 qua docs/LAW13_14_REVIEW.md, bắt đầu với law13-009; chỉ chuyển mục thực sự đã kiểm tra trong data/processed/rules.json sang approved và chạy lại validator. Sau khi duyệt dữ liệu cần dùng, khởi động lại TF-IDF và chạy bộ năm câu đã chuẩn bị. Chưa thực hiện kiểm tra tìm kiếm sau duyệt vì 36 mục mới vẫn draft.
+
+## 24/11/2026 — Hoàn thành ghép nguyên văn một hàng bảng Điều 14
+
+- Triển khai `row_to_original_text()` trong `law13_14_draft_exercise.py`, xóa chú thích TODO 1: ghép tên bảng, tình huống, tiêu đề và nội dung hai cột kết quả bằng xuống dòng; thêm ngữ cảnh khi có, giữ nguyên chữ và các nhánh trong từng ô.
+- Kiểm tra trực tiếp bằng Python của Conda `ml_env`: cả 10 hàng nguồn khớp `original_text` đã chuẩn bị sau chuẩn hóa khoảng trắng; các trường hợp ngữ cảnh rỗng, thiếu và chứa khoảng trắng/xuống dòng đều đạt, mã thoát 0. Lần gọi kiểm tra đầu bằng `conda run ... python -c` lỗi truyền dấu ngoặc kép trên PowerShell; lần truyền stdin qua `conda run` không có đầu ra xác nhận, nên kết quả trên lấy từ lần chạy trực tiếp Python của `ml_env`.
+- Hạn chế: chưa kiểm tra luồng tạo bản ghép thử vì TODO 2 vẫn chưa triển khai. Bước tiếp theo là hoàn thành `to_rule_record()` khi được yêu cầu, rồi chạy chương trình tạo bản ghép thử.
+
+## 24/11/2026 — Buổi 3.2: chuẩn bị Điều 13–14, chờ bài tập và duyệt dữ liệu
+
+- Đọc lại AGENTS.md, README, mô tả dự án, tiến độ, rules.json và bộ đọc/lọc, chuẩn bị văn bản, TF-IDF, validator, bài tập Điều 12, chương trình đánh giá hiện có. Giữ môi trường Conda ml_env; không cài gói hay tạo môi trường mới.
+- Xác minh hai trang IFAB Điều 13, Điều 14 và trang thay đổi đang dùng 2026/27, khớp dữ liệu Điều 11–12. Lưu nguyên HTML, header HTTP và ảnh bảng 14.3, kèm thông tin truy nguồn/SHA-256 trong data/raw/IFAB_LAW13_14_SOURCE.md. Cả bốn nguồn tải HTTP 200. Curl gặp lỗi DNS và kiểm tra thu hồi chứng chỉ khi đầu tiên tải; lượt sau dùng IP đã phân giải, HTTPS kiểm tra chứng chỉ và --ssl-revoke-best-effort để lưu thành công.
+- Kiểm tra CSS thêm/gạch bỏ, đối chiếu trang thay đổi chính thức và mở ảnh bảng gốc. Giữ nội dung thêm về vô tình hai chạm, từ deliberately; loại câu gạch bỏ về tự động cảnh cáo khi thủ môn và người sút cùng vi phạm. Điều 13 không có thẻ thay đổi trong các article của bản thu thập. Ảnh bảng 14.3 có phần gạch dưới, không nhầm thành xóa.
+- Tạo hai bản trích nguồn đánh số đoạn, bản chép 10 hàng bảng và ánh xạ data/drafts/law13_14_record_map.json. Bảng docs/LAW13_14_REVIEW.md phủ cả ba khoản Điều 13 và phần mở đầu, ba khoản Điều 14; truy được từng đoạn Pxxx/hàng Rxx tới ID. Phần mở đầu không có số được ghi 14 (Introduction), không tạo số 14.0. law13-007 giữ cả ngữ cảnh 13.2 và chế tài 13.3, số khoản chính 13.3.
+- Bổ sung 36 mục draft vào data/processed/rules.json: 11 mục Điều 13 và 25 mục Điều 14, đủ chín trường, nguyên văn, diễn giải tiếng Việt, điều kiện/ngoại lệ. Các hàng bảng giữ tên cột và mọi nhánh. Riêng R05 giữ cả các hàng dẫn chiếu phía dưới; R03 giải thích no retake không mặc nhiên có nghĩa tiếp tục trận đấu; R06 giữ ngoại lệ thủ môn cũng vi phạm và ngữ cảnh dùng tay. Toàn bộ 35 mục cũ giữ nguyên; mã băm tái dựng chúng khớp ba2544d9f898dfe42c2553c129e93589c7c8d469d2d1809965ef68a908183ee3.
+- Tạo law13_14_draft_exercise.py với hai TODO có đầu vào, đầu ra, gợi ý: ghép hàng bảng thành nguyên văn có tên cột; ánh xạ dict chín trường, giữ draft. Phần chạy dùng lại load_rules, validate_data, filter_approved_rules, thay đúng ID trong bản ghép thử để tránh mã trùng, từ chối ghi đè đầu ra. Chưa tự triển khai hai TODO của người dùng. Chạy khung qua subprocess xác nhận dừng tại TODO 1, mã thoát 2, chưa tạo preview; biên dịch cú pháp thành công.
+- Chạy validator trong ml_env: 71 mục hợp lệ, không thiếu trường/mã trùng/sai trạng thái/khác phiên bản. Kiểm tra từng đoạn ánh xạ có trong original_text: đủ 27 đoạn Điều 13, 52 đoạn Điều 14; đủ 10 hàng bảng. Tất cả mục mới vẫn draft. Lọc còn 35 approved, không có ID mới trong chỉ mục; ma trận TF-IDF (35, 558).
+- Chạy 31 kiểm tra hồi quy hiện có, tất cả đạt. Một số kiểm tra dùng tệp tạm hệ thống nên chạy với quyền ngoài sandbox đã cho phép. Chạy app.py nhập 0, mã thoát 0, hiển thị đúng 35 mục approved và không hiển thị ID draft, dữ liệu giữ nguyên. Chỉnh dòng trạng thái ứng dụng thành mô tả chung về tra cứu mục đã duyệt để vẫn đúng khi người dùng duyệt các điều mới sau này.
+- Chạy riêng một câu hồi quy về nhận bóng từ ném biên: law11-003 đứng đầu (0,6145), tiếp theo law11-004 (0,4037), law11-001 (0,3672); khoản và URL khớp dữ liệu. Đây chưa phải bộ năm câu sau duyệt. Chi tiết lưu tại docs/results/session_3_2_preapproval_20261124.json; kết quả đánh giá cũ giữ nguyên.
+- Thêm docs/SESSION_3_2.md: giải thích cách chia đoạn Điều 13, chuyển hàng hai chạm Điều 14, thao tác dict/for/f-string, lệnh Windows và kế hoạch năm câu sau duyệt. Cập nhật README và bảng đối chiếu.
+- **Còn chờ:** người dùng viết hai TODO và gửi code để được góp ý/chạy thử; người dùng đối chiếu 36 mục và chỉ duyệt từng mục đã xác nhận. Sau đó khởi động lại chỉ mục và chạy/lưu hai câu Điều 13, hai câu Điều 14, một câu việt vị Q11 tuần 2, ghi cả trường hợp tìm chưa đúng. Chưa có kết quả tìm kiếm sau duyệt Điều 13–14; chưa đánh dấu buổi 3.2 hoàn thành. Kiểm tra cấu trúc và độ phủ không thay thế duyệt diễn giải.
+
+## 24/11/2026 — Đối chiếu và xác nhận toàn bộ retrieval_questions.json theo yêu cầu
+
+- Người dùng giao trợ lý tự đối chiếu file câu hỏi. Đọc lại hướng dẫn, tài liệu, bộ câu hỏi, dữ liệu luật đã duyệt và mã đánh giá. Kiểm tra từng câu với nội dung của các expected_ids, gồm các điều kiện/ngoại lệ ở câu hỏi thủ môn, dùng tay, DOGSO, lợi thế, bắt đầu lại trận đấu và việt vị.
+- Các expected_ids hiện có phù hợp với nội dung câu hỏi. Giữ danh sách ID, nội dung, nhóm và số khoản của cả 30 câu. Q29 tiếp tục chấp nhận law12-017 hoặc law12-014 vì mỗi mục đều có đủ căn cứ về lợi thế dẫn tới bàn thắng trong tình huống được hỏi.
+- Xác nhận thêm 15 nhãn Q16–Q30 từ pending sang confirmed. Q01–Q15 tiếp tục confirmed như người dùng đã xác nhận. Cập nhật label_note của từng câu, giữ căn cứ nội dung, thay phần ghi chờ xác nhận bằng thông tin trợ lý đã đối chiếu theo yêu cầu người dùng ngày 24/11/2026.
+- Đọc lại file bằng load_questions, đủ 30 mã duy nhất, tất cả expected_ids tồn tại, thuộc các mục approved, khớp số khoản và phiên bản 2026/27. Dữ liệu luật giữ nguyên mã băm ba2544d9f898dfe42c2553c129e93589c7c8d469d2d1809965ef68a908183ee3. Chạy validate_data.py trong Conda ml_env, 35 mục hợp lệ, mã thoát 0.
+- Chạy evaluate_retrieval.py bằng Conda ml_env, đủ điều kiện chấm 30/30 câu, bỏ qua 0 câu, Hit@3 theo ID = 30/30 = 100%. Điều 11 đạt 15/15, Điều 12 đạt 15/15. Báo cáo mới tại docs/results/by_id/hit_at_3_ids_20261124_150225_120880.md, mã thoát 0.
+- Đếm thứ hạng mã được chấp nhận, có 25/30 câu đúng ở vị trí đầu, gồm 10/15 câu Điều 11 và 15/15 câu Điều 12. Q02, Q04, Q08, Q09, Q14 có mã đúng đứng sau vị trí đầu. Kiểm tra mã băm câu hỏi/dữ liệu trong báo cáo khớp các file hiện tại.
+- Cập nhật README và hướng dẫn đánh giá về 30 nhãn confirmed cùng kết quả thực tế. Phần đối chiếu nhãn và đánh giá trên bộ 30 câu đã hoàn thành. Bước tiếp theo là phân tích các câu chưa đúng ở vị trí đầu và mở rộng đánh giá bằng các cách hỏi khác.
+
+## 24/11/2026 — Bổ sung câu hỏi Điều 12 vào bộ đánh giá theo ID
+
+- Người dùng chỉ ra 15 câu hiện tại đều thuộc Điều 11. Xác nhận đây là bộ kế thừa từ tuần 2. Đọc lại tài liệu, mã đánh giá, bộ kiểm tra và dữ liệu Điều 12 đã duyệt, mở nguồn IFAB chính thức phiên bản 2026/27 để đối chiếu.
+- Thêm 15 câu Q16–Q30 vào `data/evaluation/retrieval_questions.json`, gồm 5 câu trực tiếp, 5 câu diễn đạt lại và 5 câu về ngoại lệ. Phủ các khoản 12.1–12.5, dựa vào các nhóm dữ liệu đã duyệt. Ghi expected_ids và căn cứ trong label_note trước khi chạy tìm kiếm.
+- Các nhãn mới là pending. Q29 chấp nhận law12-017 hoặc law12-014 vì cả hai mục đều có nội dung đủ trả lời về lợi thế dẫn tới bàn thắng sau nỗ lực dùng tay ngăn bàn không thành công. Các câu khác có một mã đề xuất. Chưa coi bộ 15 câu mới là đánh giá toàn diện mọi nhóm Điều 12.
+- Giữ đúng nội dung, mã và nhãn của 15 câu Điều 11 cũ. Người dùng đã xác nhận cả 15 câu trước lượt bổ sung này. Bộ hiện có 30 mã duy nhất, 15 confirmed và 15 pending. Tất cả mã đáp án mới tồn tại, thuộc Điều 12, ở trạng thái approved và cùng phiên bản 2026/27. Mã băm rules.json vẫn là ba2544d9f898dfe42c2553c129e93589c7c8d469d2d1809965ef68a908183ee3.
+- Sửa riêng kiểm tra hiển thị bảng nhãn pending để tạo trạng thái pending trên bản sao đầu vào kiểm tra. Bộ kiểm tra nhờ đó hoạt động độc lập với việc người dùng xác nhận các nhãn trong bộ dữ liệu thật.
+- Chạy 17 kiểm tra trong test_evaluate_retrieval.py bằng Conda ml_env, tất cả đạt, mã thoát 0. Chạy evaluate_retrieval.py trên bộ 30 câu, mã thoát 0. Báo cáo ghi đủ điều kiện 15/30 câu, Hit@3 theo ID 15/15 trên các câu Điều 11 đã xác nhận. Các câu Điều 12 hiển thị kết quả thật nhưng chưa được chấm vì nhãn còn pending.
+- Báo cáo mới lưu tại `docs/results/by_id/hit_at_3_ids_20261124_145208_022519.md`. Trong lần chạy thử này, mã đề xuất của mỗi câu Điều 12 đều xuất hiện trong top 3. Đây là đối chiếu dự đoán với nhãn đề xuất, chưa công bố tỷ lệ chính thức cho Điều 12.
+- Cập nhật README và docs/RETRIEVAL_EVALUATION_BY_ID.md với bảng câu hỏi Điều 12, số lượng và trạng thái hiện tại. Bước tiếp theo là người dùng đối chiếu nhãn Q16–Q30 và xác nhận từng câu rồi chạy lại để chấm cả hai điều luật.
+
+## 20/11/2026 — Xác nhận trạng thái sau lần chạy đánh giá của người dùng
+
+- Đọc báo cáo `docs/results/by_id/hit_at_3_ids_20261120_153114_432712.md`, thời điểm 15:31:14 UTC+07. Mã băm dữ liệu luật và bộ câu hỏi khớp tệp hiện tại.
+- Dữ liệu có 35 mục approved, gồm 4 mục Điều 11 và 31 mục Điều 12. Phần bổ sung, đối chiếu và duyệt dữ liệu của buổi 3.1 đã hoàn thành.
+- Người dùng đã xác nhận nhãn Q01. Bộ câu hỏi có 1 confirmed và 14 pending. Báo cáo chấm 1/15 câu, đạt 1/1 = 100%. Tỷ lệ này áp dụng cho một câu đã xác nhận.
+- Phần còn lại của công việc đánh giá theo ID là xác nhận 14 nhãn và chạy lại khi muốn chấm đủ 15 câu. Lượt này kiểm tra báo cáo và đối chiếu mã băm, không chạy lại bộ tìm kiếm hoặc kiểm tra đã đạt trước đó.
+
+## 20/11/2026 — Trợ lý tự đối chiếu và duyệt lại law12-016, law12-017
+
+- Người dùng giao trợ lý tự đối chiếu hai mục sau khi trao đổi về trạng thái draft chờ duyệt lại. Đã thực hiện đối chiếu và duyệt lại riêng hai mục theo yêu cầu này.
+- Mở lại trang Điều 12 và trang thay đổi luật chính thức IFAB 2026/27. Kiểm tra dấu gạch bỏ của ba ví dụ trì hoãn, cụm dùng tay ngăn bàn không thành công và các phần bổ sung về điều kiện quá mức, dẫn chiếu Điều 3/15/16 và lợi thế dẫn tới bàn thắng.
+- Đối chiếu nguyên văn từng đoạn/tiêu đề và các ghi chú data-explanation với bản HTML đã lưu, sau khi loại chữ trong deletedexplanation. law12-016 khớp 23 phần, law12-017 khớp 17 phần. Mã băm bản nguồn sau chuẩn hóa xuống dòng khớp mốc đã xác minh.
+- Đối chiếu bản diễn giải. law12-016 giữ danh sách riêng cho cầu thủ/dự bị, hai lỗi riêng biệt đáng nhận hai thẻ và điều kiện trì hoãn quá mức. law12-017 giữ các ngoại lệ phạt đền, phân biệt dùng tay cố ý/không cố ý, mẹo chuyền bóng cho thủ môn và ngoại lệ lợi thế dẫn đến bàn thắng. Phần nhắc nội dung bị gạch bỏ được trình bày là lịch sử sửa luật.
+- Chỉ đổi review_status của law12-016 và law12-017 từ draft sang approved trong rules.json. Kiểm tra toàn bộ JSON trước/sau xác nhận đây là hai trường duy nhất thay đổi. Tổng dữ liệu có 35 mục approved, 0 draft.
+- Chạy validate_data.py bằng Python Conda ml_env, 35 mục hợp lệ, mã thoát 0. Bộ lọc trả đủ 35 mục và chỉ mục TF-IDF có kích thước (35, 558).
+- Câu thử về trì hoãn quá mức trả law12-016 đứng đầu, điểm 0.605024. Câu thử về thẻ vàng phi thể thao và ngoại lệ phạt đền trả law12-017 đứng thứ hai, điểm 0.333796. Đã đối chiếu số khoản, URL và nội dung các kết quả với JSON. Chạy app.py nhập hai câu liên tiếp, quay về menu và thoát, mã thoát 0.
+- Cập nhật README, bảng duyệt và hồ sơ nguồn về kết quả duyệt lại. Code Hit@3 theo expected_ids và dữ liệu nhãn đánh giá giữ nguyên. Có 15 nhãn pending, 0 confirmed. Việc xác nhận nhãn đánh giá là bước riêng tiếp theo.
+
+## 20/11/2026 — Điều chỉnh yêu cầu sửa dữ liệu theo định dạng thêm/xóa IFAB
+
+- Đọc lại hướng dẫn, trạng thái dự án, hồ sơ nguồn, hai mục luật hiện tại, bộ kiểm tra dữ liệu và phần chấm theo ID. Đối chiếu trực tiếp trang chính thức `https://www.theifab.com/law-changes/latest/`, phiên bản 2026/27, nhóm sửa khoản 12.4.
+- Trang thay đổi luật đánh dấu gạch bỏ cả ba ví dụ trì hoãn và cụm dùng tay ngăn bàn không thành công. Phần thêm làm rõ điều kiện trì hoãn quá mức, dẫn chiếu Điều 3, 15, 16 và ngoại lệ khi lợi thế dẫn tới bàn thắng. Yêu cầu bổ sung trước đó xuất phát từ việc đọc mất định dạng gạch bỏ.
+- Kiểm tra xác nhận bốn nội dung chưa được đưa vào dữ liệu như các trường hợp thẻ vàng còn hiệu lực. Hai mục hiện tại có phần giải thích lịch sử gạch bỏ và ghi chú IFAB. Theo nhánh “nếu chưa thêm, giữ nội dung hiện tại”, giữ nguyên original_text, explanation_vi và các trường khác của law12-016, law12-017. Cả hai tiếp tục là draft.
+- Phần chỉnh trong lượt này gồm hồ sơ nguồn `data/raw/IFAB_LAW12_SOURCE.md` và nhật ký `docs/PROGRESS.md`. Dữ liệu vẫn có 35 mục, 33 approved và 2 draft. Mã băm rules.json giữ nguyên `15d6ccc7463dc3c430c5b8d27c96880f8f283a8fc2d558427cd024d81754eb8d`.
+- Chạy lại CLI validate_data.py trong Conda ml_env, 35 mục hợp lệ, mã thoát 0. Kiểm tra lại bốn trường hợp chấm theo ID cho kết quả True, True, False, False, gồm cả trả sai mục dù cùng số khoản. Mã nguồn đánh giá và bộ nhãn expected_ids khớp mã băm trước lượt điều chỉnh này.
+- Hit@3 tiếp tục chấm theo expected_ids. Hai mục luật và 15 nhãn ID đề xuất vẫn chờ người dùng đối chiếu/xác nhận như trạng thái đã ghi trong lần sửa trước.
+
+## 20/11/2026 — Đối chiếu phiên bản Điều 12 và sửa Hit@3 theo mã mục
+
+- Đọc hướng dẫn, README, PROJECT_BRIEF, tiến độ, hồ sơ nguồn, dữ liệu hiện tại, bảng câu hỏi và bộ đánh giá. Đối chiếu trang IFAB chính thức với bản HTML 2026/27 đã lưu.
+- Phát hiện cả ba ví dụ trì hoãn được yêu cầu và cụm dùng tay ngăn bàn không thành công đều nằm trong `deletedexplanation` của bản 2026/27. Ghi rõ dấu hiệu HTML và ghi chú sửa luật trong hồ sơ nguồn. Bản văn do công cụ web đọc có thể vẫn hiển thị nội dung bị gạch bỏ.
+- Cập nhật `law12-016` với nguyên văn ghi chú IFAB về trì hoãn và diễn giải rõ các ví dụ đã bị gạch bỏ, dẫn chiếu các quy định hiện hành và điều kiện trì hoãn quá mức. Cập nhật `law12-017` với nguyên văn đoạn Advantage, ghi chú IFAB và diễn giải điều kiện lợi thế dẫn đến bàn thắng. Cách cập nhật giữ đúng phiên bản 2026/27, thay vì đưa các dòng bị gạch bỏ trở lại danh sách thẻ vàng hiện hành.
+- Đặt đúng hai mục này về `draft`. ID, số khoản, nguồn và phiên bản giữ đúng dữ liệu. Các mục khác khớp dữ liệu trước lần sửa. Tổng có 35 mục, gồm 33 approved và 2 draft. Hai mục được lọc trước TF-IDF, ma trận chỉ mục `(33, 533)`.
+- Thay phép chấm theo section bằng `has_expected_id(results, expected_ids)`, xét giao của các ID trong tối đa ba kết quả với danh sách mã được chấp nhận. Một câu chỉ đóng góp tối đa một lần đạt.
+- Tạo `data/evaluation/retrieval_questions.json` từ 15 câu tuần 2, đề xuất ID bằng cách đối chiếu nội dung từng câu với dữ liệu Điều 11. Giữ expected_section làm ngữ cảnh và đánh dấu cả 15 nhãn ID mới là pending, chờ người dùng xác nhận. Bộ câu hỏi Markdown và báo cáo tuần 2 được giữ làm mốc lịch sử.
+- Chỉ chấm các nhãn confirmed có danh sách mã hợp lệ. Một câu confirmed vẫn nằm trong mẫu số nếu mục kỳ vọng đang draft và chưa có trong chỉ mục, báo cáo ghi rõ điều này. Nhãn pending có hit=None và được loại khỏi mẫu số. Mã không tồn tại hoặc nhãn sai cấu trúc được báo lỗi. Tập câu hỏi rỗng được xử lý, tỷ lệ nội bộ là 0.0 và báo cáo ghi chưa công bố tỷ lệ khi mẫu số bằng 0.
+- Chạy công cụ kiểm tra dữ liệu bằng Python của Conda ml_env, 35 mục hợp lệ, mã thoát 0. Chạy 31 kiểm tra tự động, tất cả đạt. Lượt đầu trong sandbox bị chặn ghi các tệp tạm, lượt chạy ngoài sandbox được cấp quyền hoàn thành. Các kiểm tra bao gồm bốn trường hợp yêu cầu, giới hạn top 3, nhiều ID đúng, nhãn pending, mục chưa có trong chỉ mục, dữ liệu nhãn sai, nguồn kết quả sai, tập rỗng, đọc bảng cũ và từ chối ghi đè báo cáo.
+- Kiểm tra trực tiếp bốn đầu vào mô phỏng cho kết quả True, True, False, False lần lượt với mã đúng đầu tiên, mã đúng thứ hai, kết quả rỗng và sai mã cùng số khoản. Tổng hợp 2/4 = 50% trên các đầu vào kiểm tra. Đây là kiểm tra logic, tách với kết quả tìm kiếm thực tế.
+- Chạy `evaluate_retrieval.py` trên 15 câu đề xuất, đủ điều kiện chấm 0/15, bỏ qua 15 nhãn pending, chưa công bố tỷ lệ. Báo cáo cuối lưu riêng tại `docs/results/by_id/hit_at_3_ids_20261120_review.md`, có top 3 thực tế, trạng thái nhãn, lý do bỏ qua và mã băm dữ liệu/câu hỏi. Lần chạy thử trước đó cũng nằm trong thư mục by_id. Các báo cáo tuần 2 giữ nguyên.
+- Chạy trực tiếp app.py với câu hỏi ăn mừng cởi áo, quay về menu rồi thoát, mã thoát 0. Kết quả đứng đầu là law12-018, ứng dụng hiển thị khoản 12.4 và nguồn. Xác nhận hai mục draft không nằm trong chỉ mục.
+- Cập nhật README, bảng duyệt Điều 12 và thêm `docs/RETRIEVAL_EVALUATION_BY_ID.md`. Đang chờ người dùng đối chiếu hai mục luật sửa và xác nhận các expected_ids đề xuất trước khi duyệt lại/chấm chính thức.
+
 ## 19/11/2026 — Hoàn thành buổi 3.1, duyệt toàn bộ dữ liệu Điều 12 theo yêu cầu
 
 - Người dùng yêu cầu trợ lý kiểm tra và hoàn thành toàn bộ các mục draft còn lại để kết thúc buổi 3.1. Đã đối chiếu 29 mục còn lại theo phạm vi được giao và duyệt từng mục đạt kiểm tra.

@@ -1,0 +1,407 @@
+CHATBOT GIẢI THÍCH LUẬT BÓNG ĐÁ BẰNG TIẾNG VIỆT
+Project 1 cá nhân tại HUST — thời gian dự kiến: 8 tuần.
+Phạm vi dự kiến: giải thích các luật cơ bản của bóng đá sân 11 người bằng tiếng Việt, dựa trên tài liệu có nguồn và phiên bản rõ ràng.
+Trạng thái: tra cứu TF-IDF từ các mục luật đã được duyệt.
+Ở menu, nhập 0, thoat, thoát, exit, quit hoặc q để thoát; hoặc nhấn Ctrl+C.
+
+Mã: law11-001
+Tiêu đề: Vị trí việt vị
+Nguồn: https://www.theifab.com/laws/latest/offside/#offside-position
+
+Mã: law11-002
+Tiêu đề: Hành vi việt vị và các điều kiện liên quan
+Nguồn: https://www.theifab.com/laws/latest/offside/#offside-offence
+
+Mã: law11-003
+Tiêu đề: Các trường hợp nhận bóng trực tiếp không bị phạt việt vị
+Nguồn: https://www.theifab.com/laws/latest/offside/#no-offence
+
+Mã: law11-004
+Tiêu đề: Xử phạt việt vị và cầu thủ ở ngoài sân
+Nguồn: https://www.theifab.com/laws/latest/offside/#offences-and-sanctions
+
+Mã: law12-001
+Tiêu đề: Cản trở sự di chuyển của đối phương khi không có tiếp xúc
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-002
+Tiêu đề: Phạt trực tiếp và ba mức độ của hành vi phạm lỗi
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick
+
+Mã: law12-003
+Tiêu đề: Các lỗi phạt trực tiếp khác, gồm giữ người và cản trở có tiếp xúc
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick
+
+Mã: law12-004
+Tiêu đề: Dùng tay chơi bóng và ghi bàn sau khi bóng chạm tay
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick
+
+Mã: law12-005
+Tiêu đề: Dùng tay của thủ môn và ngoại lệ kỷ luật khi chạm bóng lần hai
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick
+
+Mã: law12-006
+Tiêu đề: Chơi bóng nguy hiểm và điều kiện cho phép đá cắt kéo, xe đạp chổng ngược
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-007
+Tiêu đề: Phạt gián tiếp vì phản đối, lời nói và các lỗi khác phải dừng trận đấu
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-008
+Tiêu đề: Ngăn thủ môn thả bóng hoặc đá bóng trong lúc thủ môn đang thả
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-009
+Tiêu đề: Cố ý dùng mẹo chuyền bóng cho thủ môn để lách luật
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-010
+Tiêu đề: Thủ môn chạm tay lần nữa, nhận bóng đồng đội đá về hoặc ném biên
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Mã: law12-011
+Tiêu đề: Thủ môn giữ bóng quá tám giây và cách xác định kiểm soát bóng
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#corner-kick
+
+Mã: law12-012
+Tiêu đề: Thẩm quyền kỷ luật của trọng tài và ý nghĩa thẻ vàng, thẻ đỏ
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-013
+Tiêu đề: Đá phạt nhanh khi trọng tài định rút thẻ
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-014
+Tiêu đề: Áp dụng lợi thế và xử lý thẻ ở lần bóng ngoài cuộc tiếp theo
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-015
+Tiêu đề: Giữ đối phương từ ngoài vào trong khu phạt đền
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-016
+Tiêu đề: Các lỗi thẻ vàng và trì hoãn bắt đầu lại trận đấu
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-017
+Tiêu đề: Thẻ vàng vì hành vi phi thể thao và các ngoại lệ
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-018
+Tiêu đề: Ăn mừng bàn thắng và các trường hợp phải nhận thẻ vàng
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-019
+Tiêu đề: Các lỗi thẻ đỏ và điều kiện tước cơ hội ghi bàn rõ rệt (DOGSO)
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-020
+Tiêu đề: Phạm lỗi nghiêm trọng khi xoạc hoặc tranh chấp bóng
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-021
+Tiêu đề: Hành vi bạo lực và ngoại lệ đối với lực không đáng kể
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-022
+Tiêu đề: Không xác định được người phạm lỗi trong khu kỹ thuật
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-023
+Tiêu đề: Nhắc nhở quan chức đội và trường hợp cần tăng mức kỷ luật
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-024
+Tiêu đề: Các hành vi thẻ vàng của quan chức đội
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-025
+Tiêu đề: Các hành vi truất quyền thi đấu của quan chức đội
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-026
+Tiêu đề: Kỷ luật khi ném đồ vật hoặc bóng
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Mã: law12-027
+Tiêu đề: Bắt đầu lại trận đấu khi bóng ngoài cuộc, lỗi trong sân và lỗi bằng lời nói
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct
+
+Mã: law12-028
+Tiêu đề: Phạm lỗi với tác nhân ngoài cuộc và ngoại lệ tự ý rời sân
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct
+
+Mã: law12-029
+Tiêu đề: Lỗi ngoài sân và vị trí đá phạt trên đường biên
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct
+
+Mã: law12-030
+Tiêu đề: Chạm bóng bằng đồ vật đang cầm trong tay
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct
+
+Mã: law12-031
+Tiêu đề: Ném hoặc đá đồ vật và vị trí bắt đầu lại trận đấu
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct
+
+Mã: law13-001
+Tiêu đề: Các loại quả phạt và đội được hưởng
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick
+
+Mã: law13-002
+Tiêu đề: Tín hiệu quả phạt gián tiếp và trường hợp phải đá lại
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick
+
+Mã: law13-003
+Tiêu đề: Bóng vào cầu môn từ quả phạt trực tiếp hoặc gián tiếp
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick
+
+Mã: law13-004
+Tiêu đề: Vị trí thực hiện quả phạt và các ngoại lệ
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#procedure
+
+Mã: law13-005
+Tiêu đề: Bóng đứng yên, thời điểm trong cuộc và chạm bóng lần hai
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#procedure
+
+Mã: law13-006
+Tiêu đề: Khoảng cách của đối phương khi thực hiện quả phạt
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#procedure
+
+Mã: law13-007
+Tiêu đề: Khoảng cách 1 m với hàng rào từ ba cầu thủ phòng ngự
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Mã: law13-008
+Tiêu đề: Bốc bóng, động tác giả và đá bóng vào đối phương khi đá phạt
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#procedure
+
+Mã: law13-009
+Tiêu đề: Đối phương đứng gần bóng, đá phạt nhanh và cố tình cản đá nhanh
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Mã: law13-010
+Tiêu đề: Đá phạt trong khu phạt đền đội mình khi đối phương còn bên trong
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Mã: law13-011
+Tiêu đề: Chạm bóng lần hai và lỗi dùng tay của người đá phạt
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Mã: law14-001
+Tiêu đề: Khi nào được hưởng phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#introduction
+
+Mã: law14-002
+Tiêu đề: Đặt bóng và xác định người thực hiện phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Mã: law14-003
+Tiêu đề: Vị trí và hành vi của thủ môn khi đối phương đá phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Mã: law14-004
+Tiêu đề: Vị trí các cầu thủ khác và tín hiệu thực hiện phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Mã: law14-005
+Tiêu đề: Hướng sút, bóng vào cuộc và hoàn thành quả phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Mã: law14-006
+Tiêu đề: Thêm thời gian để thực hiện và hoàn thành quả phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Mã: law14-007
+Tiêu đề: Không thực hiện quả phạt đền sau khi trọng tài ra tín hiệu
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-008
+Tiêu đề: Vô tình chạm bóng hai lần ngay khi thực hiện phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-009
+Tiêu đề: Đồng đội người sút vào sớm: điều kiện bị phạt và kết quả
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-010
+Tiêu đề: Đồng đội thủ môn vào sớm: điều kiện bị phạt và kết quả
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-011
+Tiêu đề: Lỗi người sút hoặc đồng đội và ba ngoại lệ phạt gián tiếp
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-012
+Tiêu đề: Thủ môn vi phạm khi phạt đền: bàn thắng, đá lại và kỷ luật
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-013
+Tiêu đề: Cầu thủ hai đội cùng vi phạm khi phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-014
+Tiêu đề: Cố ý chạm bóng lần hai sau quả phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-015
+Tiêu đề: Tác nhân ngoài cuộc chạm bóng khi thực hiện phạt đền
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Mã: law14-016
+Tiêu đề: Bảng phạt đền: chỉ cầu thủ tấn công vào sớm
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-017
+Tiêu đề: Bảng phạt đền: chỉ cầu thủ phòng ngự vào sớm
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-018
+Tiêu đề: Bảng phạt đền: hai đội vào sớm, phân biệt bên gây tác động
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-019
+Tiêu đề: Bảng phạt đền: chỉ thủ môn vi phạm
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-020
+Tiêu đề: Bảng phạt đền: thủ môn và người sút cùng vi phạm, xét ngoại lệ
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-021
+Tiêu đề: Bảng phạt đền: hai chạm vô tình hoặc cố ý
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-022
+Tiêu đề: Bảng phạt đền: sút ngược về phía sau
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-023
+Tiêu đề: Bảng phạt đền: giả sút không hợp lệ sau chạy đà
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-024
+Tiêu đề: Bảng phạt đền: đồng đội sút thay người đã xác định
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Mã: law14-025
+Tiêu đề: Bảng phạt đền: hành vi phi thể thao của người sút
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+1. Tra cứu luật
+0. Thoát
+Lựa chọn của bạn: 
+Nhập câu hỏi (0 để về menu): 
+Khoản 13.1
+Bóng vào cầu môn từ quả phạt trực tiếp hoặc gián tiếp. Đá phạt trực tiếp thẳng vào cầu môn đối phương: công nhận bàn thắng. Đá phạt gián tiếp thẳng vào cầu môn đối phương: đội đối phương được phát bóng lên. Đá phạt trực tiếp hoặc gián tiếp thẳng vào cầu môn của chính đội thực hiện: đội đối phương được phạt góc. Cần phân biệt loại quả phạt và cầu môn mà bóng đi vào.
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick
+
+Khoản 12.2
+Cản trở sự di chuyển của đối phương khi không có tiếp xúc. Phạt trực tiếp, phạt gián tiếp và phạt đền chỉ được cho đối với lỗi xảy ra khi bóng đang trong cuộc.
+
+Một cầu thủ cản trở sự di chuyển của đối phương mà không có tiếp xúc thì bị xử phạt bằng quả phạt gián tiếp.
+
+Cản trở ở đây là di chuyển vào đường đi của đối phương để chắn, chặn, làm chậm hoặc buộc họ đổi hướng, khi bóng ở ngoài tầm có thể chơi của cả hai cầu thủ.
+
+Mọi cầu thủ đều có quyền đối với vị trí của mình trên sân. Việc đang ở trên đường đi của đối phương cần được phân biệt với việc di chuyển vào đường đi của họ.
+
+Cầu thủ được phép che bóng bằng cách đứng giữa đối phương và bóng nếu bóng ở trong tầm có thể chơi và cầu thủ không dùng cánh tay hoặc thân người để giữ đối phương lại. Khi bóng ở trong tầm có thể chơi, cầu thủ đó có thể bị đối phương tì người hợp lệ.
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick
+
+Khoản 13.3
+Chạm bóng lần hai và lỗi dùng tay của người đá phạt. Sau khi bóng vào cuộc, nếu người đá phạt chạm bóng lần nữa trước khi bóng chạm cầu thủ khác, đối phương được phạt gián tiếp. Nếu lần chạm là lỗi dùng tay chơi bóng, xử phạt trực tiếp; nếu lỗi xảy ra trong khu phạt đền của người thực hiện thì phạt đền. Ngoại lệ: người thực hiện là thủ môn và lỗi dùng tay xảy ra trong khu phạt đền của mình thì xử phạt gián tiếp.
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Nhập câu hỏi (0 để về menu): 
+Khoản 13.3
+Đối phương đứng gần bóng, đá phạt nhanh và cố tình cản đá nhanh. Khi thực hiện quả phạt mà đối phương không đủ khoảng cách, đá lại trừ khi có thể áp dụng lợi thế. Riêng khi cầu thủ chủ động đá phạt nhanh và đối phương ở cách bóng dưới 9,15 m chặn được bóng, trọng tài cho tiếp tục. Nếu đối phương cố ý ngăn việc thực hiện nhanh quả phạt thì bị cảnh cáo bằng thẻ vàng vì trì hoãn bắt đầu lại trận đấu. Cần phân biệt chặn bóng sau một quả đá nhanh với cố tình ngăn không cho đá nhanh.
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions
+
+Khoản 13.2
+Bốc bóng, động tác giả và đá bóng vào đối phương khi đá phạt. Có thể thực hiện quả phạt bằng cách bốc bóng bằng một chân hoặc đồng thời cả hai chân. Được phép làm động tác giả khi đá phạt để đánh lừa đối phương. Nếu thực hiện quả phạt đúng cách và cố ý đá bóng vào đối phương để được chơi bóng tiếp, trọng tài cho tiếp tục khi động tác không bất cẩn, không liều lĩnh và không dùng lực quá mức. Phải giữ đủ các điều kiện này, không hiểu là được phép đá vào người đối phương trong mọi tình huống.
+Nguồn: https://www.theifab.com/laws/latest/free-kicks/#procedure
+
+Khoản 12.4
+Thẻ vàng vì hành vi phi thể thao và các ngoại lệ. Các trường hợp phải nhận thẻ vàng vì hành vi phi thể thao bao gồm các hành vi sau.
+
+- Tìm cách lừa trọng tài, như giả chấn thương hoặc giả bị phạm lỗi.
+- Đổi chỗ với thủ môn khi bóng đang trong cuộc hoặc chưa được trọng tài cho phép, theo Điều 3.
+- Thực hiện lỗi phạt trực tiếp một cách liều lĩnh.
+- Dùng tay chơi bóng để cản trở hoặc ngăn đợt tấn công triển vọng, trừ khi trọng tài cho phạt đền do lỗi dùng tay không cố ý.
+- Tước bàn thắng hoặc cơ hội ghi bàn rõ rệt của đội đối phương bằng lỗi dùng tay không cố ý và trọng tài cho phạt đền.
+- Phạm lỗi khác để cản trở hoặc ngăn đợt tấn công triển vọng, trừ khi trọng tài cho phạt đền và lỗi là cố chơi bóng hoặc tranh chấp bóng.
+- Tước cơ hội ghi bàn rõ rệt của đối phương bằng lỗi trong lúc cố chơi bóng hoặc tranh chấp bóng và trọng tài cho phạt đền.
+- Dùng tay chơi bóng để tìm cách ghi bàn, dù thành công hay không.
+- Tự ý đánh dấu trên sân.
+- Chơi bóng trong lúc đang rời sân sau khi được phép rời sân.
+- Thể hiện sự thiếu tôn trọng trận đấu.
+- Cố ý khởi xướng mẹo chuyền bóng cho thủ môn bằng đầu, ngực, đầu gối hoặc cách tương tự để lách luật, kể cả từ đá phạt hoặc phát bóng, dù thủ môn có chạm bóng bằng tay hay không. Nếu thủ môn là người khởi xướng thì thủ môn bị cảnh cáo.
+- Dùng lời nói làm đối phương mất tập trung khi bóng đang trong cuộc hoặc khi bắt đầu lại trận đấu.
+
+Ở bản 2026/27, cụm về dùng tay nhằm ngăn bàn thắng nhưng không thành công đã được gạch bỏ khỏi danh sách riêng các trường hợp thẻ vàng vì phi thể thao. Ghi chú IFAB nêu rằng khi trọng tài cho lợi thế và cầu thủ đã cố dùng tay/cánh tay ngăn bàn không thành công thì không cảnh cáo vì hành vi đó. Theo đoạn lợi thế cùng khoản 12.4, nếu đội không phạm lỗi ghi bàn nhờ lợi thế sau lỗi tước cơ hội ghi bàn rõ rệt thì không áp dụng kỷ luật vì lỗi tước cơ hội này. Các điều kiện thẻ vàng khác trong danh sách trên vẫn phải được xét theo đúng tình huống.
+Nguồn: https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action
+
+Nhập câu hỏi (0 để về menu): 
+Khoản 14.2
+Vô tình chạm bóng hai lần ngay khi thực hiện phạt đền. Nếu người sút vô tình đá bóng đồng thời bằng hai chân hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: bóng vào cầu môn trực tiếp từ cú sút thì đá lại; bóng không vào thì đội phòng ngự được phạt gián tiếp. Đây là trường hợp vô tình ngay lúc sút, khác với cố ý chạm lại sau đó. Khi thủ môn cũng vi phạm, cần đối chiếu bảng 14.3: trường hợp vô tình hai chạm và không ghi bàn được đá lại nếu thủ môn cũng vi phạm; không áp dụng máy móc xử phạt gián tiếp cho mọi tình huống. Xem law14-021.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Khoản 14.3
+Bảng phạt đền: hai chạm vô tình hoặc cố ý. Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Khoản 14.2
+Cố ý chạm bóng lần hai sau quả phạt đền. Sau khi đá phạt đền, nếu người sút cố ý chạm bóng lần nữa trước khi bóng chạm cầu thủ khác, đội phòng ngự được phạt gián tiếp; nếu là lỗi dùng tay chơi bóng thì phạt trực tiếp. Từ deliberately trong bản 2026/27 yêu cầu phân biệt cố ý chạm lại với vô tình hai chạm ngay khi sút ở law14-008.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Nhập câu hỏi (0 để về menu): 
+Khoản 14.2
+Thủ môn vi phạm khi phạt đền: bàn thắng, đá lại và kỷ luật. Nếu thủ môn vi phạm trước khi bóng vào cuộc: bóng vẫn vào trực tiếp thì công nhận bàn. Nếu bóng ra ngoài hoặc bật cột/xà, chỉ đá lại khi lỗi thủ môn ảnh hưởng rõ ràng tới người sút. Nếu thủ môn ngăn bóng vào cầu môn thì đá lại. Khi lỗi thủ môn khiến phải đá lại, lần vi phạm đầu trong trận được nhắc nhở; các lần sau trong cùng trận bị cảnh cáo bằng thẻ vàng.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions
+
+Khoản 14.3
+Bảng phạt đền: hai chạm vô tình hoặc cố ý. Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table
+
+Khoản 14.1
+Vị trí và hành vi của thủ môn khi đối phương đá phạt đền. Thủ môn phòng ngự phải ở trên đường cầu môn, giữa hai cột dọc, hướng mặt về người sút cho đến khi bóng được đá. Không được gây phân tâm bất công, chẳng hạn trì hoãn quả sút hoặc chạm cột, xà, lưới. Tại thời điểm bóng được đá, ít nhất một phần của một bàn chân thủ môn phải chạm, ngang hàng hoặc ở phía sau đường cầu môn.
+Nguồn: https://www.theifab.com/laws/latest/the-penalty-kick/#procedure
+
+Nhập câu hỏi (0 để về menu): 
+Khoản 11.3
+Các trường hợp nhận bóng trực tiếp không bị phạt việt vị. Không có lỗi việt vị nếu cầu thủ nhận bóng trực tiếp từ một trong ba tình huống:
+- Phát bóng từ cầu môn.
+- Ném biên.
+- Phạt góc.
+
+Điều kiện 'nhận bóng trực tiếp' áp dụng cho cả ba trường hợp và phải được giữ khi giải thích ngoại lệ này.
+Nguồn: https://www.theifab.com/laws/latest/offside/#no-offence
+
+Khoản 11.1
+Vị trí việt vị. Chỉ đứng ở vị trí việt vị chưa phải là một lỗi.
+
+Một cầu thủ ở vị trí việt vị khi đồng thời có các điều kiện sau:
+- Có phần đầu, thân hoặc bàn chân ở nửa sân đối phương; đường giữa sân không được tính vào nửa sân đối phương.
+- Có phần đầu, thân hoặc bàn chân gần đường biên ngang cuối sân của đối phương hơn cả bóng và cầu thủ đối phương thứ hai tính từ đường biên ngang đó.
+
+Không tính bàn tay và cánh tay của bất kỳ cầu thủ nào, kể cả thủ môn, khi xác định vị trí việt vị. Ranh giới phía trên của cánh tay được xác định ngang với đáy nách.
+
+Cầu thủ không ở vị trí việt vị nếu ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân, hoặc ngang hàng với hai cầu thủ đối phương cuối cùng.
+Nguồn: https://www.theifab.com/laws/latest/offside/#offside-position
+
+Khoản 11.4
+Xử phạt việt vị và cầu thủ ở ngoài sân. Khi có lỗi việt vị, trọng tài cho đội đối phương hưởng quả phạt gián tiếp tại nơi hành vi việt vị xảy ra, kể cả khi vị trí đó nằm trong nửa sân của chính cầu thủ phạm lỗi.
+
+Cầu thủ phòng ngự rời sân khi chưa được trọng tài cho phép vẫn được coi là ở trên đường biên ngang cuối sân hoặc đường biên dọc để xét việt vị. Cách xác định này kéo dài đến lần bóng ngừng cuộc tiếp theo, hoặc đến khi đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó. Nếu cố ý rời sân, cầu thủ phải bị cảnh cáo khi bóng ra ngoài cuộc tiếp theo.
+
+Cầu thủ tấn công có thể bước ra hoặc ở ngoài sân để không tham gia tích cực vào tình huống. Nếu quay lại từ đường biên ngang cuối sân và tham gia vào tình huống trước khi xảy ra một trong hai mốc sau: lần bóng ngừng cuộc tiếp theo; hoặc đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó, thì cầu thủ này được coi là đứng trên đường biên ngang cuối sân để xét việt vị.
+
+Cầu thủ cố ý rời sân rồi trở lại khi chưa được trọng tài cho phép, không bị phạt việt vị và giành được lợi thế thì phải bị cảnh cáo.
+
+Nếu một cầu thủ tấn công đứng yên giữa hai cột dọc và ở bên trong cầu môn khi bóng đi vào cầu môn, phải công nhận bàn thắng, trừ khi cầu thủ đó phạm lỗi việt vị hoặc lỗi theo Điều 12. Nếu có lỗi, trận đấu được bắt đầu lại bằng quả phạt gián tiếp hoặc trực tiếp tùy lỗi tương ứng.
+Nguồn: https://www.theifab.com/laws/latest/offside/#offences-and-sanctions
+
+Nhập câu hỏi (0 để về menu): 
+1. Tra cứu luật
+0. Thoát
+Lựa chọn của bạn: Đã thoát chương trình.

@@ -1,0 +1,431 @@
+{
+  "reviewed_on": "2026-11-29",
+  "edition": "2026/27",
+  "authorization": "Người dùng yêu cầu giúp hoàn thành bước 1: đối chiếu và duyệt 35 mục còn lại.",
+  "rules_sha256_before": "dfb4f5282fa02ebd56c887d70f5a03e53d74fdf9dec0d76d02366b2f4af45d7d",
+  "rules_sha256_after": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+  "approved_ids_this_review": [
+    "law13-001",
+    "law13-002",
+    "law13-003",
+    "law13-004",
+    "law13-005",
+    "law13-006",
+    "law13-007",
+    "law13-008",
+    "law13-010",
+    "law13-011",
+    "law14-001",
+    "law14-002",
+    "law14-003",
+    "law14-004",
+    "law14-005",
+    "law14-006",
+    "law14-007",
+    "law14-008",
+    "law14-009",
+    "law14-010",
+    "law14-011",
+    "law14-012",
+    "law14-013",
+    "law14-014",
+    "law14-015",
+    "law14-016",
+    "law14-017",
+    "law14-018",
+    "law14-019",
+    "law14-020",
+    "law14-021",
+    "law14-022",
+    "law14-023",
+    "law14-024",
+    "law14-025"
+  ],
+  "source_sha256": {
+    "13": "167891b82f6e6cabf0cc0936e6c1cc73ab9b93344a7e9d88a1e0cda92fb6ef44",
+    "14": "8e4d7fd6748053e1ca7e4b112a5c5c059332e2f5ff840a59f742ca5a2cac12a0"
+  },
+  "table_image_sha256": "31e4a4d8f81b665b37fab8d0b54014d8de85410f7e5f80664fcd3bd4d9524bef",
+  "coverage": {
+    "law13_paragraphs": 27,
+    "law14_paragraphs": 52,
+    "law14_table_rows": 10
+  },
+  "validation": {
+    "exit_code": 0,
+    "records": 71,
+    "approved": 71,
+    "draft": 0,
+    "draft_filter_with_memory_copy": "passed",
+    "exercise_mapping_rows_passed": 10
+  },
+  "changes": [
+    {
+      "id": "law13-001",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-002",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-003",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-004",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-005",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-006",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-007",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-008",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-010",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law13-011",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-001",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-002",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-003",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-004",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-005",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-006",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-007",
+      "fields": {
+        "explanation_vi": {
+          "before": "Sau khi trọng tài đã ra tín hiệu, quả phạt đền phải được thực hiện. Nếu không thực hiện, trọng tài có thể áp dụng kỷ luật trước khi ra tín hiệu cho sút lại.",
+          "after": "Sau khi trọng tài đã ra tín hiệu, quả phạt đền phải được thực hiện. Nếu không thực hiện, trọng tài có thể áp dụng kỷ luật trước khi ra tín hiệu lần nữa cho thực hiện quả phạt đền."
+        },
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-008",
+      "fields": {
+        "explanation_vi": {
+          "before": "Nếu người sút vô tình đá bóng đồng thời bằng hai chân hoặc bóng chạm chân/bên cẳng chân không dùng sút ngay sau cú đá: bóng vào cầu môn trực tiếp từ cú sút thì đá lại; bóng không vào thì đội phòng ngự được phạt gián tiếp. Đây là trường hợp vô tình ngay lúc sút, khác với cố ý chạm lại sau đó. Khi thủ môn cũng vi phạm, cần đối chiếu bảng 14.3: trường hợp vô tình hai chạm và không ghi bàn được đá lại nếu thủ môn cũng vi phạm; không áp dụng máy móc xử phạt gián tiếp cho mọi tình huống. Xem law14-021.",
+          "after": "Nếu người sút vô tình đá bóng đồng thời bằng hai chân hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: bóng vào cầu môn trực tiếp từ cú sút thì đá lại; bóng không vào thì đội phòng ngự được phạt gián tiếp. Đây là trường hợp vô tình ngay lúc sút, khác với cố ý chạm lại sau đó. Khi thủ môn cũng vi phạm, cần đối chiếu bảng 14.3: trường hợp vô tình hai chạm và không ghi bàn được đá lại nếu thủ môn cũng vi phạm; không áp dụng máy móc xử phạt gián tiếp cho mọi tình huống. Xem law14-021."
+        },
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-009",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-010",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-011",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-012",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-013",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-014",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-015",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-016",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-017",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-018",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-019",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-020",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-021",
+      "fields": {
+        "explanation_vi": {
+          "before": "Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm chân/cẳng chân không sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.",
+          "after": "Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm."
+        },
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-022",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-023",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-024",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    },
+    {
+      "id": "law14-025",
+      "fields": {
+        "review_status": {
+          "before": "draft",
+          "after": "approved"
+        }
+      }
+    }
+  ],
+  "original_sources_modified": false,
+  "preview_modified": false,
+  "pending": "Khởi động lại ứng dụng và chạy/lưu bộ năm câu sau duyệt là bước tiếp theo, chưa thực hiện trong bước 1.",
+  "content_review_notes": {
+    "law13-001": "Đúng đội được hưởng và các đối tượng có thể vi phạm.",
+    "law13-002": "Giữ tín hiệu giơ tay đến các mốc kết thúc; giữ trường hợp quên tín hiệu phải đá lại.",
+    "law13-003": "Phân biệt trực tiếp/gián tiếp và cầu môn đối phương/đội mình.",
+    "law13-004": "Đủ vị trí thông thường, ngoại lệ khu cầu môn, vào/rời sân, đường biên và phạt đền.",
+    "law13-005": "Bóng đứng yên, được đá và di chuyển rõ, cấm chạm lại trước cầu thủ khác.",
+    "law13-006": "Giữ 9,15 m, ngoại lệ đường cầu môn và vị trí ngoài khu phạt đền khi đội phòng ngự đá trong khu của mình.",
+    "law13-007": "Giữ hàng rào ít nhất ba người, khoảng cách 1 m, mốc bóng vào cuộc và phạt gián tiếp.",
+    "law13-008": "Giữ cách bốc bóng, giả động tác, điều kiện không bất cẩn/liều lĩnh/dùng lực quá mức.",
+    "law13-010": "Phân biệt chưa kịp rời khu phạt đền với chạm/tranh bóng trước khi bóng vào cuộc.",
+    "law13-011": "Giữ chạm lại, dùng tay, vị trí lỗi và ngoại lệ thủ môn trong khu phạt đền của mình.",
+    "law14-001": "Đúng điều kiện phạt đền, tham chiếu Điều 12–13 và khả năng ghi bàn trực tiếp; không tự tạo khoản 14.0.",
+    "law14-002": "Giữ bóng đứng yên, tâm chấm phạt đền, cầu môn/lưới không di chuyển và xác định người sút.",
+    "law14-003": "Giữ vị trí thủ môn, cấm gây phân tâm bất công và điều kiện ít nhất một phần bàn chân tại lúc đá.",
+    "law14-004": "Đủ bốn điều kiện vị trí đồng thời và tín hiệu của trọng tài.",
+    "law14-005": "Giữ đá về trước, ngoại lệ đánh gót, vào cuộc, chạm lại và mốc hoàn thành.",
+    "law14-006": "Giữ thời gian thêm riêng cuối hiệp, các mốc hoàn thành và đá lại khi bên phòng ngự vi phạm, sút hỏng/được cứu.",
+    "law14-007": "Giữ quyền áp dụng kỷ luật; sửa sút lại thành ra tín hiệu lần nữa cho thực hiện vì quả sút chưa diễn ra.",
+    "law14-008": "Giữ định nghĩa vô tình hai chạm, có bàn/không có bàn, ngoại lệ thủ môn; dịch foot or leg đầy đủ hơn.",
+    "law14-009": "Giữ hai tiêu chí tác động của vào sớm bên tấn công, kết quả và ba ngoại lệ, thẻ vàng đúng người.",
+    "law14-010": "Giữ hai tiêu chí tác động của vào sớm bên phòng ngự và kết quả hai nhánh.",
+    "law14-011": "Giữ ba ngoại lệ, giả động tác trong chạy đà được phép; tham chiếu điều kiện vào sớm và vô tình hai chạm.",
+    "law14-012": "Giữ bàn thắng, sút hỏng/cột xà có tác động, thủ môn cứu và nhắc nhở/thẻ vàng theo lần trong trận.",
+    "law14-013": "Giữ lỗi nghiêm trọng hơn, tiêu chí tác động và tham chiếu bảng; không khôi phục câu gạch bỏ.",
+    "law14-014": "Giữ deliberately và ngoại lệ phạt trực tiếp khi dùng tay.",
+    "law14-015": "Giữ hai thời điểm tác nhân ngoài cuộc can thiệp; ngoại lệ bàn thắng và điều kiện không do đội tấn công; vị trí thả bóng.",
+    "law14-016": "R01: đủ hai cột, tác động/không tác động, định nghĩa tác động đi kèm.",
+    "law14-017": "R02: đủ hai cột và tiêu chí tác động của cầu thủ phòng ngự.",
+    "law14-018": "R03: đủ bốn nhánh tác động trong mỗi cột; no retake vẫn cần xét phạt gián tiếp theo 14.2.",
+    "law14-019": "R04: phân biệt được cứu và sút hỏng/cột xà, ngoại lệ tác động và kỷ luật thủ môn.",
+    "law14-020": "R05 giữ cả R06–R10 được dẫn chiếu; không tự động thẻ vàng cho mọi lần cùng vi phạm.",
+    "law14-021": "R06 giữ vô tình/cố ý, ngoại lệ thủ môn và dùng tay; dịch foot or leg đầy đủ hơn.",
+    "law14-022": "R07: phạt gián tiếp cả hai cột; không tự thêm thẻ vàng.",
+    "law14-023": "R08: giả sút sau chạy đà khác giả động tác trong chạy đà; phạt gián tiếp và thẻ vàng.",
+    "law14-024": "R09: phạt gián tiếp và thẻ vàng cho người thực sự sút sai, đủ hai cột.",
+    "law14-025": "R10: giữ nguyên loại hành vi và kết quả cả hai cột; không tự tạo ví dụ."
+  }
+}

@@ -1,6 +1,6 @@
 # Đối chiếu dữ liệu Điều 12 — phiên bản 2026/27
 
-Theo yêu cầu người dùng, trợ lý đã đối chiếu và duyệt đủ 31 nhóm Điều 12, mã `law12-001` đến `law12-031`, trong [rules.json](../data/processed/rules.json). Tổng dữ liệu có 35 mục `approved`, gồm 4 mục Điều 11 và 31 mục Điều 12. Kết quả đối chiếu và kiểm tra ngày 19/11/2026 được ghi ở cuối tài liệu.
+Ngày 20/11/2026, trợ lý đã đối chiếu và duyệt lại `law12-016`, `law12-017` theo yêu cầu người dùng. [rules.json](../data/processed/rules.json) hiện có 35 mục `approved`. Lịch sử duyệt ngày 19/11/2026 và các cập nhật sau đó được ghi ở cuối tài liệu.
 
 Nguồn là bản IFAB tiếng Anh thu thập ngày 18/11/2026. Thông tin phiên bản, bản HTML và mã băm nằm trong [hồ sơ nguồn](../data/raw/IFAB_LAW12_SOURCE.md).
 
@@ -32,8 +32,8 @@ Nguồn là bản IFAB tiếng Anh thu thập ngày 18/11/2026. Thông tin phiê
 | `law12-013` | 12.4 | Đá phạt nhanh khi trọng tài định rút thẻ | `disciplinary-action` P006 | Giữ đủ ba điều kiện đá phạt nhanh và cách xử lý DOGSO/SPA ở lần dừng kế tiếp. | approved |
 | `law12-014` | 12.4 | Áp dụng lợi thế và xử lý thẻ ở lần bóng ngoài cuộc tiếp theo | `disciplinary-action` P007–P008 | Giữ ngoại lệ ghi bàn sau lợi thế, thẻ vàng thứ hai và lỗi nghiêm trọng hơn. | approved |
 | `law12-015` | 12.4 | Giữ đối phương từ ngoài vào trong khu phạt đền | `disciplinary-action` P009; `introduction` P001 | Giữ sự liên tục của hành vi giữ từ ngoài vào trong khu phạt đền. | approved |
-| `law12-016` | 12.4 | Các lỗi thẻ vàng và trì hoãn bắt đầu lại trận đấu | `disciplinary-action` P010–P026, P048–P050 | Giữ danh sách riêng cho cầu thủ/dự bị, hai lỗi riêng biệt và nội dung trì hoãn đã sửa. | approved |
-| `law12-017` | 12.4 | Thẻ vàng vì hành vi phi thể thao và các ngoại lệ | `disciplinary-action` P027–P040 | Giữ các ngoại lệ phạt đền ở SPA/DOGSO, phân biệt dùng tay cố ý và không cố ý. | approved |
+| `law12-016` | 12.4 | Các lỗi thẻ vàng và trì hoãn bắt đầu lại trận đấu | `disciplinary-action` P010–P026, P048–P050 và ghi chú sửa luật | Giữ danh sách riêng, điều kiện trì hoãn quá mức và quy định 2026/27. | approved |
+| `law12-017` | 12.4 | Thẻ vàng vì hành vi phi thể thao và các ngoại lệ | `disciplinary-action` P027–P040, đoạn Advantage và ghi chú sửa luật | Giữ các ngoại lệ phạt đền, lợi thế dẫn đến bàn thắng và quy định 2026/27. | approved |
 | `law12-018` | 12.4 | Ăn mừng bàn thắng và các trường hợp phải nhận thẻ vàng | `disciplinary-action` P041–P047 | Giữ điều kiện dù bàn thắng bị từ chối và việc rời sân ăn mừng tự nó không bị thẻ. | approved |
 | `law12-019` | 12.4 | Các lỗi thẻ đỏ và điều kiện tước cơ hội ghi bàn rõ rệt (DOGSO) | `disciplinary-action` P051–P073 | Giữ toàn bộ ngoại lệ DOGSO, các yếu tố đánh giá và nhãn tùy chọn theo giải đấu. | approved |
 | `law12-020` | 12.4 | Phạm lỗi nghiêm trọng khi xoạc hoặc tranh chấp bóng | `disciplinary-action` P051, P055, P074–P075 | Giữ bối cảnh tranh chấp bóng, lực quá mức hoặc nguy hiểm và hình thức thẻ đỏ. | approved |
@@ -108,3 +108,20 @@ Phần nguyên văn, ID, số khoản, nguồn và phiên bản của các mục
 Đã đối chiếu nội dung, số khoản, URL và phiên bản của các kết quả với JSON. Thử trực tiếp `app.py` với hai câu hợp lệ liên tiếp, câu trắng, câu ngoài từ vựng, `0` về menu và `0` thoát đều đạt, mã thoát 0.
 
 Đánh giá lại 15 câu Điều 11 trên tập 35 mục đạt Hit@3 = 15/15. Khoản kỳ vọng đứng đầu ở 10/15 câu, tương đương 66.67%. Lần đo trước trên bốn mục Điều 11 có 14/15 câu đúng ở vị trí đầu. Mở rộng dữ liệu đã ảnh hưởng thứ hạng. Đây là kết quả đo trên bộ câu hỏi hiện có, cần tiếp tục đánh giá và cải thiện tìm kiếm ở buổi sau.
+
+## Cập nhật ngày 20/11/2026 — hai mục chờ duyệt lại
+
+Người dùng yêu cầu kiểm tra ba ví dụ trì hoãn ở `law12-016` và tình huống dùng tay ngăn bàn không thành công ở `law12-017`. Cả bốn nội dung đều xuất hiện trong `deletedexplanation` của IFAB 2026/27. Bản văn đọc qua công cụ web có thể hiển thị chữ đã gạch bỏ. Căn cứ thẻ HTML và các ghi chú sửa luật được ghi trong [hồ sơ nguồn](../data/raw/IFAB_LAW12_SOURCE.md).
+
+`law12-016` được bổ sung nguyên văn ghi chú IFAB về việc xử lý trì hoãn, đồng thời diễn giải rõ ba ví dụ đã gạch bỏ và điều kiện trì hoãn quá mức còn hiệu lực. `law12-017` được bổ sung nguyên văn đoạn lợi thế cùng ghi chú sửa luật và diễn giải ngoại lệ khi lợi thế dẫn đến bàn thắng sau nỗ lực dùng tay ngăn bàn không thành công. Phần `original_text` mới của hai mục này có cả nguyên văn khoản và ghi chú `data-explanation` của IFAB trên cùng trang, với xuất xứ ghi trong hồ sơ nguồn.
+
+Hai mục được giữ đúng ID và phiên bản 2026/27, chuyển về `draft` để người dùng đối chiếu. Các mục còn lại có trạng thái như trước lần sửa này. Chương trình kiểm tra báo 35 mục hợp lệ, chỉ mục tìm kiếm nhận 33 mục approved và loại hai mục nháp.
+
+Bộ đánh giá hiện tại đã chuyển sang `expected_ids`. Các kết quả theo số khoản ở phần kiểm tra ngày 19/11 là mốc lịch sử. Xem [hướng dẫn theo ID](RETRIEVAL_EVALUATION_BY_ID.md) và [báo cáo mới](results/by_id/hit_at_3_ids_20261120_review.md).
+
+## Duyệt lại theo yêu cầu tự đối chiếu ngày 20/11/2026
+
+Người dùng giao trợ lý tự đối chiếu hai mục. Đã kiểm tra nguyên văn, ghi chú IFAB và bản diễn giải với nguồn 2026/27, gồm dấu thêm/xóa, điều kiện trì hoãn quá mức và ngoại lệ lợi thế dẫn tới bàn thắng. Nội dung hai mục khớp nguồn và được duyệt lại thành `approved`.
+
+Trong JSON, chỉ hai trường `review_status` của `law12-016`, `law12-017` thay đổi. Kiểm tra dữ liệu đạt 35 mục hợp lệ, toàn bộ là `approved`. Khi thử tìm kiếm, câu hỏi trì hoãn quá mức trả `law12-016` đứng đầu và câu hỏi thẻ vàng phi thể thao kèm ngoại lệ phạt đền trả `law12-017` đứng thứ hai. Mã, khoản, nội dung và URL được đối chiếu với dữ liệu. Lịch sử draft ở phần trước mô tả trạng thái trước lần duyệt lại này.
+

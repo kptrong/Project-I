@@ -1,0 +1,528 @@
+[
+  {
+    "id": "law13-001",
+    "law": 13,
+    "section": "13.1",
+    "refs": [
+      "P001"
+    ],
+    "anchor": "types-of-free-kick",
+    "title": "Các loại quả phạt và đội được hưởng",
+    "rows": []
+  },
+  {
+    "id": "law13-002",
+    "law": 13,
+    "section": "13.1",
+    "refs": [
+      "P002",
+      "P003"
+    ],
+    "anchor": "types-of-free-kick",
+    "title": "Tín hiệu quả phạt gián tiếp và trường hợp phải đá lại",
+    "rows": []
+  },
+  {
+    "id": "law13-003",
+    "law": 13,
+    "section": "13.1",
+    "refs": [
+      "P004",
+      "P005",
+      "P006"
+    ],
+    "anchor": "types-of-free-kick",
+    "title": "Bóng vào cầu môn từ quả phạt trực tiếp hoặc gián tiếp",
+    "rows": []
+  },
+  {
+    "id": "law13-004",
+    "law": 13,
+    "section": "13.2",
+    "refs": [
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011"
+    ],
+    "anchor": "procedure",
+    "title": "Vị trí thực hiện quả phạt và các ngoại lệ",
+    "rows": []
+  },
+  {
+    "id": "law13-005",
+    "law": 13,
+    "section": "13.2",
+    "refs": [
+      "P012",
+      "P013",
+      "P014"
+    ],
+    "anchor": "procedure",
+    "title": "Bóng đứng yên, thời điểm trong cuộc và chạm bóng lần hai",
+    "rows": []
+  },
+  {
+    "id": "law13-006",
+    "law": 13,
+    "section": "13.2",
+    "refs": [
+      "P015",
+      "P016",
+      "P017"
+    ],
+    "anchor": "procedure",
+    "title": "Khoảng cách của đối phương khi thực hiện quả phạt",
+    "rows": []
+  },
+  {
+    "id": "law13-007",
+    "law": 13,
+    "section": "13.3",
+    "refs": [
+      "P018",
+      "P023"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Khoảng cách 1 m với hàng rào từ ba cầu thủ phòng ngự",
+    "rows": []
+  },
+  {
+    "id": "law13-008",
+    "law": 13,
+    "section": "13.2",
+    "refs": [
+      "P019",
+      "P020",
+      "P021"
+    ],
+    "anchor": "procedure",
+    "title": "Bốc bóng, động tác giả và đá bóng vào đối phương khi đá phạt",
+    "rows": []
+  },
+  {
+    "id": "law13-009",
+    "law": 13,
+    "section": "13.3",
+    "refs": [
+      "P022"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Đối phương đứng gần bóng, đá phạt nhanh và cố tình cản đá nhanh",
+    "rows": []
+  },
+  {
+    "id": "law13-010",
+    "law": 13,
+    "section": "13.3",
+    "refs": [
+      "P024"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Đá phạt trong khu phạt đền đội mình khi đối phương còn bên trong",
+    "rows": []
+  },
+  {
+    "id": "law13-011",
+    "law": 13,
+    "section": "13.3",
+    "refs": [
+      "P025",
+      "P026",
+      "P027"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Chạm bóng lần hai và lỗi dùng tay của người đá phạt",
+    "rows": []
+  },
+  {
+    "id": "law14-001",
+    "law": 14,
+    "section": "14 (Introduction)",
+    "refs": [
+      "P001",
+      "P002"
+    ],
+    "anchor": "introduction",
+    "title": "Khi nào được hưởng phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-002",
+    "law": 14,
+    "section": "14.1",
+    "refs": [
+      "P003",
+      "P004"
+    ],
+    "anchor": "procedure",
+    "title": "Đặt bóng và xác định người thực hiện phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-003",
+    "law": 14,
+    "section": "14.1",
+    "refs": [
+      "P005",
+      "P013"
+    ],
+    "anchor": "procedure",
+    "title": "Vị trí và hành vi của thủ môn khi đối phương đá phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-004",
+    "law": 14,
+    "section": "14.1",
+    "refs": [
+      "P006",
+      "P007",
+      "P008",
+      "P009",
+      "P010",
+      "P011"
+    ],
+    "anchor": "procedure",
+    "title": "Vị trí các cầu thủ khác và tín hiệu thực hiện phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-005",
+    "law": 14,
+    "section": "14.1",
+    "refs": [
+      "P012",
+      "P014",
+      "P015",
+      "P016"
+    ],
+    "anchor": "procedure",
+    "title": "Hướng sút, bóng vào cuộc và hoàn thành quả phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-006",
+    "law": 14,
+    "section": "14.1",
+    "refs": [
+      "P017"
+    ],
+    "anchor": "procedure",
+    "title": "Thêm thời gian để thực hiện và hoàn thành quả phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-007",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P018"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Không thực hiện quả phạt đền sau khi trọng tài ra tín hiệu",
+    "rows": []
+  },
+  {
+    "id": "law14-008",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P020",
+      "P021",
+      "P022"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Vô tình chạm bóng hai lần ngay khi thực hiện phạt đền",
+    "rows": [
+      "R06"
+    ]
+  },
+  {
+    "id": "law14-009",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P023",
+      "P024",
+      "P025",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Đồng đội người sút vào sớm: điều kiện bị phạt và kết quả",
+    "rows": []
+  },
+  {
+    "id": "law14-010",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P026",
+      "P027",
+      "P028",
+      "P041",
+      "P042",
+      "P043"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Đồng đội thủ môn vào sớm: điều kiện bị phạt và kết quả",
+    "rows": []
+  },
+  {
+    "id": "law14-011",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Lỗi người sút hoặc đồng đội và ba ngoại lệ phạt gián tiếp",
+    "rows": []
+  },
+  {
+    "id": "law14-012",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P036",
+      "P037",
+      "P038",
+      "P039",
+      "P040"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Thủ môn vi phạm khi phạt đền: bàn thắng, đá lại và kỷ luật",
+    "rows": []
+  },
+  {
+    "id": "law14-013",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P019",
+      "P044"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Cầu thủ hai đội cùng vi phạm khi phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-014",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P045",
+      "P046",
+      "P047"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Cố ý chạm bóng lần hai sau quả phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-015",
+    "law": 14,
+    "section": "14.2",
+    "refs": [
+      "P045",
+      "P048",
+      "P049",
+      "P050",
+      "P051",
+      "P052"
+    ],
+    "anchor": "offences-and-sanctions",
+    "title": "Tác nhân ngoài cuộc chạm bóng khi thực hiện phạt đền",
+    "rows": []
+  },
+  {
+    "id": "law14-016",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P023",
+      "P024",
+      "P025"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: chỉ cầu thủ tấn công vào sớm",
+    "rows": [
+      "R01"
+    ]
+  },
+  {
+    "id": "law14-017",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P026",
+      "P027",
+      "P028"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: chỉ cầu thủ phòng ngự vào sớm",
+    "rows": [
+      "R02"
+    ]
+  },
+  {
+    "id": "law14-018",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P023",
+      "P024",
+      "P025",
+      "P026",
+      "P027",
+      "P028",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035",
+      "P044"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: hai đội vào sớm, phân biệt bên gây tác động",
+    "rows": [
+      "R03"
+    ]
+  },
+  {
+    "id": "law14-019",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P036",
+      "P037",
+      "P038",
+      "P039",
+      "P040"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: chỉ thủ môn vi phạm",
+    "rows": [
+      "R04"
+    ]
+  },
+  {
+    "id": "law14-020",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035",
+      "P045",
+      "P046",
+      "P047"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: thủ môn và người sút cùng vi phạm, xét ngoại lệ",
+    "rows": [
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10"
+    ]
+  },
+  {
+    "id": "law14-021",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P019",
+      "P020",
+      "P021",
+      "P022",
+      "P045",
+      "P046",
+      "P047"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: hai chạm vô tình hoặc cố ý",
+    "rows": [
+      "R06"
+    ]
+  },
+  {
+    "id": "law14-022",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P032",
+      "P033"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: sút ngược về phía sau",
+    "rows": [
+      "R07"
+    ]
+  },
+  {
+    "id": "law14-023",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P032",
+      "P035"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: giả sút không hợp lệ sau chạy đà",
+    "rows": [
+      "R08"
+    ]
+  },
+  {
+    "id": "law14-024",
+    "law": 14,
+    "section": "14.3",
+    "refs": [
+      "P032",
+      "P034"
+    ],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: đồng đội sút thay người đã xác định",
+    "rows": [
+      "R09"
+    ]
+  },
+  {
+    "id": "law14-025",
+    "law": 14,
+    "section": "14.3",
+    "refs": [],
+    "anchor": "summary-table",
+    "title": "Bảng phạt đền: hành vi phi thể thao của người sút",
+    "rows": [
+      "R10"
+    ]
+  }
+]

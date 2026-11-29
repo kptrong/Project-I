@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Date: Tue, 24 Nov 2026 08:39:48 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sOXPAActAM8SjOuxMbSGCOSirgUzkj41xdZNOcrxGI58iRBk6N1uObH95s0LF8yAb9J5oyf3cNFPhjLlJzM49InfWFazm7UUAM43KoduRF%2BeI3nq%2B7KJtBNesQRWsyh7Bw%3D%3D"}]}
+Age: 941587
+Cache-Control: public,max-age=0,must-revalidate
+Cache-Status: "Netlify Edge"; fwd=miss; fwd-status=200; stored
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+Vary: Accept-Encoding
+X-Nf-Request-Id: 01M7A9D5FG94D0P8ZC0X4VA7JY
+cf-cache-status: HIT
+CF-RAY: a5f71aefca735117-SIN
+

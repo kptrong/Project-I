@@ -1,0 +1,324 @@
+{
+  "run_at": "2026-11-29T15:32:47.533044+07:00",
+  "edition": "2026/27",
+  "rules_sha256": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+  "approved_records": 71,
+  "matrix_shape": [
+    71,
+    618
+  ],
+  "top1_correct": 4,
+  "hits_at_3": 5,
+  "total": 5,
+  "metadata_and_order_verified": true,
+  "app_exit_code": 0,
+  "app_five_queries_display_verified": true,
+  "rows": [
+    {
+      "id": "S01",
+      "question": "Đá phạt gián tiếp đi thẳng vào cầu môn đối phương thì xử lý thế nào?",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "results": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "content": "Bóng vào cầu môn từ quả phạt trực tiếp hoặc gián tiếp. Đá phạt trực tiếp thẳng vào cầu môn đối phương: công nhận bàn thắng. Đá phạt gián tiếp thẳng vào cầu môn đối phương: đội đối phương được phát bóng lên. Đá phạt trực tiếp hoặc gián tiếp thẳng vào cầu môn của chính đội thực hiện: đội đối phương được phạt góc. Cần phân biệt loại quả phạt và cầu môn mà bóng đi vào.",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "score": 0.578868437777651
+        },
+        {
+          "id": "law12-001",
+          "section": "12.2",
+          "content": "Cản trở sự di chuyển của đối phương khi không có tiếp xúc. Phạt trực tiếp, phạt gián tiếp và phạt đền chỉ được cho đối với lỗi xảy ra khi bóng đang trong cuộc.\n\nMột cầu thủ cản trở sự di chuyển của đối phương mà không có tiếp xúc thì bị xử phạt bằng quả phạt gián tiếp.\n\nCản trở ở đây là di chuyển vào đường đi của đối phương để chắn, chặn, làm chậm hoặc buộc họ đổi hướng, khi bóng ở ngoài tầm có thể chơi của cả hai cầu thủ.\n\nMọi cầu thủ đều có quyền đối với vị trí của mình trên sân. Việc đang ở trên đường đi của đối phương cần được phân biệt với việc di chuyển vào đường đi của họ.\n\nCầu thủ được phép che bóng bằng cách đứng giữa đối phương và bóng nếu bóng ở trong tầm có thể chơi và cầu thủ không dùng cánh tay hoặc thân người để giữ đối phương lại. Khi bóng ở trong tầm có thể chơi, cầu thủ đó có thể bị đối phương tì người hợp lệ.",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "edition": "2026/27",
+          "score": 0.2489816375024414
+        },
+        {
+          "id": "law13-011",
+          "section": "13.3",
+          "content": "Chạm bóng lần hai và lỗi dùng tay của người đá phạt. Sau khi bóng vào cuộc, nếu người đá phạt chạm bóng lần nữa trước khi bóng chạm cầu thủ khác, đối phương được phạt gián tiếp. Nếu lần chạm là lỗi dùng tay chơi bóng, xử phạt trực tiếp; nếu lỗi xảy ra trong khu phạt đền của người thực hiện thì phạt đền. Ngoại lệ: người thực hiện là thủ môn và lỗi dùng tay xảy ra trong khu phạt đền của mình thì xử phạt gián tiếp.",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.2232362169957612
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "question": "Đối phương cố tình ngăn đá phạt nhanh có bị thẻ vàng không?",
+      "expected_ids": [
+        "law13-009"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "results": [
+        {
+          "id": "law13-009",
+          "section": "13.3",
+          "content": "Đối phương đứng gần bóng, đá phạt nhanh và cố tình cản đá nhanh. Khi thực hiện quả phạt mà đối phương không đủ khoảng cách, đá lại trừ khi có thể áp dụng lợi thế. Riêng khi cầu thủ chủ động đá phạt nhanh và đối phương ở cách bóng dưới 9,15 m chặn được bóng, trọng tài cho tiếp tục. Nếu đối phương cố ý ngăn việc thực hiện nhanh quả phạt thì bị cảnh cáo bằng thẻ vàng vì trì hoãn bắt đầu lại trận đấu. Cần phân biệt chặn bóng sau một quả đá nhanh với cố tình ngăn không cho đá nhanh.",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.6716980529880184
+        },
+        {
+          "id": "law13-008",
+          "section": "13.2",
+          "content": "Bốc bóng, động tác giả và đá bóng vào đối phương khi đá phạt. Có thể thực hiện quả phạt bằng cách bốc bóng bằng một chân hoặc đồng thời cả hai chân. Được phép làm động tác giả khi đá phạt để đánh lừa đối phương. Nếu thực hiện quả phạt đúng cách và cố ý đá bóng vào đối phương để được chơi bóng tiếp, trọng tài cho tiếp tục khi động tác không bất cẩn, không liều lĩnh và không dùng lực quá mức. Phải giữ đủ các điều kiện này, không hiểu là được phép đá vào người đối phương trong mọi tình huống.",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "edition": "2026/27",
+          "score": 0.2589111173027159
+        },
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "content": "Thẻ vàng vì hành vi phi thể thao và các ngoại lệ. Các trường hợp phải nhận thẻ vàng vì hành vi phi thể thao bao gồm các hành vi sau.\n\n- Tìm cách lừa trọng tài, như giả chấn thương hoặc giả bị phạm lỗi.\n- Đổi chỗ với thủ môn khi bóng đang trong cuộc hoặc chưa được trọng tài cho phép, theo Điều 3.\n- Thực hiện lỗi phạt trực tiếp một cách liều lĩnh.\n- Dùng tay chơi bóng để cản trở hoặc ngăn đợt tấn công triển vọng, trừ khi trọng tài cho phạt đền do lỗi dùng tay không cố ý.\n- Tước bàn thắng hoặc cơ hội ghi bàn rõ rệt của đội đối phương bằng lỗi dùng tay không cố ý và trọng tài cho phạt đền.\n- Phạm lỗi khác để cản trở hoặc ngăn đợt tấn công triển vọng, trừ khi trọng tài cho phạt đền và lỗi là cố chơi bóng hoặc tranh chấp bóng.\n- Tước cơ hội ghi bàn rõ rệt của đối phương bằng lỗi trong lúc cố chơi bóng hoặc tranh chấp bóng và trọng tài cho phạt đền.\n- Dùng tay chơi bóng để tìm cách ghi bàn, dù thành công hay không.\n- Tự ý đánh dấu trên sân.\n- Chơi bóng trong lúc đang rời sân sau khi được phép rời sân.\n- Thể hiện sự thiếu tôn trọng trận đấu.\n- Cố ý khởi xướng mẹo chuyền bóng cho thủ môn bằng đầu, ngực, đầu gối hoặc cách tương tự để lách luật, kể cả từ đá phạt hoặc phát bóng, dù thủ môn có chạm bóng bằng tay hay không. Nếu thủ môn là người khởi xướng thì thủ môn bị cảnh cáo.\n- Dùng lời nói làm đối phương mất tập trung khi bóng đang trong cuộc hoặc khi bắt đầu lại trận đấu.\n\nỞ bản 2026/27, cụm về dùng tay nhằm ngăn bàn thắng nhưng không thành công đã được gạch bỏ khỏi danh sách riêng các trường hợp thẻ vàng vì phi thể thao. Ghi chú IFAB nêu rằng khi trọng tài cho lợi thế và cầu thủ đã cố dùng tay/cánh tay ngăn bàn không thành công thì không cảnh cáo vì hành vi đó. Theo đoạn lợi thế cùng khoản 12.4, nếu đội không phạm lỗi ghi bàn nhờ lợi thế sau lỗi tước cơ hội ghi bàn rõ rệt thì không áp dụng kỷ luật vì lỗi tước cơ hội này. Các điều kiện thẻ vàng khác trong danh sách trên vẫn phải được xét theo đúng tình huống.",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "score": 0.22782022170025504
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "question": "Phạt đền vô tình chạm bóng hai lần rồi bóng vào cầu môn thì xử lý thế nào?",
+      "expected_ids": [
+        "law14-008",
+        "law14-021"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "results": [
+        {
+          "id": "law14-008",
+          "section": "14.2",
+          "content": "Vô tình chạm bóng hai lần ngay khi thực hiện phạt đền. Nếu người sút vô tình đá bóng đồng thời bằng hai chân hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: bóng vào cầu môn trực tiếp từ cú sút thì đá lại; bóng không vào thì đội phòng ngự được phạt gián tiếp. Đây là trường hợp vô tình ngay lúc sút, khác với cố ý chạm lại sau đó. Khi thủ môn cũng vi phạm, cần đối chiếu bảng 14.3: trường hợp vô tình hai chạm và không ghi bàn được đá lại nếu thủ môn cũng vi phạm; không áp dụng máy móc xử phạt gián tiếp cho mọi tình huống. Xem law14-021.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.41623727510048936
+        },
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "content": "Bảng phạt đền: hai chạm vô tình hoặc cố ý. Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "score": 0.391393115299202
+        },
+        {
+          "id": "law14-014",
+          "section": "14.2",
+          "content": "Cố ý chạm bóng lần hai sau quả phạt đền. Sau khi đá phạt đền, nếu người sút cố ý chạm bóng lần nữa trước khi bóng chạm cầu thủ khác, đội phòng ngự được phạt gián tiếp; nếu là lỗi dùng tay chơi bóng thì phạt trực tiếp. Từ deliberately trong bản 2026/27 yêu cầu phân biệt cố ý chạm lại với vô tình hai chạm ngay khi sút ở law14-008.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.37744030444487436
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "question": "Đá phạt đền, khi bóng được đá thì chân thủ môn phải ở đâu?",
+      "expected_ids": [
+        "law14-003"
+      ],
+      "top1_correct": false,
+      "hit_at_3": true,
+      "results": [
+        {
+          "id": "law14-012",
+          "section": "14.2",
+          "content": "Thủ môn vi phạm khi phạt đền: bàn thắng, đá lại và kỷ luật. Nếu thủ môn vi phạm trước khi bóng vào cuộc: bóng vẫn vào trực tiếp thì công nhận bàn. Nếu bóng ra ngoài hoặc bật cột/xà, chỉ đá lại khi lỗi thủ môn ảnh hưởng rõ ràng tới người sút. Nếu thủ môn ngăn bóng vào cầu môn thì đá lại. Khi lỗi thủ môn khiến phải đá lại, lần vi phạm đầu trong trận được nhắc nhở; các lần sau trong cùng trận bị cảnh cáo bằng thẻ vàng.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.4408294089524167
+        },
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "content": "Bảng phạt đền: hai chạm vô tình hoặc cố ý. Người sút chạm bóng hai lần. Vô tình đá bằng cả hai chân đồng thời hoặc bóng chạm bàn chân hoặc phần chân không dùng sút ngay sau cú đá: có bàn từ cú sút thì đá lại; không có bàn thì phạt gián tiếp, nhưng đá lại nếu thủ môn cũng vi phạm. Cố ý chạm lại trước khi cầu thủ khác chạm bóng: phạt gián tiếp ở cả hai cột; nếu là lỗi dùng tay thì áp dụng phạt trực tiếp theo phần 14.2. Cần giữ cả phân biệt vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "score": 0.4089459492771597
+        },
+        {
+          "id": "law14-003",
+          "section": "14.1",
+          "content": "Vị trí và hành vi của thủ môn khi đối phương đá phạt đền. Thủ môn phòng ngự phải ở trên đường cầu môn, giữa hai cột dọc, hướng mặt về người sút cho đến khi bóng được đá. Không được gây phân tâm bất công, chẳng hạn trì hoãn quả sút hoặc chạm cột, xà, lưới. Tại thời điểm bóng được đá, ít nhất một phần của một bàn chân thủ môn phải chạm, ngang hàng hoặc ở phía sau đường cầu môn.",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "score": 0.40861760774926054
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "question": "Đang ở vị trí việt vị mà nhận bóng trực tiếp từ một quả ném biên thì có bị phạt không?",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "results": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "content": "Các trường hợp nhận bóng trực tiếp không bị phạt việt vị. Không có lỗi việt vị nếu cầu thủ nhận bóng trực tiếp từ một trong ba tình huống:\n- Phát bóng từ cầu môn.\n- Ném biên.\n- Phạt góc.\n\nĐiều kiện 'nhận bóng trực tiếp' áp dụng cho cả ba trường hợp và phải được giữ khi giải thích ngoại lệ này.",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "score": 0.5642921679228633
+        },
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "content": "Vị trí việt vị. Chỉ đứng ở vị trí việt vị chưa phải là một lỗi.\n\nMột cầu thủ ở vị trí việt vị khi đồng thời có các điều kiện sau:\n- Có phần đầu, thân hoặc bàn chân ở nửa sân đối phương; đường giữa sân không được tính vào nửa sân đối phương.\n- Có phần đầu, thân hoặc bàn chân gần đường biên ngang cuối sân của đối phương hơn cả bóng và cầu thủ đối phương thứ hai tính từ đường biên ngang đó.\n\nKhông tính bàn tay và cánh tay của bất kỳ cầu thủ nào, kể cả thủ môn, khi xác định vị trí việt vị. Ranh giới phía trên của cánh tay được xác định ngang với đáy nách.\n\nCầu thủ không ở vị trí việt vị nếu ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân, hoặc ngang hàng với hai cầu thủ đối phương cuối cùng.",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "edition": "2026/27",
+          "score": 0.4877288058186082
+        },
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "content": "Xử phạt việt vị và cầu thủ ở ngoài sân. Khi có lỗi việt vị, trọng tài cho đội đối phương hưởng quả phạt gián tiếp tại nơi hành vi việt vị xảy ra, kể cả khi vị trí đó nằm trong nửa sân của chính cầu thủ phạm lỗi.\n\nCầu thủ phòng ngự rời sân khi chưa được trọng tài cho phép vẫn được coi là ở trên đường biên ngang cuối sân hoặc đường biên dọc để xét việt vị. Cách xác định này kéo dài đến lần bóng ngừng cuộc tiếp theo, hoặc đến khi đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó. Nếu cố ý rời sân, cầu thủ phải bị cảnh cáo khi bóng ra ngoài cuộc tiếp theo.\n\nCầu thủ tấn công có thể bước ra hoặc ở ngoài sân để không tham gia tích cực vào tình huống. Nếu quay lại từ đường biên ngang cuối sân và tham gia vào tình huống trước khi xảy ra một trong hai mốc sau: lần bóng ngừng cuộc tiếp theo; hoặc đội phòng ngự đã chơi bóng về phía đường giữa sân và bóng ở ngoài khu phạt đền của đội đó, thì cầu thủ này được coi là đứng trên đường biên ngang cuối sân để xét việt vị.\n\nCầu thủ cố ý rời sân rồi trở lại khi chưa được trọng tài cho phép, không bị phạt việt vị và giành được lợi thế thì phải bị cảnh cáo.\n\nNếu một cầu thủ tấn công đứng yên giữa hai cột dọc và ở bên trong cầu môn khi bóng đi vào cầu môn, phải công nhận bàn thắng, trừ khi cầu thủ đó phạm lỗi việt vị hoặc lỗi theo Điều 12. Nếu có lỗi, trận đấu được bắt đầu lại bằng quả phạt gián tiếp hoặc trực tiếp tùy lỗi tương ứng.",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "edition": "2026/27",
+          "score": 0.4168065100550429
+        }
+      ]
+    }
+  ],
+  "limitation": "Bộ kiểm tra nhỏ năm câu đã chuẩn bị, không đại diện chất lượng tổng thể. Không thay đổi nhãn hoặc báo cáo bộ 30 câu cũ.",
+  "weak_query_analysis": {
+    "id": "S04",
+    "observation": "Đúng law14-003 ở vị trí 3, sau law14-012 và law14-021. Các kết quả cùng chia sẻ nhiều từ về phạt đền và thủ môn; chỉ so từ đơn bằng TF-IDF chưa hiểu câu hỏi đang hỏi vị trí chân, không phải xử lý vi phạm. law14-021 cũng có từ chân ở diễn giải hai chạm.",
+    "token_contributions": {
+      "law14-012": [
+        {
+          "token": "đá",
+          "cosine_contribution": 0.12071881934253124
+        },
+        {
+          "token": "môn",
+          "cosine_contribution": 0.11743117171885194
+        },
+        {
+          "token": "thì",
+          "cosine_contribution": 0.046702863857733624
+        },
+        {
+          "token": "thủ",
+          "cosine_contribution": 0.0431674099236596
+        },
+        {
+          "token": "bóng",
+          "cosine_contribution": 0.03357508291481199
+        },
+        {
+          "token": "khi",
+          "cosine_contribution": 0.03086667084646512
+        },
+        {
+          "token": "phải",
+          "cosine_contribution": 0.016070883839653185
+        },
+        {
+          "token": "đền",
+          "cosine_contribution": 0.014184275815612189
+        },
+        {
+          "token": "được",
+          "cosine_contribution": 0.009950980329293447
+        },
+        {
+          "token": "phạt",
+          "cosine_contribution": 0.008161250363804304
+        }
+      ],
+      "law14-021": [
+        {
+          "token": "chân",
+          "cosine_contribution": 0.1405446649707962
+        },
+        {
+          "token": "đá",
+          "cosine_contribution": 0.09656269758728579
+        },
+        {
+          "token": "thì",
+          "cosine_contribution": 0.05603626522835346
+        },
+        {
+          "token": "môn",
+          "cosine_contribution": 0.03131097201404632
+        },
+        {
+          "token": "phạt",
+          "cosine_contribution": 0.026112659322091645
+        },
+        {
+          "token": "thủ",
+          "cosine_contribution": 0.02071770535590133
+        },
+        {
+          "token": "bóng",
+          "cosine_contribution": 0.020142471958567217
+        },
+        {
+          "token": "đền",
+          "cosine_contribution": 0.011345968619782988
+        },
+        {
+          "token": "khi",
+          "cosine_contribution": 0.0061725442203347455
+        }
+      ],
+      "law14-003": [
+        {
+          "token": "môn",
+          "cosine_contribution": 0.10268152872733959
+        },
+        {
+          "token": "đá",
+          "cosine_contribution": 0.09500061577631888
+        },
+        {
+          "token": "chân",
+          "cosine_contribution": 0.06145381900929864
+        },
+        {
+          "token": "phải",
+          "cosine_contribution": 0.03372561945523374
+        },
+        {
+          "token": "được",
+          "cosine_contribution": 0.031324006116347156
+        },
+        {
+          "token": "thủ",
+          "cosine_contribution": 0.02717674375247382
+        },
+        {
+          "token": "bóng",
+          "cosine_contribution": 0.017614782124940453
+        },
+        {
+          "token": "khi",
+          "cosine_contribution": 0.016193844800391283
+        },
+        {
+          "token": "đền",
+          "cosine_contribution": 0.014883235209039234
+        },
+        {
+          "token": "phạt",
+          "cosine_contribution": 0.008563412777877802
+        }
+      ]
+    },
+    "next_experiment": "Ở buổi cải thiện tiếp theo có thể so sánh thêm cụm từ hai tiếng hoặc cách tách từ tiếng Việt; cần đo lại trên bộ câu hỏi cố định, không sửa nhãn để làm đẹp tỷ lệ."
+  }
+}
