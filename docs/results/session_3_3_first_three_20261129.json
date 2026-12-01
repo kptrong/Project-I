@@ -1,0 +1,55 @@
+{
+  "checked_on": "2026-11-29",
+  "phase": "Bước 1: ba câu bổ sung do AI soạn, chưa được người dùng duyệt",
+  "new_ids": [
+    "EV002",
+    "EV003",
+    "EV004"
+  ],
+  "summary": {
+    "total": 4,
+    "review_status": {
+      "draft": 4
+    },
+    "category": {
+      "exception": 1,
+      "knowledge": 1,
+      "application": 1,
+      "insufficient_information": 1
+    },
+    "expected_behavior": {
+      "answer": 3,
+      "clarify": 1
+    },
+    "laws_by_expected_ids": {
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1
+    },
+    "no_resolved_law_reference": 0,
+    "group_count": 4
+  },
+  "reference_check": "Các ID đều tồn tại trong mục luật approved bản 2026/27; nhãn và ý đáp án đối chiếu trực tiếp nội dung, không chạy tìm kiếm.",
+  "manual_draft_checks": [
+    "EV002 giữ loại quả phạt, điều kiện đi thẳng, đúng cầu môn và phát bóng cầu môn",
+    "EV003 nêu bóng trong cuộc, giữa sân, tiếp xúc, liều lĩnh, trọng tài đã dừng, loại dùng lực quá mức và DOGSO",
+    "EV004 yêu cầu hỏi thêm theo nhánh vô tình/cố ý, có bàn, thủ môn vi phạm; chưa kết luận sớm"
+  ],
+  "cli": {
+    "summary": {
+      "exit_code": 0,
+      "stdout": "Tổng số câu: 4\nTrạng thái duyệt: {'draft': 4}\nTheo nhóm: {'exception': 1, 'knowledge': 1, 'application': 1, 'insufficient_information': 1}\nTheo hành vi: {'answer': 3, 'clarify': 1}\nTheo điều luật từ ID căn cứ: {11: 1, 12: 1, 13: 1, 14: 1}\nKhông xác định được điều từ ID: 0\nSố nhóm tình huống: 4\nCHỈ THỐNG KÊ: chưa chạy ba kiểm tra TODO, chưa kết luận bộ câu hỏi hợp lệ.\n"
+    },
+    "pending_todo": {
+      "exit_code": 2,
+      "stdout": "Tổng số câu: 4\nTrạng thái duyệt: {'draft': 4}\nTheo nhóm: {'exception': 1, 'knowledge': 1, 'application': 1, 'insufficient_information': 1}\nTheo hành vi: {'answer': 3, 'clarify': 1}\nTheo điều luật từ ID căn cứ: {11: 1, 12: 1, 13: 1, 14: 1}\nKhông xác định được điều từ ID: 0\nSố nhóm tình huống: 4\nBÀI TẬP CHƯA HOÀN THÀNH: TODO 1: kiểm tra mã câu hỏi trùng.\n"
+    }
+  },
+  "original_EV001_preserved": true,
+  "rules_legacy_questions_and_TODO_code_unchanged": true,
+  "all_draft": true,
+  "todo_validation_complete": false,
+  "retrieval_run": false,
+  "dataset_split": false
+}

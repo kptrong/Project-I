@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-11-30",
+  "step": "Buổi 3.3 bước 2: hoàn thiện bộ kiểm tra câu hỏi",
+  "implemented": [
+    "check_duplicate_ids",
+    "check_expected_ids",
+    "check_answer_requirements"
+  ],
+  "valid_questions": {
+    "path": "data/evaluation/questions_draft.json",
+    "sha256": "3d0073d46bbc5d4a0f036736358d5f2d2c2fc8b931e9c0023b288a6e0be3825c",
+    "errors": [],
+    "summary": {
+      "total": 4,
+      "review_status": {
+        "draft": 4
+      },
+      "category": {
+        "exception": 1,
+        "knowledge": 1,
+        "application": 1,
+        "insufficient_information": 1
+      },
+      "expected_behavior": {
+        "answer": 3,
+        "clarify": 1
+      },
+      "laws_by_expected_ids": {
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1
+      },
+      "no_resolved_law_reference": 0,
+      "group_count": 4
+    }
+  },
+  "invalid_memory_copy": {
+    "description": "Lặp EV001, gắn law99-999 không tồn tại, làm rỗng hai trường của EV002",
+    "errors": [
+      "Câu 2 (id='EV001'): mã câu hỏi trùng; đã xuất hiện ở câu 1.",
+      "Câu 'EV001': expected_ids chứa mã luật 'law99-999' không có trong tập luật đã duyệt.",
+      "Câu 'EV002': hành vi answer cần expected_ids có ít nhất một mã luật làm căn cứ.",
+      "Câu 'EV002': hành vi answer cần expected_points có ít nhất một ý đáp án."
+    ]
+  },
+  "automated_tests": {
+    "command": "python -m unittest discover -s tests -p test_validate_questions.py -v",
+    "tests_run": 10,
+    "exit_code": 0,
+    "result": "OK"
+  },
+  "full_cli": {
+    "command": "python -m src.validate_questions data/evaluation/questions_draft.json",
+    "result": "Hợp lệ theo kiểm tra cấu trúc và tham chiếu; chưa xác nhận nội dung hoặc tự duyệt câu hỏi."
+  },
+  "law_and_legacy_question_hashes_match_manifest": true,
+  "question_statuses_changed": false,
+  "retrieval_evaluation_run": false,
+  "dataset_split_performed": false,
+  "limitations": [
+    "Kiểm tra danh sách không rỗng không chứng minh các ý đáp án đúng luật hoặc đầy đủ.",
+    "Chưa mở rộng 80 câu và chưa duyệt 4 câu draft.",
+    "Chỉ chạy 10 kiểm tra liên quan phần thay đổi, không chạy lại toàn bộ bộ kiểm tra cũ."
+  ]
+}

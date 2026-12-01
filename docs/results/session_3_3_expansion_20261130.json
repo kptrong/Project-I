@@ -1,0 +1,218 @@
+{
+  "checked_on": "2026-11-30",
+  "stage": "Buổi 3.3 bước 3: mở rộng bản nháp, chưa duyệt nội dung",
+  "question_file": "data/evaluation/questions_draft.json",
+  "questions_sha256": "7df26f640c7acc89f78aba60d18c6baed148a8b351ec0fbd1769363a1cdd9cdd",
+  "rules_sha256": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+  "edition": "2026/27",
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "draft": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "coverage": {
+    "11": {
+      "question_count": 18,
+      "referenced_ids": [
+        "law11-001",
+        "law11-002",
+        "law11-003",
+        "law11-004"
+      ],
+      "unreferenced_ids": [],
+      "referenced_sections": [
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4"
+      ]
+    },
+    "12": {
+      "question_count": 20,
+      "referenced_ids": [
+        "law12-002",
+        "law12-004",
+        "law12-006",
+        "law12-010",
+        "law12-011",
+        "law12-014",
+        "law12-015",
+        "law12-016",
+        "law12-017",
+        "law12-018",
+        "law12-019",
+        "law12-028",
+        "law12-030"
+      ],
+      "unreferenced_ids": [
+        "law12-001",
+        "law12-003",
+        "law12-005",
+        "law12-007",
+        "law12-008",
+        "law12-009",
+        "law12-012",
+        "law12-013",
+        "law12-020",
+        "law12-021",
+        "law12-022",
+        "law12-023",
+        "law12-024",
+        "law12-025",
+        "law12-026",
+        "law12-027",
+        "law12-029",
+        "law12-031"
+      ],
+      "referenced_sections": [
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4",
+        "12.5"
+      ]
+    },
+    "13": {
+      "question_count": 17,
+      "referenced_ids": [
+        "law13-002",
+        "law13-003",
+        "law13-004",
+        "law13-005",
+        "law13-006",
+        "law13-007",
+        "law13-008",
+        "law13-009",
+        "law13-010",
+        "law13-011"
+      ],
+      "unreferenced_ids": [
+        "law13-001"
+      ],
+      "referenced_sections": [
+        "13.1",
+        "13.2",
+        "13.3"
+      ]
+    },
+    "14": {
+      "question_count": 17,
+      "referenced_ids": [
+        "law14-002",
+        "law14-003",
+        "law14-004",
+        "law14-006",
+        "law14-008",
+        "law14-009",
+        "law14-011",
+        "law14-012",
+        "law14-016",
+        "law14-018",
+        "law14-019",
+        "law14-021",
+        "law14-022",
+        "law14-023",
+        "law14-024"
+      ],
+      "unreferenced_ids": [
+        "law14-001",
+        "law14-005",
+        "law14-007",
+        "law14-010",
+        "law14-013",
+        "law14-014",
+        "law14-015",
+        "law14-017",
+        "law14-020",
+        "law14-025"
+      ],
+      "referenced_sections": [
+        "14.1",
+        "14.2",
+        "14.3"
+      ]
+    }
+  },
+  "paraphrase_groups": [
+    {
+      "group_id": "law11_direct_throw_in",
+      "question_ids": [
+        "EV001",
+        "EV019"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    },
+    {
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "question_ids": [
+        "EV002",
+        "EV050"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    },
+    {
+      "group_id": "law12_reckless_tackle_midfield",
+      "question_ids": [
+        "EV003",
+        "EV037"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    }
+  ],
+  "reused_legacy_questions": 30,
+  "previously_evaluated_exact_questions": 33,
+  "development_candidate_questions_including_paraphrases": 35,
+  "tuning_history": "Chưa xác minh: used_for_tuning=null, không suy ra đã hoặc chưa dùng để điều chỉnh.",
+  "checks": {
+    "original_four_unchanged": true,
+    "no_duplicate_question_ids_or_exact_text": true,
+    "all_expected_rule_ids_approved_and_same_edition": true,
+    "laws_legacy_questions_validator_unchanged": true,
+    "group_behavior_and_accepted_ids_consistent": true,
+    "cli": {
+      "full": {
+        "exit_code": 0,
+        "stdout": "Tổng số câu: 80\nTrạng thái duyệt: {'draft': 80}\nTheo nhóm: {'exception': 15, 'knowledge': 20, 'application': 25, 'insufficient_information': 12, 'out_of_scope': 8}\nTheo hành vi: {'answer': 60, 'clarify': 12, 'out_of_scope': 8}\nTheo điều luật từ ID căn cứ: {11: 18, 12: 20, 13: 17, 14: 17}\nKhông xác định được điều từ ID: 8\nSố nhóm tình huống: 77\nHợp lệ theo kiểm tra cấu trúc và tham chiếu; chưa xác nhận nội dung hoặc tự duyệt câu hỏi.\n"
+      },
+      "summary": {
+        "exit_code": 0,
+        "stdout": "Tổng số câu: 80\nTrạng thái duyệt: {'draft': 80}\nTheo nhóm: {'exception': 15, 'knowledge': 20, 'application': 25, 'insufficient_information': 12, 'out_of_scope': 8}\nTheo hành vi: {'answer': 60, 'clarify': 12, 'out_of_scope': 8}\nTheo điều luật từ ID căn cứ: {11: 18, 12: 20, 13: 17, 14: 17}\nKhông xác định được điều từ ID: 8\nSố nhóm tình huống: 77\nCHỈ THỐNG KÊ: chưa kiểm tra mã trùng, mã căn cứ và yêu cầu answer; chưa kết luận bộ câu hỏi hợp lệ.\n"
+      }
+    },
+    "unit_tests": {
+      "count": 10,
+      "exit_code": 0,
+      "output": "test_answer_requires_each_list_and_reports_both_if_missing (test_validate_questions.ValidateQuestionsTests.test_answer_requires_each_list_and_reports_both_if_missing) ... ok\ntest_clarify_and_out_of_scope_allow_empty_rule_ids (test_validate_questions.ValidateQuestionsTests.test_clarify_and_out_of_scope_allow_empty_rule_ids) ... ok\ntest_clarify_and_out_of_scope_still_need_response_points (test_validate_questions.ValidateQuestionsTests.test_clarify_and_out_of_scope_still_need_response_points) ... ok\ntest_current_draft_is_valid_and_is_not_modified_or_approved (test_validate_questions.ValidateQuestionsTests.test_current_draft_is_valid_and_is_not_modified_or_approved) ... ok\ntest_draft_law_is_excluded_from_accepted_references (test_validate_questions.ValidateQuestionsTests.test_draft_law_is_excluded_from_accepted_references) ... ok\ntest_duplicate_ids_keep_first_position_for_later_duplicates (test_validate_questions.ValidateQuestionsTests.test_duplicate_ids_keep_first_position_for_later_duplicates) ... ok\ntest_empty_question_set_has_no_records_to_validate (test_validate_questions.ValidateQuestionsTests.test_empty_question_set_has_no_records_to_validate) ... ok\ntest_every_unknown_rule_id_is_reported_with_question_id (test_validate_questions.ValidateQuestionsTests.test_every_unknown_rule_id_is_reported_with_question_id) ... ok\ntest_malformed_fields_are_reported_before_reference_checks (test_validate_questions.ValidateQuestionsTests.test_malformed_fields_are_reported_before_reference_checks) ... ok\ntest_reports_independent_errors_together (test_validate_questions.ValidateQuestionsTests.test_reports_independent_errors_together) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.007s\n\nOK\n"
+    }
+  },
+  "approval_count": 0,
+  "retrieval_run": false,
+  "dataset_split_performed": false,
+  "limitations": [
+    "Bộ kiểm tra chỉ kiểm tra cấu trúc và tham chiếu, không tự chứng minh ý đáp án đúng và đầy đủ.",
+    "Tất cả 80 câu/ý đáp án cần người dùng đối chiếu trước khi approved.",
+    "Một số mục luật chưa có câu tham chiếu trực tiếp, được liệt kê trong coverage; không tuyên bố bao phủ mọi mục.",
+    "Câu đã xem kết quả và biến thể được đánh dấu để cân nhắc tập phát triển ở buổi 3.4, chưa chia tập."
+  ]
+}

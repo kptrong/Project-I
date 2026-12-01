@@ -1,0 +1,127 @@
+{
+  "completed_on": "2026-11-30",
+  "step": "3.4 bước 4",
+  "status": "saved_and_verified",
+  "authorization_message": "hoàn thành chính xác bước 4 cho tôi",
+  "output_directory": "data/evaluation/splits/session_3_4_v1",
+  "files": {
+    "development.json": {
+      "path": "data/evaluation/splits/session_3_4_v1/development.json",
+      "sha256": "e84b1684fded64a07fff7d689c9d79579c92bf0cd51538e94191bd6d237f59d5"
+    },
+    "source_questions.json": {
+      "path": "data/evaluation/splits/session_3_4_v1/source_questions.json",
+      "sha256": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e"
+    },
+    "split_manifest.json": {
+      "path": "data/evaluation/splits/session_3_4_v1/split_manifest.json",
+      "sha256": "c40a49a06cf331a53aef4e510a8c863f630c4e64c3287b5f06a2cd18739e8ffa"
+    },
+    "test_final.json": {
+      "path": "data/evaluation/splits/session_3_4_v1/test_final.json",
+      "sha256": "f34595af27e78b27cc491873d793b680f9ad50c28af99974a04a0f7d9d1fde9e"
+    }
+  },
+  "source_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d"
+  },
+  "frozen_plan_sha256": "1848c5365e0e866b69660dd1040c4de3fc2afd1f547f2146e642eb7b2c5e22e7",
+  "implementation_sha256": "54ce9dac60d9e9f11b54a1c776affb88124647410db2b4d6102256a31356b7db",
+  "tests_sha256": "18307de043ff0c0475ac43aca69dea5954022b2f188461e96c8371022ca111ed",
+  "summary": {
+    "development": {
+      "total": 40,
+      "review_status": {
+        "approved": 40
+      },
+      "category": {
+        "exception": 10,
+        "application": 12,
+        "knowledge": 15,
+        "insufficient_information": 2,
+        "out_of_scope": 1
+      },
+      "expected_behavior": {
+        "answer": 37,
+        "clarify": 2,
+        "out_of_scope": 1
+      },
+      "laws_by_expected_ids": {
+        "11": 17,
+        "12": 16,
+        "13": 3,
+        "14": 3
+      },
+      "no_resolved_law_reference": 1,
+      "group_count": 38
+    },
+    "test_final": {
+      "total": 40,
+      "review_status": {
+        "approved": 40
+      },
+      "category": {
+        "insufficient_information": 10,
+        "application": 13,
+        "knowledge": 5,
+        "exception": 5,
+        "out_of_scope": 7
+      },
+      "expected_behavior": {
+        "clarify": 10,
+        "answer": 23,
+        "out_of_scope": 7
+      },
+      "laws_by_expected_ids": {
+        "11": 1,
+        "12": 4,
+        "13": 14,
+        "14": 14
+      },
+      "no_resolved_law_reference": 7,
+      "group_count": 39
+    }
+  },
+  "checks": {
+    "source_snapshot_identical_bytes": true,
+    "complete_coverage_once": true,
+    "overlapping_question_ids": [],
+    "overlapping_group_ids": [],
+    "all_questions_approved": true,
+    "all_rules_edition": [
+      "2026/27"
+    ],
+    "all_forced_groups_in_development": true,
+    "forced_group_count": 33,
+    "forced_question_count": 35,
+    "manifest_file_hashes_match": true,
+    "manifest_summary_matches_files": true,
+    "manifest_plan_snapshot_matches_current_frozen_plan": true,
+    "saved_lists_match_deterministic_assignment": true
+  },
+  "runtime_checks": {
+    "environment": "Conda ml_env",
+    "write_exit_code": 0,
+    "verify_exit_code": 0,
+    "development_validator_exit_code": 0,
+    "test_final_validator_exit_code": 0,
+    "unittest_count": 17,
+    "unittest_passed": 17,
+    "unittest_exit_code": 0,
+    "initial_test_issue": "13 kiểm tra cũ đạt; 4 kiểm tra lưu tệp ban đầu bị WinError 5 do sandbox chặn thư mục tạm Windows. Đã chạy lại theo quyền được cấp và đủ 17 kiểm tra đạt. Không phải lỗi dữ liệu luật/câu hỏi."
+  },
+  "new_capability": "python split_questions_exercise.py --verify đọc và kiểm tra bộ tệp, không chạy TF-IDF.",
+  "plan_policy": "Không sửa byte split_plan.json sau khi manifest đã chốt mã băm. Trạng thái hoàn thành bước 4 ghi trong báo cáo này và PROGRESS. Nếu cần kế hoạch/bản chia mới, tạo phiên bản mới có truy vết.",
+  "retrieval_run": false,
+  "test_final_queried": false,
+  "limitations": [
+    "35 câu thuộc 33 nhóm đã dùng/xem hoặc biến thể đã biết vào phát triển. Trợ lý đã chọn mục tiêu 40/40 theo yêu cầu giúp hoàn thành bước 1; chưa tạo hai tập.",
+    "Nếu giữ bộ 80 hiện tại và đưa hết nhóm đã xem vào phát triển, kiểm tra Điều 11 chỉ còn clarify, không có answer mới về Điều 11.",
+    "Giữ năm nhóm bổ sung đã ghi để thêm loại/phạm vi; dự báo hai tập đủ năm nhóm câu hỏi. Đây là kiểm tra phương án, chưa phải kết quả chạy code chia.",
+    "Lịch sử dùng để điều chỉnh chưa xác minh; các câu mới được người dùng chỉ ra là đã dùng phải bổ sung nhóm bắt buộc phát triển.",
+    "review_status approved hiện có là kết quả đối chiếu được giao ở buổi trước; chưa thay cho yêu cầu người dùng xác nhận nhãn/đáp án và phương án ở buổi 3.4."
+  ],
+  "next_step": "Bước 5: chỉ chạy python dev_retrieval_demo.py trên development.json. Giữ test_final cho tuần 7."
+}

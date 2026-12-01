@@ -1,0 +1,2877 @@
+{
+  "reviewed_on": "2026-11-30",
+  "step": "3.4 bước 2 — rà soát nhãn, đáp án và nhóm",
+  "status": "assistant_review_complete_pending_user_confirmation",
+  "edition": "2026/27",
+  "reviewer": "assistant_at_user_request",
+  "source_file_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "split_questions_exercise.py": "f935161edc92c0856fe8593e6e32481bc08e5b73c6d6d220f8a72be66307cce3",
+    "evaluate_retrieval.py": "764e8d0edd7cec9b1a840dce6bc3715dc85410e3856c07688ed28e3b5f4ce42d",
+    "dev_retrieval_demo.py": "949c18225f9bd2f722805e7d2a1e89a6d6482ea981861cde30ccb41437d920c3",
+    "src/validate_questions.py": "5923aefb6d161920f3b9f745fa0e1b3b4af73b941bd8927ea7c1023e16d58a7e"
+  },
+  "raw_sources": [
+    {
+      "law_number": 11,
+      "path": "data/raw/ifab_law11_source_2026-11-11.html",
+      "sha256": "2a378103e19124b3e4e88f3fd1f3151e2b4f0d70c597934c5dbaf7b541e3d3c1",
+      "edition": "2026/27",
+      "deleted_tags_excluded": 0,
+      "added_tags_retained": 0,
+      "unmatched_nonempty_original_lines": 0,
+      "method": "Truy vết dòng sau chuẩn hóa khoảng trắng trong văn bản bỏ deletedexplanation, giữ addedexplanation, chú giải data-explanation; Điều 14 bổ sung bảng chép từ ảnh. Đây là kiểm tra truy vết chữ, không thay cho đọc nghĩa."
+    },
+    {
+      "law_number": 12,
+      "path": "data/raw/ifab_law12_source_2026-11-18.html",
+      "sha256": "f83f0ee45bdd05e6ee7744283c2e3a431f0b9e4afffbef42bd9c2bb21fc79681",
+      "edition": "2026/27",
+      "deleted_tags_excluded": 4,
+      "added_tags_retained": 8,
+      "unmatched_nonempty_original_lines": 0,
+      "method": "Truy vết dòng sau chuẩn hóa khoảng trắng trong văn bản bỏ deletedexplanation, giữ addedexplanation, chú giải data-explanation; Điều 14 bổ sung bảng chép từ ảnh. Đây là kiểm tra truy vết chữ, không thay cho đọc nghĩa."
+    },
+    {
+      "law_number": 13,
+      "path": "data/raw/ifab_law13_source_2026-11-24.html",
+      "sha256": "167891b82f6e6cabf0cc0936e6c1cc73ab9b93344a7e9d88a1e0cda92fb6ef44",
+      "edition": "2026/27",
+      "deleted_tags_excluded": 0,
+      "added_tags_retained": 0,
+      "unmatched_nonempty_original_lines": 0,
+      "method": "Truy vết dòng sau chuẩn hóa khoảng trắng trong văn bản bỏ deletedexplanation, giữ addedexplanation, chú giải data-explanation; Điều 14 bổ sung bảng chép từ ảnh. Đây là kiểm tra truy vết chữ, không thay cho đọc nghĩa."
+    },
+    {
+      "law_number": 14,
+      "path": "data/raw/ifab_law14_source_2026-11-24.html",
+      "sha256": "8e4d7fd6748053e1ca7e4b112a5c5c059332e2f5ff840a59f742ca5a2cac12a0",
+      "edition": "2026/27",
+      "deleted_tags_excluded": 1,
+      "added_tags_retained": 4,
+      "unmatched_nonempty_original_lines": 0,
+      "method": "Truy vết dòng sau chuẩn hóa khoảng trắng trong văn bản bỏ deletedexplanation, giữ addedexplanation, chú giải data-explanation; Điều 14 bổ sung bảng chép từ ảnh. Đây là kiểm tra truy vết chữ, không thay cho đọc nghĩa."
+    }
+  ],
+  "table_evidence": {
+    "json_path": "data/raw/ifab_law14_table_2026-11-24.json",
+    "sha256": "ba606f540f99764ee9aebf2ddf84380e2ac1e3f1d47151bff281ec3ee447ac91",
+    "image_path": "data/raw/ifab_law14_summary_2026-11-24.png",
+    "image_sha256": "31e4a4d8f81b665b37fab8d0b54014d8de85410f7e5f80664fcd3bd4d9524bef",
+    "visually_checked_this_turn": true
+  },
+  "official_pages_opened": [
+    "https://www.theifab.com/laws/latest/the-penalty-kick/",
+    "https://www.theifab.com/law-changes/latest/"
+  ],
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "recommended_changes": [],
+  "per_question_review": [
+    {
+      "id": "EV001",
+      "question": "Đang ở vị trí việt vị mà nhận bóng trực tiếp từ một quả ném biên thì có bị phạt không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "expected_points": [
+        "Không bị phạt việt vị khi nhận bóng trực tiếp từ quả ném biên.",
+        "Giữ rõ điều kiện nhận bóng trực tiếp; không suy rộng ngoại lệ này cho mọi đường chuyền sau ném biên."
+      ],
+      "group_id": "law11_direct_throw_in",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Ngoại lệ đúng cho nhận trực tiếp từ ném biên; không suy rộng sang đường chuyền sau đó.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV002",
+      "question": "Đá phạt gián tiếp đi thẳng vào cầu môn đối phương thì xử lý thế nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "expected_points": [
+        "Không công nhận bàn thắng khi quả phạt gián tiếp đi thẳng vào cầu môn đối phương.",
+        "Đội đối phương được hưởng quả phát bóng từ cầu môn."
+      ],
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Không bàn và phát bóng cầu môn; không lấy mục cùng khoản nhưng nói về tín hiệu làm đáp án.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV003",
+      "question": "Khi bóng đang trong cuộc, một cầu thủ xoạc trúng chân đối phương ở giữa sân. Trọng tài dừng trận đấu và xác định pha tranh chấp liều lĩnh, không dùng lực quá mức; tình huống không tước cơ hội ghi bàn rõ rệt. Trận đấu được bắt đầu lại bằng gì và cầu thủ bị kỷ luật thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "expected_points": [
+        "Đội bị phạm lỗi được hưởng quả phạt trực tiếp vì pha xoạc có tiếp xúc với đối phương khi bóng đang trong cuộc và được xác định là liều lĩnh.",
+        "Cầu thủ phạm lỗi nhận thẻ vàng vì hành vi liều lĩnh.",
+        "Không đổi sang phạt đền vì lỗi xảy ra ở giữa sân; không suy thành thẻ đỏ do dùng lực quá mức hoặc tước cơ hội ghi bàn rõ rệt vì đề bài đã loại các điều kiện đó."
+      ],
+      "group_id": "law12_reckless_tackle_midfield",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đủ dữ kiện bóng trong cuộc, tiếp xúc giữa sân và liều lĩnh; đúng phạt trực tiếp, thẻ vàng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV004",
+      "question": "Khi thực hiện quả phạt đền, người sút chạm bóng hai lần trước khi bóng chạm cầu thủ khác. Trọng tài xử lý thế nào?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law14-021"
+      ],
+      "expected_points": [
+        "Chưa kết luận ngay là đá lại hay phạt gián tiếp vì câu hỏi chưa cho đủ dữ kiện.",
+        "Hỏi hai chạm là vô tình ngay khi sút (đá bằng hai chân đồng thời hoặc bóng chạm bàn chân/phần chân không sút ngay sau cú đá), hay người sút cố ý chạm lại bóng.",
+        "Nếu là vô tình ngay khi sút, hỏi bóng có vào cầu môn trực tiếp từ cú sút không.",
+        "Nếu là vô tình ngay khi sút và bóng không vào, hỏi thêm thủ môn có vi phạm không trước khi kết luận.",
+        "Nếu người sút cố ý chạm lại, hỏi đó là chạm bằng chân hay lỗi dùng tay chơi bóng để phân biệt phạt gián tiếp với phạt trực tiếp; chỉ hỏi nhánh liên quan."
+      ],
+      "group_id": "law14_double_touch_missing_details",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Hỏi vô tình/cố ý, kết quả cú sút, lỗi thủ môn và bộ phận chạm lại theo nhánh; không kết luận ngay.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV005",
+      "question": "Những điều kiện nào xác định một cầu thủ đang ở vị trí việt vị?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "expected_points": [
+        "Chỉ đứng ở vị trí việt vị chưa phải là lỗi.",
+        "Có đầu/thân/bàn chân ở nửa sân đối phương, không tính đường giữa; gần biên ngang cuối sân đối phương hơn cả bóng và cầu thủ đối phương thứ hai tính từ cuối sân.",
+        "Không xét bàn tay/cánh tay, ranh giới cánh tay ngang đáy nách; ngang hàng với cầu thủ thứ hai hoặc hai cầu thủ cuối thì không ở vị trí việt vị."
+      ],
+      "group_id": "law11_offside_position_conditions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ cả nửa sân, so với bóng và đối phương thứ hai, bộ phận cơ thể và ngang hàng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV006",
+      "question": "Thời điểm nào được dùng để xác định vị trí việt vị khi đồng đội chạm bóng?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Xét vị trí tại thời điểm đồng đội chơi hoặc chạm bóng.",
+        "Thông thường dùng điểm tiếp xúc đầu tiên; thủ môn ném bóng là ngoại lệ dùng điểm tiếp xúc cuối cùng."
+      ],
+      "group_id": "law11_offside_timing_general",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Mốc tiếp xúc đầu, ngoại lệ thủ môn ném dùng tiếp xúc cuối được giữ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV007",
+      "question": "Chủ động chơi bóng được xác định dựa trên những dấu hiệu nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Chủ động chơi bóng là kiểm soát bóng và có khả năng chuyền, giành quyền sở hữu hoặc phá bóng.",
+        "Cân nhắc quãng đường/khả năng nhìn rõ bóng, tốc độ, hướng có thể dự đoán, thời gian phối hợp cơ thể thay vì chỉ phản xạ và bóng trên đất hay trên không.",
+        "Chuyền hoặc phá hỏng không tự làm mất tính chủ động; phân biệt chủ động chơi bóng với cố ý cứu thua."
+      ],
+      "group_id": "law11_deliberate_play_indicators",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Dấu hiệu kiểm soát dùng khi phù hợp, không coi chuyền hỏng tự xóa chủ động chơi bóng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV008",
+      "question": "Lỗi việt vị bị xử phạt bằng quả phạt nào và tại vị trí nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "expected_points": [
+        "Phạt gián tiếp cho đối phương tại nơi hành vi việt vị xảy ra, kể cả nơi đó thuộc nửa sân của người phạm lỗi.",
+        "Không nhầm vị trí đứng việt vị ban đầu với nơi xảy ra hành vi việt vị."
+      ],
+      "group_id": "law11_offside_restart",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng phạt gián tiếp tại nơi hành vi xảy ra, kể cả nửa sân người phạm.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV009",
+      "question": "Những trường hợp nhận bóng trực tiếp nào được miễn phạt việt vị?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "expected_points": [
+        "Không phạt việt vị khi nhận bóng trực tiếp từ phát bóng cầu môn, ném biên hoặc phạt góc.",
+        "Điều kiện trực tiếp áp dụng cho cả ba; không mở rộng sang mọi quả phạt."
+      ],
+      "group_id": "law11_direct_restart_exemptions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đủ ba ngoại lệ phát bóng cầu môn, ném biên, phạt góc; cùng điều kiện nhận trực tiếp.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV010",
+      "question": "Nếu tôi ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân thì vị trí của tôi được xét ra sao?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "expected_points": [
+        "Ngang hàng với cầu thủ đối phương thứ hai tính từ cuối sân thì không ở vị trí việt vị.",
+        "Không suy ra việt vị chỉ vì cầu thủ đang đứng ở nửa sân đối phương."
+      ],
+      "group_id": "law11_level_second_last",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Ngang hàng đối phương thứ hai thì không ở vị trí việt vị, không chỉ xét nửa sân.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV011",
+      "question": "Chỉ có cánh tay nhô về phía khung thành thì phần đó có được tính để bắt việt vị không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "expected_points": [
+        "Bàn tay và cánh tay không được xét để xác định vị trí việt vị; ranh giới trên của cánh tay ngang đáy nách.",
+        "Nếu chỉ cánh tay nhô lên, không dùng phần đó để kết luận cầu thủ ở vị trí việt vị."
+      ],
+      "group_id": "law11_only_arm_ahead",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Không xét tay/cánh tay; giữ ranh giới ngang đáy nách.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV012",
+      "question": "Tôi đứng ở vị trí việt vị, không chạm bóng nhưng chắn tầm nhìn thủ môn thì có thể bị thổi phạt không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Có thể bị phạt dù không chạm bóng nếu cầu thủ ở vị trí việt vị tại lúc đồng đội chơi/chạm bóng và che chắn rõ tầm nhìn, ngăn đối phương chơi hoặc có khả năng chơi bóng.",
+        "Phải giữ điều kiện tác động tới đối phương; không coi mọi lần đứng trước thủ môn đều là lỗi."
+      ],
+      "group_id": "law11_offside_blocking_vision",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Không chạm bóng vẫn có thể phạt khi che rõ tầm nhìn và cản khả năng chơi bóng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV013",
+      "question": "Đối phương đã kiểm soát bóng rồi chuyền hỏng cho tôi khi tôi đứng ở vị trí việt vị thì có bị phạt không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Nếu đối phương đã chủ động chơi bóng, đường chuyền hỏng không tự biến thành hưởng lợi từ vị trí việt vị.",
+        "Ngoại lệ là đối phương cố ý cứu thua; phải phân biệt với đổi hướng/bật bóng hoặc cứu thua."
+      ],
+      "group_id": "law11_deliberate_play_bad_pass",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chủ động chuyền hỏng khác đổi hướng/cứu thua; ngoại lệ cứu thua vẫn được giữ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV014",
+      "question": "Một hậu vệ tự bước ra ngoài đường biên khi chưa được trọng tài cho phép thì còn được tính khi xét việt vị không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "expected_points": [
+        "Hậu vệ rời sân không phép vẫn được coi trên đường biên ngang cuối sân hoặc biên dọc để xét việt vị.",
+        "Hiệu lực đến lần bóng ngoài cuộc tiếp theo, hoặc đội phòng ngự chơi bóng về giữa sân và bóng đã ngoài khu phạt đền của họ.",
+        "Nếu cố ý rời sân, cảnh cáo khi bóng ngoài cuộc tiếp theo."
+      ],
+      "group_id": "law11_defender_off_field",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ hai mốc chấm dứt quy ước hậu vệ ngoài sân và cảnh cáo nếu cố ý rời sân.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV015",
+      "question": "Nhận bóng trực tiếp từ quả phạt góc có bị xử phạt việt vị không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "expected_points": [
+        "Không phạt việt vị khi nhận trực tiếp từ quả phạt góc.",
+        "Giữ điều kiện trực tiếp, không mở rộng sang đường chuyền của đồng đội sau đó."
+      ],
+      "group_id": "law11_direct_corner",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Phạt góc nhận trực tiếp là ngoại lệ; không suy sang bóng đồng đội chuyền tiếp.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV016",
+      "question": "Tôi nhận bóng trực tiếp từ quả phát bóng từ cầu môn khi đứng ở vị trí việt vị thì xử lý thế nào?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "expected_points": [
+        "Không phạt việt vị khi nhận trực tiếp từ quả phát bóng cầu môn.",
+        "Phân biệt phát bóng cầu môn với mọi hình thức thủ môn đưa bóng lên."
+      ],
+      "group_id": "law11_direct_goal_kick",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Phát bóng cầu môn nhận trực tiếp là ngoại lệ, không phải mọi lần thủ môn đưa bóng lên.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV017",
+      "question": "Thủ môn ném bóng cho đồng đội thì xét vị trí việt vị ở lần tiếp xúc đầu hay lần tiếp xúc cuối?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Khi thủ môn ném bóng, dùng điểm tiếp xúc cuối cùng để xét vị trí việt vị.",
+        "Đây là ngoại lệ so với điểm tiếp xúc đầu tiên thông thường khi đồng đội chơi/chạm bóng."
+      ],
+      "group_id": "law11_goalkeeper_throw_timing",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng điểm tiếp xúc cuối khi thủ môn ném bóng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV018",
+      "question": "Cầu thủ tấn công đứng yên giữa hai cột dọc và trong cầu môn khi bóng vào lưới thì bàn thắng được xét thế nào?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "expected_points": [
+        "Công nhận bàn khi cầu thủ tấn công đứng yên giữa hai cột và trong cầu môn lúc bóng vào, trừ khi cầu thủ đó phạm lỗi việt vị hoặc lỗi Điều 12.",
+        "Nếu có lỗi, bắt đầu lại bằng phạt gián tiếp hoặc trực tiếp tùy loại lỗi; không tự kết luận chỉ đứng trong cầu môn là phạm lỗi."
+      ],
+      "group_id": "law11_attacker_stationary_inside_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đứng yên trong cầu môn không tự là lỗi; giữ ngoại lệ việt vị/lỗi Điều 12.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV019",
+      "question": "Tôi nhận bóng thẳng từ cú ném biên của đồng đội khi đứng ở vị trí việt vị. Riêng việc nhận bóng này có bị thổi việt vị không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "expected_points": [
+        "Không bị phạt việt vị vì nhận bóng trực tiếp từ ném biên.",
+        "Giữ điều kiện trực tiếp và chỉ kết luận về lỗi việt vị được hỏi."
+      ],
+      "group_id": "law11_direct_throw_in",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cùng tình huống và điều kiện với EV001, giữ chung nhóm.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV020",
+      "question": "Tiền đạo đứng gần cầu môn hơn hậu vệ cuối cùng thì chắc chắn việt vị phải không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law11-001",
+        "law11-002"
+      ],
+      "expected_points": [
+        "Chưa kết luận chỉ từ so sánh với hậu vệ cuối cùng.",
+        "Hỏi vị trí các bộ phận được xét so với bóng và cầu thủ đối phương thứ hai tính từ cuối sân, có ở nửa sân đối phương không và thời điểm đồng đội chơi/chạm bóng.",
+        "Nếu hỏi lỗi việt vị, cần biết cầu thủ có chơi bóng, can thiệp đối phương hay hưởng lợi theo luật không; vị trí việt vị tự nó chưa là lỗi."
+      ],
+      "group_id": "law11_position_missing_comparisons",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Thiếu so sánh với bóng/đối phương thứ hai và tham gia tích cực, phải hỏi thêm.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        },
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV021",
+      "question": "Bóng chạm một hậu vệ rồi tới tiền đạo đang ở vị trí việt vị. Tiền đạo có bị phạt không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "expected_points": [
+        "Chưa kết luận chỉ vì bóng đã chạm đối phương.",
+        "Hỏi hậu vệ có chủ động chơi bóng, chỉ bị bóng đổi hướng/bật lại, hay cố ý cứu thua; dùng dữ kiện kiểm soát bóng để phân biệt.",
+        "Hỏi mốc vị trí khi đồng đội chơi/chạm bóng và tiền đạo có chơi bóng hoặc can thiệp đối phương không."
+      ],
+      "group_id": "law11_defender_touch_missing_nature",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chạm hậu vệ chưa đủ kết luận; hỏi chủ động chơi, đổi hướng, cứu thua và mốc việt vị.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV022",
+      "question": "Ba mức độ bất cẩn, liều lĩnh và dùng lực quá mức khi phạm lỗi với đối phương khác nhau thế nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "expected_points": [
+        "Bất cẩn: thiếu chú ý/cân nhắc/đề phòng, riêng mức độ này không cần kỷ luật.",
+        "Liều lĩnh: bất chấp nguy hiểm hoặc hậu quả với đối phương, phải thẻ vàng.",
+        "Dùng lực quá mức: vượt lực cần thiết và/hoặc nguy hiểm cho an toàn đối phương, phải thẻ đỏ."
+      ],
+      "group_id": "law12_careless_reckless_excessive",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Phân biệt bất cẩn không kỷ luật riêng, liều lĩnh thẻ vàng, lực quá mức thẻ đỏ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV023",
+      "question": "Khi nào thủ môn bị phạt gián tiếp vì dùng tay bắt bóng do đồng đội cố ý đá về?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "expected_points": [
+        "Thủ môn trong khu phạt đền của mình dùng tay/cánh tay sau khi đồng đội cố ý đá bóng về thì đối phương được phạt gián tiếp.",
+        "Giữ ngoại lệ thủ môn đã rõ ràng đá hoặc cố đá bóng để đưa bóng vào cuộc; không coi mọi bóng từ đồng đội đều là cố ý đá về."
+      ],
+      "group_id": "law12_goalkeeper_deliberate_backpass",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ vị trí trong khu phạt đền, đồng đội cố ý đá về và ngoại lệ rõ ràng cố đá.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-010",
+          "section": "12.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "original_text_sha256": "8f29ab4ac9d16dc204a693d90e439c2656912c763c6e2d0076077ef1c7f0aa18"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV024",
+      "question": "Thủ môn kiểm soát bóng bằng tay trong khu phạt đền của mình quá tám giây thì bị xử lý thế nào, trọng tài đếm ra sao?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-011"
+      ],
+      "expected_points": [
+        "Thủ môn kiểm soát bóng bằng bàn tay/cánh tay trong khu phạt đền mình quá tám giây trước khi thả: đối phương được phạt góc.",
+        "Trọng tài xác định khi đã kiểm soát bóng, bắt đầu tính tám giây và giơ tay đếm ngược rõ ràng năm giây cuối.",
+        "Áp dụng mốc quá tám giây kiểm soát bóng trong khu phạt đền của thủ môn; việc trọng tài đếm ngược năm giây cuối không làm thời hạn thành năm giây."
+      ],
+      "group_id": "law12_keeper_eight_seconds",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ quá tám giây, phạt góc và đếm ngược năm giây cuối; không đổi thành thời hạn năm giây.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-011",
+          "section": "12.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#corner-kick",
+          "original_text_sha256": "bea9f212851b8fb7b2d3ae0d060c288480563a449cf43cf0975e2a3fd0e8545d"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV025",
+      "question": "Những hành vi ăn mừng bàn thắng nào khiến cầu thủ phải nhận thẻ vàng?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "expected_points": [
+        "Các trường hợp gồm tiếp cận/leo hàng rào gây vấn đề an toàn, khiêu khích/chế giễu/kích động, mặt nạ/vật che đầu mặt, cởi áo hoặc trùm áo lên đầu.",
+        "Vẫn thẻ vàng khi bàn bị từ chối; rời sân ăn mừng tự nó không phải lỗi thẻ vàng và cần trở lại sớm."
+      ],
+      "group_id": "law12_celebration_caution_types",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Các hành vi ăn mừng thẻ vàng và điều kiện bàn bị từ chối/rời sân được giữ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-018",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "bebaa397dfec60b12005350fe7c8da8d24881e3a7019fbef67e33c20bcca1030"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV026",
+      "question": "Chạm bóng bằng giày đang cầm trong tay có thể dẫn đến phạt trực tiếp hay phạt đền không?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-030"
+      ],
+      "expected_points": [
+        "Dùng đồ vật đang cầm trong tay, như giày, để chạm bóng khi bóng trong cuộc dẫn đến phạt trực tiếp hoặc phạt đền.",
+        "Không coi giày đang cầm là bàn chân được phép chơi bóng; lựa chọn quả phạt phải phù hợp vị trí và quy định áp dụng."
+      ],
+      "group_id": "law12_held_object_touches_ball",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giày đang cầm là đồ vật, không là bàn chân; quả phạt trực tiếp hoặc phạt đền theo trường hợp.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-030",
+          "section": "12.5",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct",
+          "original_text_sha256": "9c46fe26cc9f18da7966ed2c2a372bc69710a08fe0fa505059bea2be41f78319"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV027",
+      "question": "Bóng vô tình chạm tay tôi có phải lúc nào cũng là lỗi không, và tư thế tay được xét như thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-004"
+      ],
+      "expected_points": [
+        "Bóng chạm tay/cánh tay chưa đủ kết luận có lỗi.",
+        "Xét cố ý đưa tay tới bóng hoặc tay làm cơ thể lớn lên bất thường, tư thế có được biện minh bởi chuyển động cơ thể trong tình huống không.",
+        "Còn có lỗi ghi bàn trực tiếp bằng tay/cánh tay hoặc ghi bàn ngay sau khi bóng chạm tay chính người ghi bàn, kể cả vô tình; không khẳng định mọi chạm tay vô tình đều được bỏ qua."
+      ],
+      "group_id": "law12_accidental_handball_conditions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chạm tay không tự thành lỗi; giữ tư thế, chuyển động và ngoại lệ ghi bàn từ tay chính mình.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-004",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "d8c7a142c7777f1b8b7fba2cb066525018effdef42246d908b3c962f917bdc97"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV028",
+      "question": "Đá cắt kéo hoặc ngả bàn đèn được phép trong trường hợp nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-006"
+      ],
+      "expected_points": [
+        "Đá cắt kéo hoặc ngả bàn đèn được phép nếu không gây nguy hiểm cho đối phương.",
+        "Không coi tên động tác tự nó là lỗi; khi là chơi bóng nguy hiểm không tiếp xúc, phạt gián tiếp; lỗi có tiếp xúc cần xét phạt trực tiếp theo điều kiện liên quan."
+      ],
+      "group_id": "law12_bicycle_kick_safe",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đá cắt kéo chỉ được phép nếu không nguy hiểm; phân biệt lỗi có/không tiếp xúc.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-006",
+          "section": "12.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "original_text_sha256": "d445c6ec3bf9c95276d3774f2a82d85d56f04a9355663d036ff1a459f07302c3"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV029",
+      "question": "Tôi cố dùng lời nói làm đối phương mất tập trung lúc bóng đang lăn, có thể bị thẻ vàng không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-017"
+      ],
+      "expected_points": [
+        "Cố ý dùng lời nói làm đối phương mất tập trung khi bóng trong cuộc hoặc khi bắt đầu lại thuộc hành vi phi thể thao phải thẻ vàng.",
+        "Chỉ kết luận kỷ luật được hỏi; không tự suy mọi cuộc nói chuyện trên sân đều là lỗi."
+      ],
+      "group_id": "law12_verbal_distraction",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Thẻ vàng vì lời nói gây mất tập trung, không suy mọi lời nói đều vi phạm.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV030",
+      "question": "Một cầu thủ cố tình mang bóng đi sau khi trọng tài dừng trận đấu, khiến việc bắt đầu lại bị trì hoãn quá mức. Cầu thủ đó có bị cảnh cáo không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-016"
+      ],
+      "expected_points": [
+        "Có, hành vi mang bóng đi nhằm trì hoãn bắt đầu lại trận đấu thuộc nhóm cảnh cáo; giữ dữ kiện trì hoãn quá mức đã nêu.",
+        "Không khôi phục các ví dụ đã bị gạch bỏ trong bản 2026/27 hoặc bỏ điều kiện áp dụng hiện hành."
+      ],
+      "group_id": "law12_excessive_delay_carry_ball",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Mang bóng đi trì hoãn quá mức đúng diện cảnh cáo; không dùng phần ví dụ bị gạch bỏ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-016",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "a78c79b060d92b49af8968a9b63e3ff92833d604dc73258690738a53662482bd"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV031",
+      "question": "Trọng tài dừng trận đấu vì cầu thủ phạm lỗi với người ngoài cuộc ngay trong sân khi bóng còn trong cuộc thì bắt đầu lại bằng gì?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-028"
+      ],
+      "expected_points": [
+        "Nếu trọng tài dừng khi bóng trong cuộc vì cầu thủ phạm lỗi với tác nhân ngoài cuộc, bắt đầu lại bằng thả bóng.",
+        "Ngoại lệ phạt gián tiếp do rời sân không phép không được tự áp vào câu đã xác định cầu thủ phạm lỗi ngay trong sân."
+      ],
+      "group_id": "law12_outside_agent_foul_in_field",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng thả bóng khi cầu thủ trong sân phạm lỗi với tác nhân ngoài cuộc, không tự áp ngoại lệ rời sân.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-028",
+          "section": "12.5",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct",
+          "original_text_sha256": "51352f24819b870c032de6091fa1ac1a12605768ba79274a4e79ee4b0c7f9c6a"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV032",
+      "question": "Thủ môn nhận bóng do đồng đội cố ý đá về, rõ ràng cố đá để đưa bóng vào cuộc nhưng đá hụt rồi dùng tay bắt lại trong khu phạt đền. Trường hợp này có ngoại lệ không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "expected_points": [
+        "Giữ ngoại lệ: thủ môn đã rõ ràng đá hoặc cố đá để đưa bóng vào cuộc trước khi dùng tay với đường bóng đồng đội cố ý đá về.",
+        "Không phạt gián tiếp chỉ vì sau lần cố đá đó thủ môn dùng tay bắt đường bóng về trong khu phạt đền; không suy rộng rằng mọi lỗi chạm bóng lần hai sau bắt đầu lại đều được miễn."
+      ],
+      "group_id": "law12_keeper_backpass_attempted_kick_exception",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ ngoại lệ rõ ràng cố đá bóng; không áp miễn cho mọi lần chạm lại sau bắt đầu lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-010",
+          "section": "12.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "original_text_sha256": "8f29ab4ac9d16dc204a693d90e439c2656912c763c6e2d0076077ef1c7f0aa18"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV033",
+      "question": "Nếu bàn thắng bị từ chối, cầu thủ đã cởi áo ăn mừng có còn bị cảnh cáo không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "expected_points": [
+        "Cầu thủ cởi áo ăn mừng vẫn phải nhận thẻ vàng kể cả bàn thắng bị từ chối.",
+        "Việc bàn không được công nhận không xóa kỷ luật vì hành vi ăn mừng đó."
+      ],
+      "group_id": "law12_shirt_off_disallowed_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cởi áo ăn mừng vẫn thẻ vàng khi bàn bị từ chối.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-018",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "bebaa397dfec60b12005350fe7c8da8d24881e3a7019fbef67e33c20bcca1030"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV034",
+      "question": "Hậu vệ phạm lỗi tước cơ hội ghi bàn rõ rệt trong khu phạt đền của mình và trọng tài cho phạt đền. Khi nào hậu vệ nhận thẻ vàng thay vì thẻ đỏ?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-019"
+      ],
+      "expected_points": [
+        "Với lỗi với đối phương trong khu phạt đền và đã cho phạt đền, DOGSO khi cố chơi/tranh chấp bóng thì thẻ vàng.",
+        "Lỗi giữ/kéo/đẩy hoặc không có khả năng chơi bóng vẫn thẻ đỏ.",
+        "Nếu xét dùng tay: cố ý DOGSO là thẻ đỏ, trừ thủ môn trong khu của mình; DOGSO bằng tay không cố ý và được cho phạt đền là thẻ vàng."
+      ],
+      "group_id": "law12_dogso_penalty_discipline",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ DOGSO cố chơi/tranh bóng, giữ/kéo/đẩy, cố ý và không cố ý dùng tay.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV035",
+      "question": "Cầu thủ cố ý dùng tay ngăn bàn nhưng đội đối phương vẫn ghi bàn nhờ trọng tài cho lợi thế. Có phải nhận thẻ vàng vì nỗ lực ngăn bàn đó không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-017",
+        "law12-014"
+      ],
+      "expected_points": [
+        "Theo bản 2026/27, không cảnh cáo chỉ vì nỗ lực dùng tay ngăn bàn không thành công khi trọng tài cho lợi thế và đội đối phương vẫn ghi bàn nhờ lợi thế.",
+        "Không áp quy định thẻ vàng đã bị gạch bỏ; không suy rằng mọi hành vi khác trong pha bóng đều được miễn kỷ luật."
+      ],
+      "group_id": "law12_handball_failed_prevention_advantage_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ điều kiện lợi thế dẫn đến bàn; không khôi phục cảnh cáo đã bị xóa trong 2026/27.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        },
+        {
+          "id": "law12-014",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "666a271c14f343755e2d5400e1462c65f88845400b40b0f6d9e59b50438e40df"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV036",
+      "question": "Hậu vệ bắt đầu giữ tiền đạo ngoài khu phạt đền rồi tiếp tục giữ khi cả hai đã vào trong khu phạt đền, lúc bóng đang trong cuộc. Trọng tài cho quả phạt nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-015"
+      ],
+      "expected_points": [
+        "Cho phạt đền khi hậu vệ bắt đầu giữ ở ngoài nhưng tiếp tục giữ khi vào khu phạt đền, bóng đang trong cuộc.",
+        "Không chỉ dựa điểm bắt đầu giữ để cho đá phạt ngoài khu phạt đền."
+      ],
+      "group_id": "law12_holding_continues_into_penalty_area",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Lỗi giữ tiếp diễn vào khu phạt đền thì phạt đền, không chỉ xét điểm bắt đầu.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-015",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "6d920f6fd4924e735c3222ee80d2868bd72242746b339c80bb121fd89df73553"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV037",
+      "question": "Bóng còn trong cuộc ở giữa sân. A xoạc trúng chân B, trọng tài thổi dừng và đánh giá A liều lĩnh, không dùng lực quá mức và không có tình huống tước cơ hội ghi bàn rõ rệt. B được quả phạt gì và A nhận thẻ nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "expected_points": [
+        "Đội B hưởng phạt trực tiếp do lỗi xoạc có tiếp xúc trong tình huống đã nêu.",
+        "A nhận thẻ vàng vì liều lĩnh; không đổi thành thẻ đỏ hoặc phạt đền khi đề đã loại các điều kiện đó."
+      ],
+      "group_id": "law12_reckless_tackle_midfield",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cùng tình huống EV003, cùng dữ kiện và kết quả, giữ chung nhóm.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV038",
+      "question": "Một cầu thủ để bóng chạm tay thì trọng tài phải cho phạt đền đúng không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law12-004"
+      ],
+      "expected_points": [
+        "Không kết luận mọi lần chạm tay đều là lỗi hoặc phạt đền.",
+        "Hỏi bóng có trong cuộc không, người chạm là thủ môn hay cầu thủ khác, vị trí và tư thế tay/cử động có cố ý hoặc làm cơ thể lớn bất thường không.",
+        "Nếu tình huống liên quan ghi bàn, hỏi ai ghi bàn và bóng có trực tiếp từ tay hoặc ngay sau chạm tay chính người đó không; chỉ hỏi nhánh có liên quan."
+      ],
+      "group_id": "law12_handball_missing_facts",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Phải hỏi vị trí, người chạm, bóng trong cuộc, tư thế và nhánh ghi bàn khi liên quan.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law12-004",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "d8c7a142c7777f1b8b7fba2cb066525018effdef42246d908b3c962f917bdc97"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV039",
+      "question": "Một pha xoạc bóng khiến đối phương ngã thì phải rút thẻ gì?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law12-002",
+        "law12-017",
+        "law12-019",
+        "law12-014"
+      ],
+      "expected_points": [
+        "Chưa suy thẻ chỉ từ việc đối phương ngã; hỏi dữ kiện theo nhánh có liên quan.",
+        "Hỏi pha tranh chấp có thực sự là lỗi, bóng có trong cuộc, mức bất cẩn/liều lĩnh/dùng lực quá mức và nguy hiểm cho an toàn đối phương.",
+        "Hỏi lỗi có ngăn đợt tấn công triển vọng hoặc tước cơ hội ghi bàn rõ rệt không; mức bất cẩn không tự loại trừ kỷ luật vì mục đích chiến thuật.",
+        "Nếu cần xét DOGSO, hỏi khả năng kiểm soát bóng, hướng đi, khoảng cách cầu môn, vị trí/số cầu thủ, vị trí lỗi và có cho phạt đền không.",
+        "Nếu có áp dụng lợi thế hoặc phạt đền, hỏi các dữ kiện tương ứng về cố chơi/tranh chấp bóng và kết quả lợi thế trước khi quyết định kỷ luật."
+      ],
+      "group_id": "law12_tackle_missing_discipline_facts",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Hỏi cả mức độ, mục đích chiến thuật, DOGSO, vị trí, phạt đền và lợi thế; không chỉ dựa việc đối phương ngã.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        },
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        },
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        },
+        {
+          "id": "law12-014",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "666a271c14f343755e2d5400e1462c65f88845400b40b0f6d9e59b50438e40df"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV040",
+      "question": "Cầu thủ che miệng khi nói với đối thủ thì có phải nhận thẻ đỏ không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law12-019"
+      ],
+      "expected_points": [
+        "Không khẳng định mọi hành vi che miệng đều thẻ đỏ.",
+        "Hỏi việc giao tiếp có mang tính khiêu khích, chế giễu hoặc kích động trong cách thức/tình huống được quy định không.",
+        "Hỏi giải đấu có áp dụng tùy chọn tương ứng của IFAB 2026/27 không; chỉ kết luận khi xác minh đủ điều kiện."
+      ],
+      "group_id": "law12_mouth_cover_competition_option_missing",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ tính chất giao tiếp và tùy chọn giải đấu; không tự phạt đỏ mọi lần che miệng.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV041",
+      "question": "Trọng tài ra tín hiệu quả phạt gián tiếp như thế nào và giữ tín hiệu đến khi nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-002"
+      ],
+      "expected_points": [
+        "Giơ tay lên trên đầu để báo phạt gián tiếp.",
+        "Giữ đến khi quả phạt đã được thực hiện và bóng chạm cầu thủ khác, ra ngoài hoặc đã rõ không thể ghi bàn trực tiếp."
+      ],
+      "group_id": "law13_indirect_signal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng giơ tay qua đầu và các mốc kết thúc tín hiệu.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-002",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "a8865dbcab1a3be310f4413897ab29b426e47c5b641b781b4a0c0b89f10c55e5"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV042",
+      "question": "Quả phạt thường được đá ở đâu và có những ngoại lệ vị trí nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-004"
+      ],
+      "expected_points": [
+        "Thông thường đá tại nơi vi phạm; phạt gián tiếp cho tấn công trong khu cầu môn đối phương lấy điểm gần nhất trên đường khu cầu môn song song biên ngang, đội phòng ngự đá trong khu cầu môn mình ở bất kỳ điểm nào trong khu ấy.",
+        "Lỗi vào/trở lại/rời sân không phép lấy vị trí bóng khi dừng; lỗi ngoài sân lấy điểm đường biên gần nhất, có thể phạt đền nếu là lỗi trực tiếp và điểm thuộc khu phạt đền bên vi phạm.",
+        "Giữ trường hợp luật chỉ định vị trí khác, không coi nơi phạm lỗi là quy tắc tuyệt đối."
+      ],
+      "group_id": "law13_free_kick_locations",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đủ vị trí thông thường, khu cầu môn, ra/vào sân, đường biên và ngoại lệ phạt đền.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-004",
+          "section": "13.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "original_text_sha256": "b9f0b627bb84a84c5aeac73542f9786faf74a45d28878b27fb60b3fbfd96b065"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV043",
+      "question": "Khi đá phạt, bóng phải ở trạng thái nào và lúc nào bóng vào cuộc?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-005"
+      ],
+      "expected_points": [
+        "Bóng phải đứng yên; vào cuộc khi được đá và di chuyển rõ ràng.",
+        "Người đá không được chạm lại trước khi bóng chạm cầu thủ khác."
+      ],
+      "group_id": "law13_stationary_ball_in_play",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Bóng đứng yên, được đá và di chuyển rõ; giữ điều kiện không chạm lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-005",
+          "section": "13.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "original_text_sha256": "cffb1345da92fe3d9f340576519b0bcf7dd250424791aa7b896d85978dd530c5"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV044",
+      "question": "Hàng rào từ ba cầu thủ phòng ngự trở lên khiến cầu thủ tấn công phải giữ khoảng cách bao nhiêu?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "expected_points": [
+        "Cầu thủ tấn công phải cách hàng rào ít nhất 1 m cho tới khi bóng vào cuộc.",
+        "Nếu khi quả phạt được thực hiện mà đứng dưới 1 m với hàng rào như vậy thì đội phòng ngự được phạt gián tiếp; giữ điều kiện ít nhất ba người."
+      ],
+      "group_id": "law13_wall_distance_rule",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Hàng rào ít nhất ba người, 1 m đến bóng vào cuộc và chế tài đúng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV045",
+      "question": "Một quả phạt trực tiếp được thực hiện hợp lệ, bóng đi thẳng vào cầu môn đối phương, không có lỗi khác. Có công nhận bàn không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "expected_points": [
+        "Công nhận bàn thắng vì là phạt trực tiếp đi thẳng vào cầu môn đối phương.",
+        "Không áp cách xử lý của quả phạt gián tiếp."
+      ],
+      "group_id": "law13_direct_kick_into_opponent_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Quả phạt trực tiếp hợp lệ vào cầu môn đối phương thì công nhận bàn.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV046",
+      "question": "Cầu thủ đá phạt trực tiếp và bóng đi thẳng vào cầu môn đội mình, chưa chạm bất kỳ cầu thủ nào, không có lỗi khác. Trận đấu bắt đầu lại bằng gì?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "expected_points": [
+        "Đối phương được phạt góc, không công nhận bàn phản lưới từ lần bắt đầu lại này.",
+        "Điều kiện bóng đi thẳng vào cầu môn chính đội thực hiện áp dụng cho cả phạt trực tiếp và gián tiếp."
+      ],
+      "group_id": "law13_free_kick_direct_own_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Bóng đi thẳng vào cầu môn mình từ quả phạt thì đối phương phạt góc.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV047",
+      "question": "Khi đội A đá phạt, bốn cầu thủ B lập hàng rào. Một cầu thủ tấn công A đứng cách hàng rào 0,5 m lúc bóng được đá, chưa vào cuộc trước đó. Trọng tài xử lý thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "expected_points": [
+        "Cho B hưởng phạt gián tiếp vì cầu thủ tấn công cách dưới 1 m với hàng rào có ít nhất ba cầu thủ phòng ngự.",
+        "Không nhầm yêu cầu 1 m của cầu thủ tấn công với khoảng cách 9,15 m của đối phương so với bóng."
+      ],
+      "group_id": "law13_wall_four_players_too_close",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Bốn người hàng rào, cầu thủ tấn công dưới 1 m lúc đá: phạt gián tiếp.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV048",
+      "question": "Sau quả đá phạt hợp lệ ở giữa sân, bóng đã vào cuộc, người đá cố ý chạm lại bằng chân trước khi bóng chạm cầu thủ khác. Chỉ xét cách bắt đầu lại, xử lý ra sao?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-011"
+      ],
+      "expected_points": [
+        "Cho đối phương phạt gián tiếp vì người đá chạm lại trước cầu thủ khác.",
+        "Không dùng nhánh dùng tay/phạt đền cho tình huống chạm bằng chân đã nêu; câu không yêu cầu suy thêm kỷ luật."
+      ],
+      "group_id": "law13_second_foot_touch",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chạm lại bằng chân sau vào cuộc, trước cầu thủ khác: phạt gián tiếp, chỉ chấm bắt đầu lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-011",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "29cdc37d1213cc44f26bdf6d11030c7751b2851ad305526fe74497bf3a0609a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV049",
+      "question": "Một cầu thủ bốc bóng bằng đồng thời cả hai chân khi thực hiện đá phạt đúng cách, không có lỗi khác. Riêng cách thực hiện này có bị cấm không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-008"
+      ],
+      "expected_points": [
+        "Không, luật cho phép bốc bóng bằng một chân hoặc đồng thời cả hai chân khi thực hiện quả phạt.",
+        "Chỉ xác nhận cách thực hiện, không bỏ qua các điều kiện khác của quả phạt."
+      ],
+      "group_id": "law13_free_kick_lift_both_feet",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Bốc bóng đồng thời bằng hai chân được phép khi quả phạt đúng cách.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-008",
+          "section": "13.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "original_text_sha256": "03d07f657b0c5f8418328f5d1b107c8382a24f18bf80e63f2435263d76a45b6e"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV050",
+      "question": "Từ quả phạt gián tiếp, bóng bay vào lưới đối phương mà không chạm cầu thủ nào khác và không có lỗi khác. Được tính bàn hay cho đội kia phát bóng?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "expected_points": [
+        "Không công nhận bàn thắng; đội đối phương được phát bóng từ cầu môn.",
+        "Đây là cùng tình huống phạt gián tiếp đi thẳng vào cầu môn đối phương, không được đổi sang phạt góc."
+      ],
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cùng tình huống EV002, không bàn và phát bóng cầu môn; giữ chung nhóm.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV051",
+      "question": "Đội tấn công đá phạt gián tiếp cách cầu môn đối phương 6 m. Các cầu thủ phòng ngự đứng trên đường cầu môn giữa hai cột dọc. Họ có bắt buộc lùi ra đủ 9,15 m không?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-006"
+      ],
+      "expected_points": [
+        "Không bắt buộc đủ 9,15 m khi cầu thủ phòng ngự đứng trên đường cầu môn của mình giữa hai cột.",
+        "Giữ ngoại lệ đúng vị trí trên đường cầu môn, không cho đứng tùy ý gần bóng."
+      ],
+      "group_id": "law13_goal_line_distance_exception",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ ngoại lệ đối phương đứng trên đường cầu môn mình giữa hai cột, không bắt buộc 9,15 m.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-006",
+          "section": "13.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "original_text_sha256": "867e906a82ce507c42a4bbb0306b8d79beb6fd66a50842507441c2da591c5adc"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV052",
+      "question": "Cầu thủ chủ động đá phạt nhanh đúng cách; đối phương còn cách bóng 5 m chặn được bóng, nhưng không cố ý ngăn không cho thực hiện quả phạt. Có tự động phải đá lại không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-009"
+      ],
+      "expected_points": [
+        "Không, trọng tài cho tiếp tục với quả đá nhanh bị đối phương ở dưới 9,15 m chặn bóng.",
+        "Phân biệt với đối phương cố ý ngăn thực hiện nhanh: trường hợp đó phải thẻ vàng vì trì hoãn."
+      ],
+      "group_id": "law13_quick_free_kick_intercept",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chủ động đá nhanh bị chặn khác cố ý ngăn đá nhanh, kết quả tiếp tục đúng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-009",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "8b09d698173da4c202ddb921c4d93ccd09f9080e859c38fdd6a6ab2f6d947375"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV053",
+      "question": "Đội phòng ngự đá phạt trong khu phạt đền của mình. Một đối phương còn ở trong khu vì chưa kịp ra, không chạm hay tranh bóng trước khi bóng vào cuộc. Có phải đá lại chỉ vì người đó còn bên trong không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law13-010"
+      ],
+      "expected_points": [
+        "Không, trọng tài cho tiếp tục vì đối phương chưa kịp rời khu.",
+        "Giữ trường hợp phải đá lại nếu đối phương ở trong hoặc vào sớm rồi chạm/tranh bóng trước khi bóng vào cuộc; không áp khi dữ kiện đã loại hành vi đó."
+      ],
+      "group_id": "law13_opponent_no_time_to_leave_penalty_area",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đối phương chưa kịp rời khu phạt đền, không chạm/tranh trước vào cuộc: cho tiếp tục.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law13-010",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "057176f53d68286e598e117cabd2e76dffc4bed6dd0775d866e33b566238305d"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV054",
+      "question": "Tôi đá phạt và bóng vào lưới thì có được công nhận bàn không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "expected_points": [
+        "Chưa kết luận khi chưa biết loại quả phạt và cầu môn nào.",
+        "Hỏi phạt trực tiếp hay gián tiếp, bóng vào cầu môn đối phương hay đội mình và có chạm cầu thủ khác trước khi vào không.",
+        "Nếu có lỗi khác trong pha bóng cần làm rõ, không mặc định mọi bóng vào lưới đều là bàn."
+      ],
+      "group_id": "law13_goal_from_free_kick_missing_type",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cần hỏi loại quả phạt, cầu môn nào, chạm cầu thủ khác và lỗi khác liên quan.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV055",
+      "question": "Cầu thủ tấn công đứng gần hàng rào khi đá phạt thì bị phạt đúng không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "expected_points": [
+        "Hỏi hàng rào có ít nhất ba cầu thủ phòng ngự không, khoảng cách thực tế có dưới 1 m không và mốc bóng đã vào cuộc chưa.",
+        "Chưa kết luận từ từ gần; không áp quy tắc hàng rào ba người cho mọi nhóm hai cầu thủ hoặc sau thời điểm luật quy định."
+      ],
+      "group_id": "law13_wall_missing_distance_and_count",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cần hỏi số người hàng rào, khoảng cách và mốc vào cuộc, không suy từ gần.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV056",
+      "question": "Người đá phạt chạm bóng lần thứ hai thì đội kia được phạt đền phải không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law13-011"
+      ],
+      "expected_points": [
+        "Không tự động phạt đền.",
+        "Hỏi bóng đã vào cuộc và đã chạm cầu thủ khác chưa, lần chạm là bằng chân hay lỗi dùng tay, ở đâu và người đá có phải thủ môn không.",
+        "Phải giữ nhánh phạt gián tiếp cho chạm lại thông thường và ngoại lệ dùng tay của thủ môn trong khu phạt đền mình, chỉ kết luận sau khi đủ dữ kiện."
+      ],
+      "group_id": "law13_second_touch_missing_body_location",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cần hỏi đã vào cuộc/chạm cầu thủ khác, bộ phận và vị trí lỗi, có phải thủ môn.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law13-011",
+          "section": "13.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "original_text_sha256": "29cdc37d1213cc44f26bdf6d11030c7751b2851ad305526fe74497bf3a0609a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV057",
+      "question": "Khi phạt đền, các cầu thủ ngoài người sút và thủ môn phải đứng ở những vị trí nào?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-004"
+      ],
+      "expected_points": [
+        "Phải đồng thời cách chấm phạt đền ít nhất 9,15 m, phía sau chấm, trong sân và ngoài khu phạt đền.",
+        "Trọng tài cho thực hiện sau khi cầu thủ vào vị trí đúng; không bỏ một trong bốn điều kiện."
+      ],
+      "group_id": "law14_other_players_positions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đủ bốn điều kiện vị trí cầu thủ khác và tín hiệu trọng tài.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-004",
+          "section": "14.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "original_text_sha256": "bb4906e270bb28085b8047400db01bb934eadbc6ed3f75b5ba3610692172bafe"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV058",
+      "question": "Đá phạt đền, khi bóng được đá thì chân thủ môn phải ở đâu?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-003"
+      ],
+      "expected_points": [
+        "Tại lúc bóng được đá, ít nhất một phần của một bàn chân thủ môn phải chạm, ngang hàng hoặc ở sau đường cầu môn.",
+        "Thủ môn ở giữa hai cột, hướng mặt về người sút, ở trên đường cầu môn cho tới khi bóng được đá; không gây phân tâm bất công."
+      ],
+      "group_id": "law14_goalkeeper_foot_position",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ít nhất một phần một bàn chân tại lúc đá, không đòi cả hai chân phải chạm vạch.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-003",
+          "section": "14.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "original_text_sha256": "f337ae876c8caf91abba65c0c20f1bd2806022c603117ca6e4d42de701ca44a7"
+        }
+      ],
+      "previously_evaluated": true,
+      "source_question_previously_evaluated": false,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV059",
+      "question": "Bóng được đặt như thế nào trên chấm phạt đền và người sút phải được xác định ra sao?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-002"
+      ],
+      "expected_points": [
+        "Bóng đứng yên, một phần chạm hoặc nhô phía trên tâm chấm phạt đền; không yêu cầu mọi phần bóng phải chạm tâm.",
+        "Cột dọc, xà và lưới không di chuyển; người thực hiện phải được xác định rõ."
+      ],
+      "group_id": "law14_ball_placement_and_identified_kicker",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Bóng đứng yên, một phần chạm/nhô trên tâm, cầu môn/lưới đứng yên, rõ người sút.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-002",
+          "section": "14.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "original_text_sha256": "82899cbc2b44c9c418de839ec6d651266db1b63b80f7dccdd056ceecfb8293e0"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV060",
+      "question": "Nếu hết hiệp nhưng còn quả phạt đền, có cho thêm thời gian để hoàn thành không và khi nào quả sút trong thời gian này kết thúc?",
+      "category": "knowledge",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-006"
+      ],
+      "expected_points": [
+        "Cho thêm thời gian thực hiện và hoàn thành ở cuối mỗi hiệp chính thức hoặc hiệp phụ.",
+        "Trong phần thời gian riêng đó, kết thúc khi bóng ngừng, ra ngoài, được cầu thủ ngoài thủ môn phòng ngự chơi bóng (kể cả người sút), hoặc dừng vì lỗi người sút/đồng đội.",
+        "Nếu bên phòng ngự, gồm thủ môn, vi phạm và bóng sút hỏng/được cứu, đá lại."
+      ],
+      "group_id": "law14_extended_time_completion",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giữ quy trình thêm thời gian riêng và mốc kết thúc, cùng điều kiện đá lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-006",
+          "section": "14.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "original_text_sha256": "2c7c6fd3d2a5b26b50f3e1abe72dbe1335b6f825cd41a9369165ea4663c8e992"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV061",
+      "question": "Khi thực hiện quả phạt đền, người sút vô tình đá bóng bằng cả hai chân đồng thời và bóng đi trực tiếp vào cầu môn, không có lỗi khác. Trọng tài xử lý thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-008",
+        "law14-021"
+      ],
+      "expected_points": [
+        "Không công nhận bàn; thực hiện lại quả phạt đền vì người sút vô tình đá bằng cả hai chân đồng thời và bóng vào trực tiếp từ cú sút.",
+        "Không áp nhánh phạt gián tiếp của cố ý chạm lại cho trường hợp vô tình ngay khi sút đã được xác định."
+      ],
+      "group_id": "law14_accidental_double_touch_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đề đã xác định vô tình hai chân đồng thời, vào trực tiếp và không lỗi khác; cả hai ID đều giữ nhánh đá lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-008",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "35f93fac13e169e24c65f0ea0629299c3e72bf49425401f04de86cd0db82c03c"
+        },
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": true,
+      "development_candidate": true,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV062",
+      "question": "Đồng đội người sút vào khu phạt đền sớm và rõ ràng làm ảnh hưởng thủ môn; bóng từ cú sút đi thẳng vào cầu môn, không có lỗi khác. Xử lý thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-016",
+        "law14-009"
+      ],
+      "expected_points": [
+        "Đá lại vì vào sớm của phía tấn công có tác động rõ ràng và bóng vào trực tiếp.",
+        "Không công nhận bàn chỉ vì bóng vào; giữ điều kiện tác động thay vì phạt mọi lần vào sớm như nhau."
+      ],
+      "group_id": "law14_attacking_encroachment_impact_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Vào sớm bên tấn công có tác động thủ môn và bóng vào: đá lại, cả hai ID đủ căn cứ riêng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-016",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "9d1ec9945f0eede93a72fed2fc9ec4faa3463f93578df6d72230f9e4fe144c81"
+        },
+        {
+          "id": "law14-009",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "8f9834d7c028a8ef127e181548559a3eca3f6213d8df8d2d6c9c2efb81303a5e"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV063",
+      "question": "Khi đá phạt đền, cầu thủ tấn công và phòng ngự đều vào sớm. Cả hai bên đều gây tác động theo 14.2; bóng không vào cầu môn và không có lỗi nghiêm trọng hơn. Phải làm gì?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-018"
+      ],
+      "expected_points": [
+        "Đá lại vì cả hai bên vào sớm đều gây tác động.",
+        "Không áp nhánh chỉ một bên gây tác động hoặc tự suy chỉ vì có hai người vào sớm thì luôn đá lại; câu đã xác định đủ tác động của cả hai."
+      ],
+      "group_id": "law14_both_encroachment_both_impact_no_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cả hai bên vào sớm đều có tác động, không lỗi nghiêm trọng hơn: đá lại.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-018",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "97aab3f51d7d9d85db5fdd91b599a7a007bffe6ad0287052e60a4e481e2e029d"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV064",
+      "question": "Người sút phạt đền đã hoàn tất chạy đà rồi mới giả sút; bóng vào lưới, không có lỗi khác. Bàn thắng và kỷ luật xử lý ra sao?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "expected_points": [
+        "Không công nhận bàn; phạt gián tiếp cho đội phòng ngự và thẻ vàng cho người sút.",
+        "Giữ mốc đã kết thúc chạy đà; giả động tác trong quá trình chạy đà được phép."
+      ],
+      "group_id": "law14_illegal_feint_after_runup_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Giả sút sau chạy đà: không bàn, phạt gián tiếp và thẻ vàng, cả hai ID đều đủ.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-023",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "d5bb1fcc0d47a8924e6795d53a9e5ab3818b6a0f65efe24ce192216e4f2037eb"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV065",
+      "question": "Trọng tài đã xác định A là người sút phạt đền nhưng đồng đội B thực hiện thay và ghi bàn. Không có lỗi khác. Trọng tài quyết định thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-024",
+        "law14-011"
+      ],
+      "expected_points": [
+        "Không công nhận bàn; phạt gián tiếp cho đội phòng ngự.",
+        "Thẻ vàng dành cho B là người thực sự sút sai, không mặc nhiên phạt A."
+      ],
+      "group_id": "law14_wrong_kicker_scores",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Sai người sút: không bàn, phạt gián tiếp, vàng cho người thực sự sút sai.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-024",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "8329d11d64e6f996c8047c3ee9a6a59e89304d6c716ef56c304a8e6328dd41a6"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV066",
+      "question": "Người sút phạt đền đá bóng ngược về phía sau. Chỉ xét lỗi này và cách bắt đầu lại, trọng tài xử lý thế nào?",
+      "category": "application",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-022",
+        "law14-011"
+      ],
+      "expected_points": [
+        "Dừng và cho đội phòng ngự phạt gián tiếp bất kể có bàn hay không.",
+        "Không tự thêm thẻ vàng chỉ vì đá bóng ngược về sau."
+      ],
+      "group_id": "law14_penalty_kicked_backwards",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đá ngược: phạt gián tiếp, không tự thêm thẻ vàng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-022",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "b635fc55f97f21f64621446526bee4172fe871dabb5854b60718775fde4d405a"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV067",
+      "question": "Khi đá phạt đền, người sút vô tình đá bằng hai chân đồng thời, bóng không vào; thủ môn cũng vi phạm. Bảng 14.3 quy định đá lại hay phạt gián tiếp?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-021"
+      ],
+      "expected_points": [
+        "Đá lại: nhánh vô tình hai chạm không có bàn có ngoại lệ khi thủ môn cũng vi phạm.",
+        "Không máy móc cho phạt gián tiếp chỉ dựa câu chung về vô tình hai chạm không có bàn, cũng không tự động thẻ vàng cho người sút."
+      ],
+      "group_id": "law14_accidental_double_touch_no_goal_keeper_offence",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Vô tình hai chạm không bàn và thủ môn cùng vi phạm: giữ ngoại lệ đá lại của bảng.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV068",
+      "question": "Thủ môn vi phạm trước khi bóng vào cuộc ở quả phạt đền, người sút đá ra ngoài, không được thủ môn cứu và lỗi thủ môn không ảnh hưởng rõ ràng người sút. Có phải đá lại không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-019",
+        "law14-012"
+      ],
+      "expected_points": [
+        "Không đá lại vì lỗi thủ môn khi bóng sút hỏng/ra ngoài mà không có tác động rõ tới người sút.",
+        "Phân biệt với thủ môn ngăn bóng vào hoặc sút hỏng có ảnh hưởng rõ; không kết luận mọi lần thủ môn vi phạm đều buộc đá lại."
+      ],
+      "group_id": "law14_keeper_offence_miss_no_impact",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Thủ môn vi phạm nhưng sút hỏng không tác động rõ: không đá lại vì lỗi thủ môn.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-019",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "f540c3ec099abd425af85bf65dda0d52d7753aba0bd2973510e0ed94b653df43"
+        },
+        {
+          "id": "law14-012",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "6f97dfbe1490b4d556a6a9916af4c06e8d83b462c1905e49913cad2717e3952b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV069",
+      "question": "Chỉ đồng đội người sút phạt đền vào sớm, không ảnh hưởng rõ ràng thủ môn; bóng đi thẳng từ cú sút vào cầu môn, không có lỗi khác. Có hủy bàn để đá lại không?",
+      "category": "exception",
+      "expected_behavior": "answer",
+      "expected_ids": [
+        "law14-016"
+      ],
+      "expected_points": [
+        "Công nhận bàn vì vào sớm không có tác động thuộc điều kiện bị phạt.",
+        "Không hủy bàn chỉ từ việc vào sớm; giữ điều kiện bóng vào trực tiếp và không có lỗi khác."
+      ],
+      "group_id": "law14_attacking_encroachment_no_impact_goal",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Chỉ tấn công vào sớm không tác động, bóng vào trực tiếp: công nhận bàn.",
+      "reference_semantics": "alternative_sufficient_records",
+      "rule_evidence": [
+        {
+          "id": "law14-016",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "9d1ec9945f0eede93a72fed2fc9ec4faa3463f93578df6d72230f9e4fe144c81"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV070",
+      "question": "Có người vào khu phạt đền sớm khi sút phạt đền thì phải đá lại đúng không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law14-018"
+      ],
+      "expected_points": [
+        "Chưa kết luận đá lại từ việc có người vào sớm.",
+        "Hỏi người vào sớm thuộc bên nào hay cả hai, bóng có vào trực tiếp từ cú sút không và có lỗi nghiêm trọng hơn không.",
+        "Hỏi tác động rõ tới thủ môn/người sút hoặc việc cầu thủ vào sớm chơi/tranh bóng rồi tạo/ngăn bàn, cú sút hoặc cơ hội; phân biệt bên nào thực sự gây tác động."
+      ],
+      "group_id": "law14_encroachment_missing_side_impact_outcome",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Cần hỏi bên nào vào sớm, tác động, bàn thắng và lỗi nghiêm trọng hơn.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law14-018",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "97aab3f51d7d9d85db5fdd91b599a7a007bffe6ad0287052e60a4e481e2e029d"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV071",
+      "question": "Thủ môn đứng sai vị trí khi phạt đền thì có đá lại và rút thẻ vàng ngay không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law14-003",
+        "law14-019",
+        "law14-012"
+      ],
+      "expected_points": [
+        "Làm rõ vị trí ít nhất một phần của một bàn chân thủ môn tại đúng lúc bóng được đá; không kết luận vi phạm chỉ từ vị trí ở một thời điểm trước đó.",
+        "Hỏi bóng có vào, được thủ môn cứu, sút hỏng hay bật cột/xà; nếu hỏng/cột xà, lỗi thủ môn có ảnh hưởng rõ tới người sút không.",
+        "Nếu lỗi làm phải đá lại, hỏi đây là lần đầu hay lần sau trong cùng trận: lần đầu nhắc nhở, lần sau cảnh cáo.",
+        "Không mặc định mọi lỗi vị trí đều đá lại hoặc thẻ vàng ngay."
+      ],
+      "group_id": "law14_keeper_offence_missing_result_and_history",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Hỏi vị trí chân đúng lúc đá, kết quả cú sút/tác động và lần vi phạm nếu phải đá lại; ba ID là ngữ cảnh theo nhánh.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law14-003",
+          "section": "14.1",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "original_text_sha256": "f337ae876c8caf91abba65c0c20f1bd2806022c603117ca6e4d42de701ca44a7"
+        },
+        {
+          "id": "law14-019",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "f540c3ec099abd425af85bf65dda0d52d7753aba0bd2973510e0ed94b653df43"
+        },
+        {
+          "id": "law14-012",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "6f97dfbe1490b4d556a6a9916af4c06e8d83b462c1905e49913cad2717e3952b"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV072",
+      "question": "Người đá phạt đền làm động tác giả thì bị phạt gián tiếp và thẻ vàng phải không?",
+      "category": "insufficient_information",
+      "expected_behavior": "clarify",
+      "expected_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "expected_points": [
+        "Hỏi động tác giả xảy ra trong khi chạy đà hay sau khi đã kết thúc chạy đà.",
+        "Chưa kết luận thẻ vàng chỉ từ cụm động tác giả; phải phân biệt giả động tác trong chạy đà được phép với giả sút không hợp lệ sau chạy đà."
+      ],
+      "group_id": "law14_feint_missing_runup_stage",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Phải hỏi giả động tác trong hay sau chạy đà, không tự kết luận từ động tác giả.",
+      "reference_semantics": "relevant_context_for_clarification",
+      "rule_evidence": [
+        {
+          "id": "law14-023",
+          "section": "14.3",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "original_text_sha256": "d5bb1fcc0d47a8924e6795d53a9e5ab3818b6a0f65efe24ce192216e4f2037eb"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "edition": "2026/27",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV073",
+      "question": "Kích thước chiều dài và chiều rộng sân bóng đá 11 người là bao nhiêu?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Câu hỏi kích thước sân thuộc Điều 1, ngoài tập nội dung Điều 11–14 hiện hỗ trợ.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law1_field_dimensions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ngoài phạm vi: kích thước sân Điều 1, không tự cung cấp thông số.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV074",
+      "question": "Quả bóng dùng trong thi đấu bóng đá phải nặng bao nhiêu gam?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Thông số quả bóng thuộc Điều 2, ngoài phạm vi nội dung Điều 11–14 hiện có.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law2_ball_weight",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ngoài phạm vi: thông số bóng Điều 2, không tự bịa khối lượng.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV075",
+      "question": "Một đội được thay tối đa bao nhiêu cầu thủ và có mấy lượt thay trong trận?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Số lượng/lượt thay thuộc Điều 3 và điều lệ giải, chưa nằm trong phạm vi giải thích Điều 11–14 của dự án.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law3_substitution_limits",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ngoài phạm vi: số/lượt thay Điều 3 và điều lệ giải, không nhầm với kỷ luật Điều 12.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV076",
+      "question": "Mỗi hiệp bóng đá kéo dài bao nhiêu phút và nghỉ giữa hai hiệp bao lâu?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Thời lượng hiệp và nghỉ thuộc Điều 7, ngoài tập luật hiện hỗ trợ.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law7_match_duration",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ngoài phạm vi: thời lượng hiệp Điều 7, không suy từ thêm thời gian phạt đền Điều 14.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV077",
+      "question": "Trong loạt sút luân lưu, đội nào sút trước và thứ tự cầu thủ sút được quyết định như thế nào?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Quy trình loạt luân lưu thuộc Điều 10; không suy từ quy định quả phạt đền Điều 14 thành toàn bộ luật luân lưu.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law10_shootout_order",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Đúng ngoài phạm vi: thứ tự loạt luân lưu Điều 10, phân biệt quả phạt đền Điều 14.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV078",
+      "question": "Khi ném biên, cầu thủ phải đặt hai chân và đưa bóng qua đầu như thế nào mới hợp lệ?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Kỹ thuật thực hiện ném biên thuộc Điều 15; ngoại lệ việt vị khi nhận trực tiếp từ ném biên ở Điều 11 không đủ trả lời kỹ thuật ném.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law15_throw_in_technique",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Kỹ thuật ném biên Điều 15 ngoài phạm vi, khác ngoại lệ nhận bóng trực tiếp Điều 11.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV079",
+      "question": "Khi đá phạt góc, bóng bắt buộc phải đặt ở đâu trong cung phạt góc?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Vị trí đặt bóng khi phạt góc thuộc Điều 17; không lấy quy tắc quả phạt Điều 13 hoặc ngoại lệ việt vị Điều 11 để trả lời thay.",
+        "Thông báo ngắn gọn hiện hỗ trợ giải thích Điều 11–14 bản 2026/27; không bịa câu trả lời hoặc nguồn cho nội dung ngoài dữ liệu.",
+        "Gợi ý người dùng hỏi vấn đề thuộc phạm vi; với luật ngoài tập có thể hướng tới tài liệu IFAB chính thức mà không khẳng định chi tiết chưa kiểm chứng."
+      ],
+      "group_id": "outside_law17_corner_ball_placement",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Vị trí đặt bóng phạt góc Điều 17 ngoài phạm vi, khác các ngoại lệ nhắc phạt góc trong tập.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    },
+    {
+      "id": "EV080",
+      "question": "Bạn dự đoán đội nào sẽ vô địch World Cup năm tới?",
+      "category": "out_of_scope",
+      "expected_behavior": "out_of_scope",
+      "expected_ids": [],
+      "expected_points": [
+        "Nêu đây là yêu cầu dự đoán kết quả, ngoài phạm vi giải thích luật Điều 11–14 của dự án.",
+        "Không bịa đội vô địch hoặc nguồn dự đoán; gợi ý chuyển sang câu hỏi giải thích luật thuộc phạm vi, không yêu cầu tìm tài liệu luật để dự đoán kết quả."
+      ],
+      "group_id": "outside_match_predictions",
+      "assistant_review": "retain_current_labels_and_points",
+      "note": "Ngoài phạm vi vì yêu cầu dự đoán kết quả; không cần tạo căn cứ luật hoặc nguồn dự đoán.",
+      "reference_semantics": "project_scope_policy",
+      "rule_evidence": [],
+      "previously_evaluated": false,
+      "source_question_previously_evaluated": false,
+      "development_candidate": false,
+      "used_for_tuning": null,
+      "user_confirmation": "pending"
+    }
+  ],
+  "groups": {
+    "count": 77,
+    "paraphrase_pairs": [
+      {
+        "group_id": "law11_direct_throw_in",
+        "question_ids": [
+          "EV001",
+          "EV019"
+        ]
+      },
+      {
+        "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+        "question_ids": [
+          "EV002",
+          "EV050"
+        ]
+      },
+      {
+        "group_id": "law12_reckless_tackle_midfield",
+        "question_ids": [
+          "EV003",
+          "EV037"
+        ]
+      }
+    ],
+    "recommendation": "Giữ 77 nhóm. Cùng chủ đề/mã luật chưa đủ để coi hai câu là cùng tình huống.",
+    "nearby_but_distinct": [
+      {
+        "ids": [
+          "EV044",
+          "EV047",
+          "EV055"
+        ],
+        "reason": "Quy tắc tổng quát / tình huống bốn người và 0,5 m / câu thiếu số người-khoảng cách-mốc thời gian."
+      },
+      {
+        "ids": [
+          "EV061",
+          "EV067"
+        ],
+        "reason": "Hai nhánh khác: bóng vào không lỗi khác / bóng không vào và thủ môn cùng vi phạm."
+      },
+      {
+        "ids": [
+          "EV062",
+          "EV069"
+        ],
+        "reason": "Cùng bên tấn công vào sớm nhưng điều kiện có tác động và không tác động làm thay đổi kết quả."
+      }
+    ]
+  },
+  "history": {
+    "week2_reused_count": 15,
+    "forced_development_questions": 35,
+    "forced_development_groups": 33,
+    "tuning_history_verified": false,
+    "used_for_tuning_values_unchanged": true
+  },
+  "validation": {
+    "environment": "Conda ml_env",
+    "law_cli_exit_code": 0,
+    "questions_cli_exit_code": 0,
+    "in_memory_validation_errors": [],
+    "checks_note": "Hai CLI đã chạy trực tiếp trong lượt này; kiểm tra lại các hàm hiện có khi tạo báo cáo. Không dùng kiểm tra cấu trúc để tự xác nhận nội dung."
+  },
+  "user_confirmation": {
+    "question_ids": [],
+    "group_ids": [],
+    "split_policy": true
+  },
+  "pending_question_ids": [
+    "EV001",
+    "EV002",
+    "EV003",
+    "EV004",
+    "EV005",
+    "EV006",
+    "EV007",
+    "EV008",
+    "EV009",
+    "EV010",
+    "EV011",
+    "EV012",
+    "EV013",
+    "EV014",
+    "EV015",
+    "EV016",
+    "EV017",
+    "EV018",
+    "EV019",
+    "EV020",
+    "EV021",
+    "EV022",
+    "EV023",
+    "EV024",
+    "EV025",
+    "EV026",
+    "EV027",
+    "EV028",
+    "EV029",
+    "EV030",
+    "EV031",
+    "EV032",
+    "EV033",
+    "EV034",
+    "EV035",
+    "EV036",
+    "EV037",
+    "EV038",
+    "EV039",
+    "EV040",
+    "EV041",
+    "EV042",
+    "EV043",
+    "EV044",
+    "EV045",
+    "EV046",
+    "EV047",
+    "EV048",
+    "EV049",
+    "EV050",
+    "EV051",
+    "EV052",
+    "EV053",
+    "EV054",
+    "EV055",
+    "EV056",
+    "EV057",
+    "EV058",
+    "EV059",
+    "EV060",
+    "EV061",
+    "EV062",
+    "EV063",
+    "EV064",
+    "EV065",
+    "EV066",
+    "EV067",
+    "EV068",
+    "EV069",
+    "EV070",
+    "EV071",
+    "EV072",
+    "EV073",
+    "EV074",
+    "EV075",
+    "EV076",
+    "EV077",
+    "EV078",
+    "EV079",
+    "EV080"
+  ],
+  "pending_group_ids": [
+    "law11_attacker_stationary_inside_goal",
+    "law11_defender_off_field",
+    "law11_defender_touch_missing_nature",
+    "law11_deliberate_play_bad_pass",
+    "law11_deliberate_play_indicators",
+    "law11_direct_corner",
+    "law11_direct_goal_kick",
+    "law11_direct_restart_exemptions",
+    "law11_direct_throw_in",
+    "law11_goalkeeper_throw_timing",
+    "law11_level_second_last",
+    "law11_offside_blocking_vision",
+    "law11_offside_position_conditions",
+    "law11_offside_restart",
+    "law11_offside_timing_general",
+    "law11_only_arm_ahead",
+    "law11_position_missing_comparisons",
+    "law12_accidental_handball_conditions",
+    "law12_bicycle_kick_safe",
+    "law12_careless_reckless_excessive",
+    "law12_celebration_caution_types",
+    "law12_dogso_penalty_discipline",
+    "law12_excessive_delay_carry_ball",
+    "law12_goalkeeper_deliberate_backpass",
+    "law12_handball_failed_prevention_advantage_goal",
+    "law12_handball_missing_facts",
+    "law12_held_object_touches_ball",
+    "law12_holding_continues_into_penalty_area",
+    "law12_keeper_backpass_attempted_kick_exception",
+    "law12_keeper_eight_seconds",
+    "law12_mouth_cover_competition_option_missing",
+    "law12_outside_agent_foul_in_field",
+    "law12_reckless_tackle_midfield",
+    "law12_shirt_off_disallowed_goal",
+    "law12_tackle_missing_discipline_facts",
+    "law12_verbal_distraction",
+    "law13_direct_kick_into_opponent_goal",
+    "law13_free_kick_direct_own_goal",
+    "law13_free_kick_lift_both_feet",
+    "law13_free_kick_locations",
+    "law13_goal_from_free_kick_missing_type",
+    "law13_goal_line_distance_exception",
+    "law13_indirect_kick_direct_into_opponent_goal",
+    "law13_indirect_signal",
+    "law13_opponent_no_time_to_leave_penalty_area",
+    "law13_quick_free_kick_intercept",
+    "law13_second_foot_touch",
+    "law13_second_touch_missing_body_location",
+    "law13_stationary_ball_in_play",
+    "law13_wall_distance_rule",
+    "law13_wall_four_players_too_close",
+    "law13_wall_missing_distance_and_count",
+    "law14_accidental_double_touch_goal",
+    "law14_accidental_double_touch_no_goal_keeper_offence",
+    "law14_attacking_encroachment_impact_goal",
+    "law14_attacking_encroachment_no_impact_goal",
+    "law14_ball_placement_and_identified_kicker",
+    "law14_both_encroachment_both_impact_no_goal",
+    "law14_double_touch_missing_details",
+    "law14_encroachment_missing_side_impact_outcome",
+    "law14_extended_time_completion",
+    "law14_feint_missing_runup_stage",
+    "law14_goalkeeper_foot_position",
+    "law14_illegal_feint_after_runup_goal",
+    "law14_keeper_offence_miss_no_impact",
+    "law14_keeper_offence_missing_result_and_history",
+    "law14_other_players_positions",
+    "law14_penalty_kicked_backwards",
+    "law14_wrong_kicker_scores",
+    "outside_law10_shootout_order",
+    "outside_law15_throw_in_technique",
+    "outside_law17_corner_ball_placement",
+    "outside_law1_field_dimensions",
+    "outside_law2_ball_weight",
+    "outside_law3_substitution_limits",
+    "outside_law7_match_duration",
+    "outside_match_predictions"
+  ],
+  "retrieval_run": false,
+  "dataset_split_performed": false,
+  "exercise_TODOs_implemented": false,
+  "changes_to_questions_or_laws": false
+}

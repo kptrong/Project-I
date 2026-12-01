@@ -1,0 +1,114 @@
+{
+  "decided_on": "2026-11-30",
+  "step": "Buổi 3.4 bước 1: chốt phương án theo ủy quyền",
+  "decision": {
+    "status": "selected",
+    "selected_on": "2026-11-30",
+    "selected_by": "assistant_at_user_request",
+    "authorization_message": "giúp tôi hoàn thành bước 1",
+    "method": "Chọn phương án đã trình bày: giữ 80 câu, mục tiêu 40/40, bảo toàn nhóm và đưa nhóm có lịch sử đã biết vào phát triển.",
+    "user_explicitly_stated_40_40": false,
+    "confirmation_basis": "Người dùng giao trợ lý hoàn thành bước chốt phương án; không ghi như người dùng đã tự xác nhận nhãn hoặc tự trình bày lịch sử.",
+    "keep_original_80": true,
+    "add_questions_in_this_step": false,
+    "known_limitations": [
+      "Tập kiểm tra theo phương án hiện tại chỉ còn clarify cho Điều 11; không đo được answer Điều 11 mới.",
+      "Nếu có nhóm từng điều chỉnh chưa được ghi nhận, cần bổ sung vào phát triển và rà lại số lượng trước khi lưu."
+    ]
+  },
+  "history_handling": {
+    "status": "unverified_with_conservative_exposure_policy",
+    "verified_forced_group_count": 33,
+    "verified_forced_question_count": 35,
+    "used_for_tuning_changed": false,
+    "rule": "Toàn bộ nhóm đã chạy/xem kết quả và biến thể đã biết vào phát triển; không suy ra không điều chỉnh chỉ vì chưa có ghi chép.",
+    "new_history_requires_plan_review": true
+  },
+  "target": {
+    "development": 40,
+    "test_final": 40
+  },
+  "additional_groups": [
+    "law11_position_missing_comparisons",
+    "law12_handball_missing_facts",
+    "law13_indirect_signal",
+    "law14_other_players_positions",
+    "outside_law1_field_dimensions"
+  ],
+  "forecast_only": {
+    "development": {
+      "total": 40,
+      "category": {
+        "exception": 10,
+        "knowledge": 15,
+        "application": 12,
+        "insufficient_information": 2,
+        "out_of_scope": 1
+      },
+      "laws": {
+        "11": 17,
+        "13": 3,
+        "12": 16,
+        "14": 3,
+        "out_of_scope": 1
+      },
+      "behavior": {
+        "answer": 37,
+        "clarify": 2,
+        "out_of_scope": 1
+      }
+    },
+    "test_final": {
+      "total": 40,
+      "category": {
+        "application": 13,
+        "insufficient_information": 10,
+        "knowledge": 5,
+        "exception": 5,
+        "out_of_scope": 7
+      },
+      "laws": {
+        "12": 4,
+        "14": 14,
+        "11": 1,
+        "13": 14,
+        "out_of_scope": 7
+      },
+      "behavior": {
+        "answer": 23,
+        "clarify": 10,
+        "out_of_scope": 7
+      }
+    }
+  },
+  "user_confirmation": {
+    "question_ids": [],
+    "group_ids": [],
+    "split_policy": true
+  },
+  "plan_sha256_before": "bf9c83820c550f49e0369d4e94cd9592308bbb972566f230dacfea7c544a19c7",
+  "plan_sha256_after": "77e3907ae98fa541680d3c5ed7d9cab2455f42d0e15683c53a108ec6857401d6",
+  "protected_file_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "split_questions_exercise.py": "f935161edc92c0856fe8593e6e32481bc08e5b73c6d6d220f8a72be66307cce3"
+  },
+  "split_files_created": false,
+  "TODOs_implemented": false,
+  "retrieval_run": false,
+  "remaining": [
+    "Người dùng đối chiếu/xác nhận nhãn và group_id ở bước 2.",
+    "Người dùng viết ba TODO, sau đó kiểm tra và lưu bản chia.",
+    "Bổ sung lịch sử điều chỉnh nếu người dùng cung cấp, trước khi ghi hai tập."
+  ],
+  "verification": {
+    "environment": "Conda ml_env",
+    "inspect_exit_code": 0,
+    "inspect_output": "Nguồn: 80 câu; 33 nhóm/35 câu bắt buộc phát triển.\nMục tiêu đang đề xuất: {'development': 40, 'test_final': 40}\nĐã xác nhận nhãn buổi 3.4: 0 câu.\nChỉ rà soát; chưa chia dữ liệu hoặc chạy tìm kiếm.\n",
+    "protected_hashes_unchanged": true,
+    "pending_confirmation_gate": "Còn câu chưa được người dùng xác nhận nhãn/ý đáp án trong buổi 3.4.",
+    "split_output_absent": true,
+    "retrieval_run": false
+  }
+}

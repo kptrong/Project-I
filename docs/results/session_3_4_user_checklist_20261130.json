@@ -1,0 +1,234 @@
+{
+  "checked_on": "2026-11-30",
+  "checklist_source": "Checklist kết thúc buổi 3.4 do người dùng cung cấp",
+  "environment": "Conda ml_env",
+  "technical_checks": "passed",
+  "protected_hashes": {
+    "D:/football-rules-chatbot/data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "D:/football-rules-chatbot/data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "D:/football-rules-chatbot/data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "D:/football-rules-chatbot/data/evaluation/split_plan.json": "1848c5365e0e866b69660dd1040c4de3fc2afd1f547f2146e642eb7b2c5e22e7",
+    "data/evaluation/splits/session_3_4_v1/development.json": "e84b1684fded64a07fff7d689c9d79579c92bf0cd51538e94191bd6d237f59d5",
+    "data/evaluation/splits/session_3_4_v1/source_questions.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/evaluation/splits/session_3_4_v1/split_manifest.json": "c40a49a06cf331a53aef4e510a8c863f630c4e64c3287b5f06a2cd18739e8ffa",
+    "data/evaluation/splits/session_3_4_v1/test_final.json": "f34595af27e78b27cc491873d793b680f9ad50c28af99974a04a0f7d9d1fde9e"
+  },
+  "content_review_evidence": {
+    "path": "docs/results/session_3_4_step2_completion_20261130.json",
+    "sha256": "d340bffd5528de38a738d2b01e142691a10fcf77c95244af91233e3cf52c5273",
+    "reviewer": "assistant_at_user_request",
+    "approval_mode": "delegated_assistant_review",
+    "learner_personal_review_not_claimed": true
+  },
+  "summary": {
+    "development": {
+      "total": 40,
+      "review_status": {
+        "approved": 40
+      },
+      "category": {
+        "exception": 10,
+        "application": 12,
+        "knowledge": 15,
+        "insufficient_information": 2,
+        "out_of_scope": 1
+      },
+      "expected_behavior": {
+        "answer": 37,
+        "clarify": 2,
+        "out_of_scope": 1
+      },
+      "laws_by_expected_ids": {
+        "11": 17,
+        "12": 16,
+        "13": 3,
+        "14": 3
+      },
+      "no_resolved_law_reference": 1,
+      "group_count": 38
+    },
+    "test_final": {
+      "total": 40,
+      "review_status": {
+        "approved": 40
+      },
+      "category": {
+        "insufficient_information": 10,
+        "application": 13,
+        "knowledge": 5,
+        "exception": 5,
+        "out_of_scope": 7
+      },
+      "expected_behavior": {
+        "clarify": 10,
+        "answer": 23,
+        "out_of_scope": 7
+      },
+      "laws_by_expected_ids": {
+        "11": 1,
+        "12": 4,
+        "13": 14,
+        "14": 14
+      },
+      "no_resolved_law_reference": 7,
+      "group_count": 39
+    }
+  },
+  "pending_questions": {
+    "development": 0,
+    "test_final": 0,
+    "total": 0
+  },
+  "group_leak_injection": {
+    "memory_only": true,
+    "moved_question_id": "EV019",
+    "group_id": "law11_direct_throw_in",
+    "other_group_member_in_development": "EV001",
+    "id_overlap": [],
+    "source_coverage_unchanged": true,
+    "detector_errors": [
+      "group_id law11_direct_throw_in xuất hiện ở cả hai tập."
+    ],
+    "audit_rejection": "group_id law11_direct_throw_in xuất hiện ở cả hai tập.\nTập cuối kỳ chứa nhóm bắt buộc phát triển.\nSố câu không khớp mục tiêu; cần sửa phương án, không cắt nhóm.",
+    "saved_files_unchanged": true
+  },
+  "history_check": {
+    "status": "verified_for_known_records_only",
+    "forced_groups": 33,
+    "known_exposed_questions_in_development": 35,
+    "forced_groups_in_test": [],
+    "unknown_used_for_tuning_ids": [
+      "EV001",
+      "EV002",
+      "EV003",
+      "EV004",
+      "EV005",
+      "EV006",
+      "EV007",
+      "EV008",
+      "EV009",
+      "EV010",
+      "EV011",
+      "EV012",
+      "EV013",
+      "EV014",
+      "EV015",
+      "EV016",
+      "EV017",
+      "EV018",
+      "EV019",
+      "EV020",
+      "EV021",
+      "EV022",
+      "EV023",
+      "EV024",
+      "EV025",
+      "EV026",
+      "EV027",
+      "EV028",
+      "EV029",
+      "EV030",
+      "EV031",
+      "EV032",
+      "EV033",
+      "EV034",
+      "EV035",
+      "EV036",
+      "EV037",
+      "EV038",
+      "EV039",
+      "EV040",
+      "EV041",
+      "EV042",
+      "EV043",
+      "EV044",
+      "EV045",
+      "EV046",
+      "EV047",
+      "EV048",
+      "EV049",
+      "EV050",
+      "EV051",
+      "EV052",
+      "EV053",
+      "EV054",
+      "EV055",
+      "EV056",
+      "EV057",
+      "EV058",
+      "EV059",
+      "EV060",
+      "EV061",
+      "EV062",
+      "EV063",
+      "EV064",
+      "EV065",
+      "EV066",
+      "EV067",
+      "EV068",
+      "EV069",
+      "EV070",
+      "EV071",
+      "EV072",
+      "EV073",
+      "EV074",
+      "EV075",
+      "EV076",
+      "EV077",
+      "EV078",
+      "EV079",
+      "EV080"
+    ],
+    "all_personal_tuning_history_verified": false
+  },
+  "learner_explanation": {
+    "status": "not_assessed",
+    "explanation_provided": true,
+    "reason_grouping": "Câu diễn đạt lại cùng tình huống không được ở hai tập, tránh kết quả cao do gặp lại tình huống đã dùng.",
+    "reason_holdout": "Dùng phát triển để xem lỗi và điều chỉnh. Chỉ dùng tập cuối kỳ khi đã chốt hệ thống tuần 7 để tránh điều chỉnh dựa vào kết quả cuối kỳ."
+  },
+  "checklist_items": [
+    {
+      "item": 1,
+      "status": "passed",
+      "evidence": "Hai tệp 40/40, nội dung đã được trợ lý đối chiếu và chốt theo ủy quyền."
+    },
+    {
+      "item": 2,
+      "status": "passed",
+      "evidence": "80 câu xuất hiện đúng một lần, 0 draft."
+    },
+    {
+      "item": 3,
+      "status": "passed",
+      "evidence": "Giao ID và nhóm đều rỗng ở bộ thật."
+    },
+    {
+      "item": 4,
+      "status": "passed_for_known_history_pending_personal_history",
+      "evidence": "33 nhóm/35 câu đã biết và các biến thể cùng nhóm ở phát triển; lịch sử tuning cá nhân còn chưa xác minh."
+    },
+    {
+      "item": 5,
+      "status": "passed",
+      "evidence": "Thống kê theo loại và điều luật trong manifest, hướng dẫn và báo cáo."
+    },
+    {
+      "item": 6,
+      "status": "passed",
+      "evidence": "Chuyển riêng EV019 sang bản sao kiểm tra, công cụ phát hiện trùng nhóm dù ID không trùng."
+    },
+    {
+      "item": 7,
+      "status": "explanation_provided_learner_understanding_not_assessed",
+      "evidence": "Có giải thích và câu hỏi tự kiểm tra; chưa ghi người dùng đã tự giải thích được."
+    }
+  ],
+  "retrieval_run_in_this_check": false,
+  "test_final_queried": false,
+  "limits": [
+    "Chưa xác minh hết lịch sử điều chỉnh cá nhân.",
+    "Chưa đánh giá khả năng tự giải thích của người học.",
+    "Tập cuối kỳ chưa có answer Điều 11 mới."
+  ]
+}

@@ -1,0 +1,3472 @@
+{
+  "created_on": "2026-11-29",
+  "edition": "2026/27",
+  "question_set": "data/evaluation/questions_draft.json",
+  "rules_source": "data/processed/rules.json",
+  "rules_sha256": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+  "legacy_questions_source": "data/evaluation/retrieval_questions.json",
+  "legacy_questions_sha256": "afbd9fa4ead03016312294471cbef1514b67f631394a5ccc4f59b6a11b6c1ac9",
+  "week2_source": "docs/RETRIEVAL_EVALUATION.md",
+  "phase": "Buổi 3.3 hoàn thành các đầu ra soạn, kiểm tra, duyệt và thống kê. Lịch sử sử dụng đã rà soát và ghi rõ phần chưa xác minh để bàn buổi 3.4; chưa chia tập hoặc đánh giá chất lượng.",
+  "current_questions": [
+    {
+      "id": "EV001",
+      "origin": "reused_week2_question_with_new_ai_rubric",
+      "source_question_id": "Q11",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "primary_scope": "11",
+      "group_id": "law11_direct_throw_in",
+      "source_rule_sections": {
+        "law11-003": "11.3"
+      },
+      "source_urls": {
+        "law11-003": "https://www.theifab.com/laws/latest/offside/#no-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Ngoại lệ đúng cho nhận trực tiếp từ ném biên; không suy rộng sang đường chuyền sau đó.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV002",
+      "origin": "reused_session_3_2_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-003"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "S01",
+      "source_path": "docs/results/session_3_2_after_approval_20261129_153247_533044.json",
+      "primary_scope": "13",
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "source_rule_sections": {
+        "law13-003": "13.1"
+      },
+      "source_urls": {
+        "law13-003": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Thu gọn ý đáp án về đúng hai kết quả cần hỏi: không bàn và phát bóng cầu môn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV003",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-002"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "primary_scope": "12",
+      "group_id": "law12_reckless_tackle_midfield",
+      "source_rule_sections": {
+        "law12-002": "12.1"
+      },
+      "source_urls": {
+        "law12-002": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đủ dữ kiện bóng trong cuộc, tiếp xúc giữa sân và liều lĩnh; đúng phạt trực tiếp, thẻ vàng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV004",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-021"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "primary_scope": "14",
+      "group_id": "law14_double_touch_missing_details",
+      "source_rule_sections": {
+        "law14-021": "14.3"
+      },
+      "source_urls": {
+        "law14-021": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ hỏi thêm vô tình/cố ý, bàn thắng, thủ môn; bổ sung hỏi bộ phận chạm lại nếu cố ý.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV005",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-001"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q01",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_offside_position_conditions",
+      "source_rule_sections": {
+        "law11-001": "11.1"
+      },
+      "source_urls": {
+        "law11-001": "https://www.theifab.com/laws/latest/offside/#offside-position"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ cả nửa sân, so với bóng và đối phương thứ hai, bộ phận cơ thể và ngang hàng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV006",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q02",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_offside_timing_general",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Mốc tiếp xúc đầu, ngoại lệ thủ môn ném dùng tiếp xúc cuối được giữ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV007",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q03",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_deliberate_play_indicators",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Dấu hiệu kiểm soát dùng khi phù hợp, không coi chuyền hỏng tự xóa chủ động chơi bóng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV008",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q04",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_offside_restart",
+      "source_rule_sections": {
+        "law11-004": "11.4"
+      },
+      "source_urls": {
+        "law11-004": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng phạt gián tiếp tại nơi hành vi xảy ra, kể cả nửa sân người phạm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV009",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q05",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_direct_restart_exemptions",
+      "source_rule_sections": {
+        "law11-003": "11.3"
+      },
+      "source_urls": {
+        "law11-003": "https://www.theifab.com/laws/latest/offside/#no-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đủ ba ngoại lệ phát bóng cầu môn, ném biên, phạt góc; cùng điều kiện nhận trực tiếp.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV010",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-001"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q06",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_level_second_last",
+      "source_rule_sections": {
+        "law11-001": "11.1"
+      },
+      "source_urls": {
+        "law11-001": "https://www.theifab.com/laws/latest/offside/#offside-position"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Ngang hàng đối phương thứ hai thì không ở vị trí việt vị, không chỉ xét nửa sân.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV011",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-001"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q07",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_only_arm_ahead",
+      "source_rule_sections": {
+        "law11-001": "11.1"
+      },
+      "source_urls": {
+        "law11-001": "https://www.theifab.com/laws/latest/offside/#offside-position"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Không xét tay/cánh tay; giữ ranh giới ngang đáy nách.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV012",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q08",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_offside_blocking_vision",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Không chạm bóng vẫn có thể phạt khi che rõ tầm nhìn và cản khả năng chơi bóng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV013",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q09",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_deliberate_play_bad_pass",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chủ động chuyền hỏng khác đổi hướng/cứu thua; ngoại lệ cứu thua vẫn được giữ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV014",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q10",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_defender_off_field",
+      "source_rule_sections": {
+        "law11-004": "11.4"
+      },
+      "source_urls": {
+        "law11-004": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ hai mốc chấm dứt quy ước hậu vệ ngoài sân và cảnh cáo nếu cố ý rời sân.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV015",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q12",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_direct_corner",
+      "source_rule_sections": {
+        "law11-003": "11.3"
+      },
+      "source_urls": {
+        "law11-003": "https://www.theifab.com/laws/latest/offside/#no-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Phạt góc nhận trực tiếp là ngoại lệ; không suy sang bóng đồng đội chuyền tiếp.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV016",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q13",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_direct_goal_kick",
+      "source_rule_sections": {
+        "law11-003": "11.3"
+      },
+      "source_urls": {
+        "law11-003": "https://www.theifab.com/laws/latest/offside/#no-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Phát bóng cầu môn nhận trực tiếp là ngoại lệ, không phải mọi lần thủ môn đưa bóng lên.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV017",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q14",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_goalkeeper_throw_timing",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng điểm tiếp xúc cuối khi thủ môn ném bóng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV018",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q15",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law11_attacker_stationary_inside_goal",
+      "source_rule_sections": {
+        "law11-004": "11.4"
+      },
+      "source_urls": {
+        "law11-004": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đứng yên trong cầu môn không tự là lỗi; giữ ngoại lệ việt vị/lỗi Điều 12.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV019",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law11_direct_throw_in",
+      "source_rule_sections": {
+        "law11-003": "11.3"
+      },
+      "source_urls": {
+        "law11-003": "https://www.theifab.com/laws/latest/offside/#no-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cùng tình huống và điều kiện với EV001, giữ chung nhóm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV020",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-001",
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law11_position_missing_comparisons",
+      "source_rule_sections": {
+        "law11-001": "11.1",
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-001": "https://www.theifab.com/laws/latest/offside/#offside-position",
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Thiếu so sánh với bóng/đối phương thứ hai và tham gia tích cực, phải hỏi thêm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV021",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law11-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "11",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law11_defender_touch_missing_nature",
+      "source_rule_sections": {
+        "law11-002": "11.2"
+      },
+      "source_urls": {
+        "law11-002": "https://www.theifab.com/laws/latest/offside/#offside-offence"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chạm hậu vệ chưa đủ kết luận; hỏi chủ động chơi, đổi hướng, cứu thua và mốc việt vị.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV022",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q16",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_careless_reckless_excessive",
+      "source_rule_sections": {
+        "law12-002": "12.1"
+      },
+      "source_urls": {
+        "law12-002": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Phân biệt bất cẩn không kỷ luật riêng, liều lĩnh thẻ vàng, lực quá mức thẻ đỏ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV023",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-010"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q17",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_goalkeeper_deliberate_backpass",
+      "source_rule_sections": {
+        "law12-010": "12.2"
+      },
+      "source_urls": {
+        "law12-010": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ vị trí trong khu phạt đền, đồng đội cố ý đá về và ngoại lệ rõ ràng cố đá.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV024",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-011"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q18",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_keeper_eight_seconds",
+      "source_rule_sections": {
+        "law12-011": "12.3"
+      },
+      "source_urls": {
+        "law12-011": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#corner-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng quá tám giây/phạt góc; bỏ tham chiếu luật cũ không cần thiết, phân biệt đếm năm giây cuối.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV025",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-018"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q19",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_celebration_caution_types",
+      "source_rule_sections": {
+        "law12-018": "12.4"
+      },
+      "source_urls": {
+        "law12-018": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Các hành vi ăn mừng thẻ vàng và điều kiện bàn bị từ chối/rời sân được giữ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV026",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-030"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q20",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_held_object_touches_ball",
+      "source_rule_sections": {
+        "law12-030": "12.5"
+      },
+      "source_urls": {
+        "law12-030": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giày đang cầm là đồ vật, không là bàn chân; quả phạt trực tiếp hoặc phạt đền theo trường hợp.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV027",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q21",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_accidental_handball_conditions",
+      "source_rule_sections": {
+        "law12-004": "12.1"
+      },
+      "source_urls": {
+        "law12-004": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chạm tay không tự thành lỗi; giữ tư thế, chuyển động và ngoại lệ ghi bàn từ tay chính mình.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV028",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-006"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q22",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_bicycle_kick_safe",
+      "source_rule_sections": {
+        "law12-006": "12.2"
+      },
+      "source_urls": {
+        "law12-006": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đá cắt kéo chỉ được phép nếu không nguy hiểm; phân biệt lỗi có/không tiếp xúc.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV029",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-017"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q23",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_verbal_distraction",
+      "source_rule_sections": {
+        "law12-017": "12.4"
+      },
+      "source_urls": {
+        "law12-017": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Thẻ vàng vì lời nói gây mất tập trung, không suy mọi lời nói đều vi phạm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV030",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-016"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q24",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_excessive_delay_carry_ball",
+      "source_rule_sections": {
+        "law12-016": "12.4"
+      },
+      "source_urls": {
+        "law12-016": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Mang bóng đi trì hoãn quá mức đúng diện cảnh cáo; không dùng phần ví dụ bị gạch bỏ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV031",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-028"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q25",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_outside_agent_foul_in_field",
+      "source_rule_sections": {
+        "law12-028": "12.5"
+      },
+      "source_urls": {
+        "law12-028": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng thả bóng khi cầu thủ trong sân phạm lỗi với tác nhân ngoài cuộc, không tự áp ngoại lệ rời sân.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV032",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-010"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q26",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_keeper_backpass_attempted_kick_exception",
+      "source_rule_sections": {
+        "law12-010": "12.2"
+      },
+      "source_urls": {
+        "law12-010": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ ngoại lệ rõ ràng cố đá bóng; không áp miễn cho mọi lần chạm lại sau bắt đầu lại.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV033",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-018"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q27",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_shirt_off_disallowed_goal",
+      "source_rule_sections": {
+        "law12-018": "12.4"
+      },
+      "source_urls": {
+        "law12-018": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cởi áo ăn mừng vẫn thẻ vàng khi bàn bị từ chối.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV034",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-019"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q28",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_dogso_penalty_discipline",
+      "source_rule_sections": {
+        "law12-019": "12.4"
+      },
+      "source_urls": {
+        "law12-019": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ DOGSO cố chơi/tranh bóng, giữ/kéo/đẩy, cố ý và không cố ý dùng tay.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV035",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-017",
+        "law12-014"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q29",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_handball_failed_prevention_advantage_goal",
+      "source_rule_sections": {
+        "law12-017": "12.4",
+        "law12-014": "12.4"
+      },
+      "source_urls": {
+        "law12-017": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+        "law12-014": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ điều kiện lợi thế dẫn đến bàn; không khôi phục cảnh cáo đã bị xóa trong 2026/27.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV036",
+      "origin": "reused_legacy_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-015"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "Q30",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "group_id": "law12_holding_continues_into_penalty_area",
+      "source_rule_sections": {
+        "law12-015": "12.4"
+      },
+      "source_urls": {
+        "law12-015": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Lỗi giữ tiếp diễn vào khu phạt đền thì phạt đền, không chỉ xét điểm bắt đầu.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV037",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law12_reckless_tackle_midfield",
+      "source_rule_sections": {
+        "law12-002": "12.1"
+      },
+      "source_urls": {
+        "law12-002": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cùng tình huống EV003, cùng dữ kiện và kết quả, giữ chung nhóm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV038",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law12_handball_missing_facts",
+      "source_rule_sections": {
+        "law12-004": "12.1"
+      },
+      "source_urls": {
+        "law12-004": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Phải hỏi vị trí, người chạm, bóng trong cuộc, tư thế và nhánh ghi bàn khi liên quan.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV039",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-002",
+        "law12-017",
+        "law12-019",
+        "law12-014"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law12_tackle_missing_discipline_facts",
+      "source_rule_sections": {
+        "law12-002": "12.1",
+        "law12-017": "12.4",
+        "law12-019": "12.4",
+        "law12-014": "12.4"
+      },
+      "source_urls": {
+        "law12-002": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+        "law12-017": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+        "law12-019": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+        "law12-014": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bổ sung mục đích chiến thuật, lợi thế/phạt đền và căn cứ 12.4, tránh chỉ phân loại mức độ xoạc.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV040",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law12-019"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "12",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law12_mouth_cover_competition_option_missing",
+      "source_rule_sections": {
+        "law12-019": "12.4"
+      },
+      "source_urls": {
+        "law12-019": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ tính chất giao tiếp và tùy chọn giải đấu; không tự phạt đỏ mọi lần che miệng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV041",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-002"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_indirect_signal",
+      "source_rule_sections": {
+        "law13-002": "13.1"
+      },
+      "source_urls": {
+        "law13-002": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng giơ tay qua đầu và các mốc kết thúc tín hiệu.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV042",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-004"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_free_kick_locations",
+      "source_rule_sections": {
+        "law13-004": "13.2"
+      },
+      "source_urls": {
+        "law13-004": "https://www.theifab.com/laws/latest/free-kicks/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đủ vị trí thông thường, khu cầu môn, ra/vào sân, đường biên và ngoại lệ phạt đền.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV043",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-005"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_stationary_ball_in_play",
+      "source_rule_sections": {
+        "law13-005": "13.2"
+      },
+      "source_urls": {
+        "law13-005": "https://www.theifab.com/laws/latest/free-kicks/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bóng đứng yên, được đá và di chuyển rõ; giữ điều kiện không chạm lại.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV044",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-007"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_wall_distance_rule",
+      "source_rule_sections": {
+        "law13-007": "13.3"
+      },
+      "source_urls": {
+        "law13-007": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Hàng rào ít nhất ba người, 1 m đến bóng vào cuộc và chế tài đúng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV045",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-003"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_direct_kick_into_opponent_goal",
+      "source_rule_sections": {
+        "law13-003": "13.1"
+      },
+      "source_urls": {
+        "law13-003": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Quả phạt trực tiếp hợp lệ vào cầu môn đối phương thì công nhận bàn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV046",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-003"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_free_kick_direct_own_goal",
+      "source_rule_sections": {
+        "law13-003": "13.1"
+      },
+      "source_urls": {
+        "law13-003": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bóng đi thẳng vào cầu môn mình từ quả phạt thì đối phương phạt góc.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV047",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-007"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_wall_four_players_too_close",
+      "source_rule_sections": {
+        "law13-007": "13.3"
+      },
+      "source_urls": {
+        "law13-007": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bốn người hàng rào, cầu thủ tấn công dưới 1 m lúc đá: phạt gián tiếp.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV048",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-011"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_second_foot_touch",
+      "source_rule_sections": {
+        "law13-011": "13.3"
+      },
+      "source_urls": {
+        "law13-011": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chạm lại bằng chân sau vào cuộc, trước cầu thủ khác: phạt gián tiếp, chỉ chấm bắt đầu lại.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV049",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-008"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_free_kick_lift_both_feet",
+      "source_rule_sections": {
+        "law13-008": "13.2"
+      },
+      "source_urls": {
+        "law13-008": "https://www.theifab.com/laws/latest/free-kicks/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bốc bóng đồng thời bằng hai chân được phép khi quả phạt đúng cách.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV050",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-003"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "source_rule_sections": {
+        "law13-003": "13.1"
+      },
+      "source_urls": {
+        "law13-003": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cùng tình huống EV002, không bàn và phát bóng cầu môn; giữ chung nhóm.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV051",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-006"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_goal_line_distance_exception",
+      "source_rule_sections": {
+        "law13-006": "13.2"
+      },
+      "source_urls": {
+        "law13-006": "https://www.theifab.com/laws/latest/free-kicks/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ ngoại lệ đối phương đứng trên đường cầu môn mình giữa hai cột, không bắt buộc 9,15 m.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV052",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-009"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_quick_free_kick_intercept",
+      "source_rule_sections": {
+        "law13-009": "13.3"
+      },
+      "source_urls": {
+        "law13-009": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chủ động đá nhanh bị chặn khác cố ý ngăn đá nhanh, kết quả tiếp tục đúng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV053",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-010"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_opponent_no_time_to_leave_penalty_area",
+      "source_rule_sections": {
+        "law13-010": "13.3"
+      },
+      "source_urls": {
+        "law13-010": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đối phương chưa kịp rời khu phạt đền, không chạm/tranh trước vào cuộc: cho tiếp tục.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV054",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-003"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_goal_from_free_kick_missing_type",
+      "source_rule_sections": {
+        "law13-003": "13.1"
+      },
+      "source_urls": {
+        "law13-003": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cần hỏi loại quả phạt, cầu môn nào, chạm cầu thủ khác và lỗi khác liên quan.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV055",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-007"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_wall_missing_distance_and_count",
+      "source_rule_sections": {
+        "law13-007": "13.3"
+      },
+      "source_urls": {
+        "law13-007": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cần hỏi số người hàng rào, khoảng cách và mốc vào cuộc, không suy từ gần.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV056",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law13-011"
+      ],
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "13",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "law13_second_touch_missing_body_location",
+      "source_rule_sections": {
+        "law13-011": "13.3"
+      },
+      "source_urls": {
+        "law13-011": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cần hỏi đã vào cuộc/chạm cầu thủ khác, bộ phận và vị trí lỗi, có phải thủ môn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV057",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-004"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_other_players_positions",
+      "source_rule_sections": {
+        "law14-004": "14.1"
+      },
+      "source_urls": {
+        "law14-004": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đủ bốn điều kiện vị trí cầu thủ khác và tín hiệu trọng tài.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV058",
+      "origin": "reused_session_3_2_question_with_new_ai_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-003"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "S04",
+      "source_path": "docs/results/session_3_2_after_approval_20261129_153247_533044.json",
+      "group_id": "law14_goalkeeper_foot_position",
+      "source_rule_sections": {
+        "law14-003": "14.1"
+      },
+      "source_urls": {
+        "law14-003": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ít nhất một phần một bàn chân tại lúc đá, không đòi cả hai chân phải chạm vạch.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV059",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-002"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_ball_placement_and_identified_kicker",
+      "source_rule_sections": {
+        "law14-002": "14.1"
+      },
+      "source_urls": {
+        "law14-002": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bóng đứng yên, một phần chạm/nhô trên tâm, cầu môn/lưới đứng yên, rõ người sút.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV060",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-006"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_extended_time_completion",
+      "source_rule_sections": {
+        "law14-006": "14.1"
+      },
+      "source_urls": {
+        "law14-006": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giữ quy trình thêm thời gian riêng và mốc kết thúc, cùng điều kiện đá lại.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV061",
+      "origin": "adapted_session_3_2_question_with_reviewed_rubric",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-008",
+        "law14-021"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "source_question_id": "S03",
+      "source_path": "docs/results/session_3_2_after_approval_20261129_153247_533044.json",
+      "group_id": "law14_accidental_double_touch_goal",
+      "source_rule_sections": {
+        "law14-008": "14.2",
+        "law14-021": "14.3"
+      },
+      "source_urls": {
+        "law14-008": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+        "law14-021": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": true,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Sửa câu nêu rõ vô tình hai chân đồng thời và bóng vào trực tiếp, tránh suy từ hai chạm chung.",
+      "content_review_completed": true,
+      "source_question_previously_evaluated": true,
+      "question_before_content_review": "Phạt đền vô tình chạm bóng hai lần rồi bóng vào cầu môn thì xử lý thế nào?",
+      "history_note": "Câu nguồn S03 đã từng chạy, câu EV061 hiện đã sửa để rõ dữ kiện và chưa chạy tìm kiếm lại; vẫn là ứng viên phát triển theo nguồn gốc."
+    },
+    {
+      "id": "EV062",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-016",
+        "law14-009"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_attacking_encroachment_impact_goal",
+      "source_rule_sections": {
+        "law14-016": "14.3",
+        "law14-009": "14.2"
+      },
+      "source_urls": {
+        "law14-016": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-009": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Vào sớm bên tấn công có tác động thủ môn và bóng vào: đá lại, cả hai ID đủ căn cứ riêng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV063",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-018"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_both_encroachment_both_impact_no_goal",
+      "source_rule_sections": {
+        "law14-018": "14.3"
+      },
+      "source_urls": {
+        "law14-018": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cả hai bên vào sớm đều có tác động, không lỗi nghiêm trọng hơn: đá lại.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV064",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_illegal_feint_after_runup_goal",
+      "source_rule_sections": {
+        "law14-023": "14.3",
+        "law14-011": "14.2"
+      },
+      "source_urls": {
+        "law14-023": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-011": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Giả sút sau chạy đà: không bàn, phạt gián tiếp và thẻ vàng, cả hai ID đều đủ.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV065",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-024",
+        "law14-011"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_wrong_kicker_scores",
+      "source_rule_sections": {
+        "law14-024": "14.3",
+        "law14-011": "14.2"
+      },
+      "source_urls": {
+        "law14-024": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-011": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Sai người sút: không bàn, phạt gián tiếp, vàng cho người thực sự sút sai.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV066",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-022",
+        "law14-011"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_penalty_kicked_backwards",
+      "source_rule_sections": {
+        "law14-022": "14.3",
+        "law14-011": "14.2"
+      },
+      "source_urls": {
+        "law14-022": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-011": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đá ngược: phạt gián tiếp, không tự thêm thẻ vàng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV067",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-021"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_accidental_double_touch_no_goal_keeper_offence",
+      "source_rule_sections": {
+        "law14-021": "14.3"
+      },
+      "source_urls": {
+        "law14-021": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Vô tình hai chạm không bàn và thủ môn cùng vi phạm: giữ ngoại lệ đá lại của bảng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV068",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-019",
+        "law14-012"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_keeper_offence_miss_no_impact",
+      "source_rule_sections": {
+        "law14-019": "14.3",
+        "law14-012": "14.2"
+      },
+      "source_urls": {
+        "law14-019": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-012": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Thủ môn vi phạm nhưng sút hỏng không tác động rõ: không đá lại vì lỗi thủ môn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV069",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-016"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_attacking_encroachment_no_impact_goal",
+      "source_rule_sections": {
+        "law14-016": "14.3"
+      },
+      "source_urls": {
+        "law14-016": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Chỉ tấn công vào sớm không tác động, bóng vào trực tiếp: công nhận bàn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV070",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-018"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_encroachment_missing_side_impact_outcome",
+      "source_rule_sections": {
+        "law14-018": "14.3"
+      },
+      "source_urls": {
+        "law14-018": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Cần hỏi bên nào vào sớm, tác động, bàn thắng và lỗi nghiêm trọng hơn.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV071",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-003",
+        "law14-019",
+        "law14-012"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_keeper_offence_missing_result_and_history",
+      "source_rule_sections": {
+        "law14-003": "14.1",
+        "law14-019": "14.3",
+        "law14-012": "14.2"
+      },
+      "source_urls": {
+        "law14-003": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+        "law14-019": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-012": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Bổ sung mốc vị trí chân lúc đá và ID quy trình; giữ kết quả cú sút/tác động/lịch sử lỗi.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV072",
+      "origin": "ai_draft_from_approved_rules",
+      "source_edition": "2026/27",
+      "source_rule_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "14",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "author_of_question": "AI",
+      "group_id": "law14_feint_missing_runup_stage",
+      "source_rule_sections": {
+        "law14-023": "14.3",
+        "law14-011": "14.2"
+      },
+      "source_urls": {
+        "law14-023": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+        "law14-011": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions"
+      },
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Phải hỏi giả động tác trong hay sau chạy đà, không tự kết luận từ động tác giả.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV073",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law1_field_dimensions",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ngoài phạm vi: kích thước sân Điều 1, không tự cung cấp thông số.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV074",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law2_ball_weight",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ngoài phạm vi: thông số bóng Điều 2, không tự bịa khối lượng.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV075",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law3_substitution_limits",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ngoài phạm vi: số/lượt thay Điều 3 và điều lệ giải, không nhầm với kỷ luật Điều 12.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV076",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law7_match_duration",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ngoài phạm vi: thời lượng hiệp Điều 7, không suy từ thêm thời gian phạt đền Điều 14.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV077",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law10_shootout_order",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Đúng ngoài phạm vi: thứ tự loạt luân lưu Điều 10, phân biệt quả phạt đền Điều 14.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV078",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law15_throw_in_technique",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Kỹ thuật ném biên Điều 15 ngoài phạm vi, khác ngoại lệ nhận bóng trực tiếp Điều 11.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV079",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_law17_corner_ball_placement",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Vị trí đặt bóng phạt góc Điều 17 ngoài phạm vi, khác các ngoại lệ nhắc phạt góc trong tập.",
+      "content_review_completed": true
+    },
+    {
+      "id": "EV080",
+      "origin": "ai_draft_out_of_scope",
+      "source_edition": "2026/27",
+      "source_rule_ids": [],
+      "scope_basis": "Phạm vi dự án theo docs/PROJECT_BRIEF.md; không phải đáp án quy phạm luật ngoài tập.",
+      "author_of_question": "AI",
+      "author_of_expected_points": "AI",
+      "previously_evaluated": false,
+      "used_for_tuning": null,
+      "development_candidate": false,
+      "review_status": "approved",
+      "primary_scope": "out_of_scope",
+      "review_required": [
+        "Xác nhận lịch sử dùng điều chỉnh hệ thống; chưa suy từ đã đánh giá thành đã điều chỉnh."
+      ],
+      "group_id": "outside_match_predictions",
+      "source_rule_sections": {},
+      "source_urls": {},
+      "drafted_or_carried_on": "2026-11-30",
+      "group_previously_evaluated": false,
+      "reviewed_on": "2026-11-30",
+      "reviewed_by": "assistant_at_user_request",
+      "content_review_note": "Thu gọn phản hồi về dự đoán ngoài phạm vi; không yêu cầu nguồn IFAB để dự đoán kết quả.",
+      "content_review_completed": true
+    }
+  ],
+  "legacy_reuse_candidates": [
+    {
+      "source_question_id": "Q01",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV005"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q02",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV006"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q03",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV007"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q04",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV008"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q05",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV009"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q06",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV010"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q07",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV011"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q08",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV012"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q09",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV013"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q10",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV014"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q11",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV001"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q12",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV015"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q13",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV016"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q14",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV017"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q15",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "week2",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "laws": [
+        11
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV018"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q16",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV022"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q17",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV023"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q18",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-011"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV024"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q19",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV025"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q20",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-030"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV026"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q21",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-004"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV027"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q22",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-006"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV028"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q23",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-017"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV029"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q24",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-016"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV030"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q25",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-028"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV031"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q26",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV032"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q27",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV033"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q28",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-019"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV034"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q29",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-017",
+        "law12-014"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV035"
+      ],
+      "reviewed_on": "2026-11-30"
+    },
+    {
+      "source_question_id": "Q30",
+      "source_path": "data/evaluation/retrieval_questions.json",
+      "origin": "law12_added_later",
+      "expected_ids": [
+        "law12-015"
+      ],
+      "laws": [
+        12
+      ],
+      "previously_evaluated": true,
+      "used_for_tuning": null,
+      "development_candidate": true,
+      "migration_status": "migrated_content_approved",
+      "confirmation_needed": "Hỏi người dùng đã dùng câu/biến thể để điều chỉnh gì; đối chiếu lại expected_points và group_id trước khi duyệt cấu trúc mới.",
+      "new_question_ids": [
+        "EV036"
+      ],
+      "reviewed_on": "2026-11-30"
+    }
+  ],
+  "planned_total": 80,
+  "planned_category_counts": {
+    "knowledge": 20,
+    "application": 25,
+    "exception": 15,
+    "insufficient_information": 12,
+    "out_of_scope": 8
+  },
+  "planned_primary_scope_counts": {
+    "11": 18,
+    "12": 20,
+    "13": 17,
+    "14": 17,
+    "out_of_scope": 8
+  },
+  "notes": [
+    "Đã lưu thực tế 80 câu, tất cả approved sau đợt đối chiếu theo yêu cầu người dùng.",
+    "used_for_tuning=null là chưa xác minh; lịch sử hiện có không đủ gắn true/false cho từng câu.",
+    "35 development_candidate là cờ theo dõi nguồn đã xem và biến thể, chưa phải gán tập.",
+    "Mọi nội dung mới hoặc nội dung sửa sau này cần draft và duyệt lại trước khi dùng như nhãn chính thức."
+  ],
+  "updated_on": "2026-11-30",
+  "expansion_baseline": {
+    "captured_on": "2026-11-30",
+    "original_question_count": 4,
+    "original_questions": [
+      {
+        "id": "EV001",
+        "question": "Đang ở vị trí việt vị mà nhận bóng trực tiếp từ một quả ném biên thì có bị phạt không?",
+        "category": "exception",
+        "expected_behavior": "answer",
+        "expected_ids": [
+          "law11-003"
+        ],
+        "expected_points": [
+          "Không bị phạt việt vị khi nhận bóng trực tiếp từ quả ném biên.",
+          "Giữ rõ điều kiện nhận bóng trực tiếp; không suy rộng ngoại lệ này cho mọi đường chuyền sau ném biên."
+        ],
+        "group_id": "law11_direct_throw_in",
+        "review_status": "draft"
+      },
+      {
+        "id": "EV002",
+        "question": "Đá phạt gián tiếp đi thẳng vào cầu môn đối phương thì xử lý thế nào?",
+        "category": "knowledge",
+        "expected_behavior": "answer",
+        "expected_ids": [
+          "law13-003"
+        ],
+        "expected_points": [
+          "Không công nhận bàn thắng khi bóng từ quả phạt gián tiếp đi thẳng vào cầu môn đối phương.",
+          "Đội đối phương được hưởng quả phát bóng từ cầu môn; phân biệt với đá phạt trực tiếp vào cầu môn đối phương hoặc đá thẳng vào cầu môn đội mình."
+        ],
+        "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+        "review_status": "draft"
+      },
+      {
+        "id": "EV003",
+        "question": "Khi bóng đang trong cuộc, một cầu thủ xoạc trúng chân đối phương ở giữa sân. Trọng tài dừng trận đấu và xác định pha tranh chấp liều lĩnh, không dùng lực quá mức; tình huống không tước cơ hội ghi bàn rõ rệt. Trận đấu được bắt đầu lại bằng gì và cầu thủ bị kỷ luật thế nào?",
+        "category": "application",
+        "expected_behavior": "answer",
+        "expected_ids": [
+          "law12-002"
+        ],
+        "expected_points": [
+          "Đội bị phạm lỗi được hưởng quả phạt trực tiếp vì pha xoạc có tiếp xúc với đối phương khi bóng đang trong cuộc và được xác định là liều lĩnh.",
+          "Cầu thủ phạm lỗi nhận thẻ vàng vì hành vi liều lĩnh.",
+          "Không đổi sang phạt đền vì lỗi xảy ra ở giữa sân; không suy thành thẻ đỏ do dùng lực quá mức hoặc tước cơ hội ghi bàn rõ rệt vì đề bài đã loại các điều kiện đó."
+        ],
+        "group_id": "law12_reckless_tackle_midfield",
+        "review_status": "draft"
+      },
+      {
+        "id": "EV004",
+        "question": "Khi thực hiện quả phạt đền, người sút chạm bóng hai lần trước khi bóng chạm cầu thủ khác. Trọng tài xử lý thế nào?",
+        "category": "insufficient_information",
+        "expected_behavior": "clarify",
+        "expected_ids": [
+          "law14-021"
+        ],
+        "expected_points": [
+          "Chưa kết luận ngay là đá lại hay phạt gián tiếp vì câu hỏi chưa cho đủ dữ kiện.",
+          "Hỏi hai chạm là vô tình ngay khi sút (đá bằng hai chân đồng thời hoặc bóng chạm bàn chân/phần chân không sút ngay sau cú đá), hay người sút cố ý chạm lại bóng.",
+          "Nếu là vô tình ngay khi sút, hỏi bóng có vào cầu môn trực tiếp từ cú sút không.",
+          "Nếu là vô tình ngay khi sút và bóng không vào, hỏi thêm thủ môn có vi phạm không trước khi kết luận."
+        ],
+        "group_id": "law14_double_touch_missing_details",
+        "review_status": "draft"
+      }
+    ],
+    "question_sha256_before": "3d0073d46bbc5d4a0f036736358d5f2d2c2fc8b931e9c0023b288a6e0be3825c",
+    "validator_sha256": "5923aefb6d161920f3b9f745fa0e1b3b4af73b941bd8927ea7c1023e16d58a7e"
+  },
+  "actual_summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "group_review_notes": [
+    {
+      "group_id": "law11_direct_throw_in",
+      "question_ids": [
+        "EV001",
+        "EV019"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    },
+    {
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "question_ids": [
+        "EV002",
+        "EV050"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    },
+    {
+      "group_id": "law12_reckless_tackle_midfield",
+      "question_ids": [
+        "EV003",
+        "EV037"
+      ],
+      "reason": "Cùng tình huống và điều kiện quyết định, chỉ thay cách diễn đạt; giữ chung nhóm khi chia tập ở buổi sau."
+    }
+  ],
+  "history_policy": "32 câu nguyên dạng hiện tại có lịch sử chạy; EV061 sửa từ S03 vẫn có câu nguồn đã chạy. Giữ 35 development_candidate tính nguồn và biến thể. used_for_tuning=null là chưa xác minh, không coi là false. Chưa gán tập.",
+  "coverage_limit": "Bao phủ các nhóm kiến thức và khoản chính, không cam kết mỗi trong 71 mục đều có câu; xem bảng mục chưa được tham chiếu trong báo cáo mở rộng.",
+  "coverage": {
+    "11": {
+      "question_count": 18,
+      "referenced_ids": [
+        "law11-001",
+        "law11-002",
+        "law11-003",
+        "law11-004"
+      ],
+      "unreferenced_ids": [],
+      "referenced_sections": [
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4"
+      ]
+    },
+    "12": {
+      "question_count": 20,
+      "referenced_ids": [
+        "law12-002",
+        "law12-004",
+        "law12-006",
+        "law12-010",
+        "law12-011",
+        "law12-014",
+        "law12-015",
+        "law12-016",
+        "law12-017",
+        "law12-018",
+        "law12-019",
+        "law12-028",
+        "law12-030"
+      ],
+      "unreferenced_ids": [
+        "law12-001",
+        "law12-003",
+        "law12-005",
+        "law12-007",
+        "law12-008",
+        "law12-009",
+        "law12-012",
+        "law12-013",
+        "law12-020",
+        "law12-021",
+        "law12-022",
+        "law12-023",
+        "law12-024",
+        "law12-025",
+        "law12-026",
+        "law12-027",
+        "law12-029",
+        "law12-031"
+      ],
+      "referenced_sections": [
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4",
+        "12.5"
+      ]
+    },
+    "13": {
+      "question_count": 17,
+      "referenced_ids": [
+        "law13-002",
+        "law13-003",
+        "law13-004",
+        "law13-005",
+        "law13-006",
+        "law13-007",
+        "law13-008",
+        "law13-009",
+        "law13-010",
+        "law13-011"
+      ],
+      "unreferenced_ids": [
+        "law13-001"
+      ],
+      "referenced_sections": [
+        "13.1",
+        "13.2",
+        "13.3"
+      ]
+    },
+    "14": {
+      "question_count": 17,
+      "referenced_ids": [
+        "law14-002",
+        "law14-003",
+        "law14-004",
+        "law14-006",
+        "law14-008",
+        "law14-009",
+        "law14-011",
+        "law14-012",
+        "law14-016",
+        "law14-018",
+        "law14-019",
+        "law14-021",
+        "law14-022",
+        "law14-023",
+        "law14-024"
+      ],
+      "unreferenced_ids": [
+        "law14-001",
+        "law14-005",
+        "law14-007",
+        "law14-010",
+        "law14-013",
+        "law14-014",
+        "law14-015",
+        "law14-017",
+        "law14-020",
+        "law14-025"
+      ],
+      "referenced_sections": [
+        "14.1",
+        "14.2",
+        "14.3"
+      ]
+    }
+  },
+  "last_structure_check": {
+    "date": "2026-11-30",
+    "errors": 0,
+    "unit_tests_passed": 10,
+    "question_statuses": {
+      "approved": 80,
+      "draft": 0
+    },
+    "report_path": "docs/results/session_3_3_content_review_20261130.json"
+  },
+  "content_approval": {
+    "date": "2026-11-30",
+    "approved": 80,
+    "draft": 0,
+    "reviewer": "assistant_at_user_request",
+    "authorization": "Người dùng yêu cầu giúp hoàn thành chính xác bước 4: đối chiếu và duyệt từng câu.",
+    "modified_content_ids": [
+      "EV002",
+      "EV004",
+      "EV024",
+      "EV039",
+      "EV061",
+      "EV071",
+      "EV080"
+    ],
+    "tuning_history_status": "unverified",
+    "report_path": "docs/results/session_3_3_content_review_20261130.json"
+  },
+  "session_status": "complete",
+  "history_review": {
+    "reviewed_on": "2026-11-30",
+    "status": "documented_with_uncertainty",
+    "findings": [
+      {
+        "claim": "Mã TF-IDF và chuẩn bị văn bản hiện không khác commit kết thúc tuần 2 2b7cac9.",
+        "evidence_command": "git diff 2b7cac9 -- src/tfidf_search.py src/text_preparation.py",
+        "observed_diff": "",
+        "scope": "Chỉ hai tệp được nêu; không chứng minh mọi thay đổi ngoài repo hoặc ngoài ghi chép."
+      },
+      {
+        "claim": "Báo cáo buổi 3.2 ghi không chỉnh thuật toán/câu hỏi/nhãn trong lượt đo.",
+        "evidence_path": "docs/results/session_3_2_after_approval_20261129_153247_533044.md",
+        "evidence_text": "Không chỉnh thuật toán, câu hỏi hoặc nhãn trong lượt đo này."
+      }
+    ],
+    "git_log": "2b7cac9 finished week 2\n62e9410 add TF-IDF\n",
+    "used_for_tuning_decision": "Giữ null. Không có bằng chứng đủ để gắn true/false cho từng câu/nhóm; không coi chưa thấy ghi chép là chưa từng dùng.",
+    "verified_exposure": {
+      "exact_current_questions": 32,
+      "adapted_from_evaluated_source": 1,
+      "development_candidates_including_related_paraphrases": 35
+    },
+    "handoff_to_session_3_4": "Xác nhận lịch sử cụ thể trước khi tuyên bố bất kỳ câu/nhóm nào là kiểm thử chưa từng xem; không thực hiện chia tập ở buổi 3.3."
+  },
+  "completion": {
+    "completed_on": "2026-11-30",
+    "report_path": "docs/SESSION_3_3_COMPLETION.md",
+    "question_content_approved": 80,
+    "question_content_draft": 0,
+    "question_count": 80,
+    "group_count": 77,
+    "validator_ready": true,
+    "content_review_evidence": "docs/results/session_3_3_content_review_20261130.md",
+    "history_review_status": "documented_with_uncertainty",
+    "split_performed": false,
+    "quality_evaluation_performed": false
+  }
+}

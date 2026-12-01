@@ -1,0 +1,106 @@
+{
+  "completed_on": "2026-11-30",
+  "step": "3.4 bước 3",
+  "authorization_message": "hoàn thiện bước 3 cho tôi",
+  "status": "implemented_and_verified_in_memory",
+  "environment": "Conda ml_env",
+  "source_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d"
+  },
+  "implementation": {
+    "path": "split_questions_exercise.py",
+    "sha256": "f839c9a68d7717bc28268a03c3973aae1c44036a91386806f26234b109675983",
+    "functions": [
+      "group_questions",
+      "assign_groups",
+      "check_disjoint"
+    ]
+  },
+  "tests": {
+    "path": "tests/test_split_questions.py",
+    "sha256": "b76b4a5402659f95146e60fbcefc08b49f1b7327200ec89666152fd0ab0b0554",
+    "command": "python -m unittest discover -s tests -p test_split_questions.py -v",
+    "exit_code": 0,
+    "tests_run": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  "preview": {
+    "command": "python split_questions_exercise.py",
+    "exit_code": 0,
+    "summary": {
+      "development": {
+        "total": 40,
+        "review_status": {
+          "approved": 40
+        },
+        "category": {
+          "exception": 10,
+          "application": 12,
+          "knowledge": 15,
+          "insufficient_information": 2,
+          "out_of_scope": 1
+        },
+        "expected_behavior": {
+          "answer": 37,
+          "clarify": 2,
+          "out_of_scope": 1
+        },
+        "laws_by_expected_ids": {
+          "11": 17,
+          "12": 16,
+          "13": 3,
+          "14": 3
+        },
+        "no_resolved_law_reference": 1,
+        "group_count": 38
+      },
+      "test_final": {
+        "total": 40,
+        "review_status": {
+          "approved": 40
+        },
+        "category": {
+          "insufficient_information": 10,
+          "application": 13,
+          "knowledge": 5,
+          "exception": 5,
+          "out_of_scope": 7
+        },
+        "expected_behavior": {
+          "clarify": 10,
+          "answer": 23,
+          "out_of_scope": 7
+        },
+        "laws_by_expected_ids": {
+          "11": 1,
+          "12": 4,
+          "13": 14,
+          "14": 14
+        },
+        "no_resolved_law_reference": 7,
+        "group_count": 39
+      }
+    },
+    "input_group_count": 77,
+    "forced_group_count": 33,
+    "forced_question_count": 35,
+    "overlapping_ids": [],
+    "overlapping_group_ids": [],
+    "question_coverage_matches_source": true,
+    "repeatable_with_reversed_input": true
+  },
+  "dataset_split_files_created": false,
+  "retrieval_run": false,
+  "test_final_queried": false,
+  "limitations": [
+    "35 câu thuộc 33 nhóm đã dùng/xem hoặc biến thể đã biết vào phát triển. Trợ lý đã chọn mục tiêu 40/40 theo yêu cầu giúp hoàn thành bước 1; chưa tạo hai tập.",
+    "Nếu giữ bộ 80 hiện tại và đưa hết nhóm đã xem vào phát triển, kiểm tra Điều 11 chỉ còn clarify, không có answer mới về Điều 11.",
+    "Giữ năm nhóm bổ sung đã ghi để thêm loại/phạm vi; dự báo hai tập đủ năm nhóm câu hỏi. Đây là kiểm tra phương án, chưa phải kết quả chạy code chia.",
+    "Lịch sử dùng để điều chỉnh chưa xác minh; các câu mới được người dùng chỉ ra là đã dùng phải bổ sung nhóm bắt buộc phát triển.",
+    "review_status approved hiện có là kết quả đối chiếu được giao ở buổi trước; chưa thay cho yêu cầu người dùng xác nhận nhãn/đáp án và phương án ở buổi 3.4."
+  ],
+  "next_step": "Bước 4: lưu hai tập và manifest bằng --write, kiểm tra lại các tệp đã lưu; sau đó bước 5 chỉ chạy tập phát triển."
+}

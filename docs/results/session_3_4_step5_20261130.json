@@ -1,0 +1,129 @@
+{
+  "completed_on": "2026-11-30",
+  "step": "3.4 bước 5",
+  "status": "complete",
+  "session_3_4_status": "complete_with_documented_limitations",
+  "authorization_message": "hoàn thành bước 5 chính xác cho tôi",
+  "runtime": {
+    "environment": "Conda ml_env",
+    "python_executable": "C:\\Users\\Lenovo\\miniconda3\\envs\\ml_env\\python.exe",
+    "python_version": "3.11.16",
+    "scikit_learn_version": "1.9.1",
+    "entry_command": "python dev_retrieval_demo.py",
+    "exit_code": 0,
+    "pre_run_verify_exit_code": 0
+  },
+  "artifacts": {
+    "raw_results": {
+      "path": "docs/results/development/session_3_4_dev_20261130_223635_065436.json",
+      "sha256": "69f4d47e8cc10907df5ca97bb6b9b8acb09e6d583890597ef3cc1b91e0fbbb9f"
+    },
+    "search_trace": {
+      "path": "docs/results/development/session_3_4_dev_20261130_223635_065436_trace.json",
+      "sha256": "ee1011f90ea8aad20a704b185415f38746d98dbc5255a1223229a56dfc34bce3"
+    },
+    "independent_verification_and_diagnostics": {
+      "path": "docs/results/development/session_3_4_dev_20261130_223635_065436_analysis.json",
+      "sha256": "3f7aa61e03772fa31905bc110f25eecef7d5280acd0ba66aaa7964b0a714b94f"
+    }
+  },
+  "development_question_count": 40,
+  "answer_question_count": 37,
+  "behavior_cases_not_scored": [
+    {
+      "id": "EV020",
+      "behavior": "clarify",
+      "reason": "Không chấm hành vi này bằng Hit@3 của bộ tìm kiếm."
+    },
+    {
+      "id": "EV038",
+      "behavior": "clarify",
+      "reason": "Không chấm hành vi này bằng Hit@3 của bộ tìm kiếm."
+    },
+    {
+      "id": "EV073",
+      "behavior": "out_of_scope",
+      "reason": "Không chấm hành vi này bằng Hit@3 của bộ tìm kiếm."
+    }
+  ],
+  "summary_answer_only": {
+    "total": 37,
+    "evaluated": 37,
+    "skipped": 0,
+    "hits": 36,
+    "hit_at_3": 0.972972972972973
+  },
+  "top1_hit_count": 30,
+  "top1_denominator": 37,
+  "missed_question_ids": [
+    "EV008"
+  ],
+  "per_law_answer": {
+    "11": {
+      "total": 16,
+      "hits": 15
+    },
+    "12": {
+      "total": 15,
+      "hits": 15
+    },
+    "13": {
+      "total": 3,
+      "hits": 3
+    },
+    "14": {
+      "total": 3,
+      "hits": 3
+    }
+  },
+  "checks": {
+    "ordinary_search_calls": 37,
+    "search_calls_match_development_answer_ids": true,
+    "independent_rows_checked": 37,
+    "top3_results_checked": 111,
+    "ranking_positive_and_descending": true,
+    "ids_sections_urls_editions_and_content_match_rules": true,
+    "hit_values_recomputed_from_ids": true,
+    "all_source_plan_split_and_search_code_hashes_unchanged": true,
+    "test_final_queried": false
+  },
+  "diagnostic_analysis": {
+    "question_id": "EV008",
+    "expected_id": "law11-004",
+    "expected_rank": 4,
+    "expected_score": 0.34604014009719364,
+    "top3_ids": [
+      "law11-001",
+      "law13-004",
+      "law11-002"
+    ],
+    "additional_computation": "Phân tích đóng góp TF-IDF riêng câu phát triển EV008, cùng cấu hình và dữ liệu; không dùng câu cuối kỳ.",
+    "observation": "Từ vị, việt, trí và các từ chung tạo điểm cao cho các đoạn về vị trí. Đoạn cần tìm law11-004 ở hạng 4 nên không đạt Hit@3.",
+    "algorithm_changed": false,
+    "labels_changed": false
+  },
+  "protected_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "data/evaluation/split_plan.json": "1848c5365e0e866b69660dd1040c4de3fc2afd1f547f2146e642eb7b2c5e22e7",
+    "data/evaluation/splits/session_3_4_v1/development.json": "e84b1684fded64a07fff7d689c9d79579c92bf0cd51538e94191bd6d237f59d5",
+    "data/evaluation/splits/session_3_4_v1/source_questions.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/evaluation/splits/session_3_4_v1/split_manifest.json": "c40a49a06cf331a53aef4e510a8c863f630c4e64c3287b5f06a2cd18739e8ffa",
+    "data/evaluation/splits/session_3_4_v1/test_final.json": "f34595af27e78b27cc491873d793b680f9ad50c28af99974a04a0f7d9d1fde9e",
+    "src/tfidf_search.py": "67a3f0740f500b7b4872759667381a1b450018298e51a8ca8a343a631d5444a3",
+    "src/text_preparation.py": "daa214e1ca671ff14f6405f3f35b658cafd8e1d74e3cbbd2f1c3b75392f7830a",
+    "evaluate_retrieval.py": "764e8d0edd7cec9b1a840dce6bc3715dc85410e3856c07688ed28e3b5f4ce42d",
+    "dev_retrieval_demo.py": "949c18225f9bd2f722805e7d2a1e89a6d6482ea981861cde30ccb41437d920c3"
+  },
+  "limitations": [
+    "Chỉ đo truy hồi ID trên 37 answer của tập phát triển, không phải chất lượng câu trả lời hay kết quả cuối kỳ.",
+    "Hai clarify và một ngoài phạm vi chưa được chấm hành vi.",
+    "Phát triển chứa nhóm đã từng dùng, nên không suy tỷ lệ này thành khả năng tổng quát hóa.",
+    "Tập cuối kỳ chưa truy vấn trong buổi này; Điều 11 trong tập cuối kỳ không có answer mới.",
+    "Lịch sử used_for_tuning chưa xác minh toàn bộ, vẫn giữ hồ sơ và chính sách đã chốt."
+  ],
+  "data_or_search_algorithm_modified": false,
+  "split_or_frozen_plan_modified": false,
+  "next_step": "Giữ kết quả phát triển làm mốc; chỉ thử cải thiện trên phát triển khi được giao. Dành đánh giá test_final cho tuần 7."
+}

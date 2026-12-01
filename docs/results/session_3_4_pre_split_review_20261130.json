@@ -1,0 +1,1368 @@
+{
+  "reviewed_on": "2026-11-30",
+  "source_question_count": 80,
+  "source_review_status": {
+    "approved": 80
+  },
+  "user_confirmed_for_session_3_4": 0,
+  "questions_sha256": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+  "rules_sha256": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+  "structure_and_reference_errors": [],
+  "prior_content_review_matches_source_hash": true,
+  "all_referenced_original_texts_match_review_hashes": true,
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "forced_development": {
+    "group_count": 33,
+    "question_count": 35,
+    "question_ids": [
+      "EV001",
+      "EV002",
+      "EV005",
+      "EV006",
+      "EV007",
+      "EV008",
+      "EV009",
+      "EV010",
+      "EV011",
+      "EV012",
+      "EV013",
+      "EV014",
+      "EV015",
+      "EV016",
+      "EV017",
+      "EV018",
+      "EV019",
+      "EV022",
+      "EV023",
+      "EV024",
+      "EV025",
+      "EV026",
+      "EV027",
+      "EV028",
+      "EV029",
+      "EV030",
+      "EV031",
+      "EV032",
+      "EV033",
+      "EV034",
+      "EV035",
+      "EV036",
+      "EV050",
+      "EV058",
+      "EV061"
+    ]
+  },
+  "unseen_law11_answer_questions": [],
+  "proposed_targets": {
+    "development": 40,
+    "test_final": 40
+  },
+  "limitations": [
+    "Có 35 câu thuộc 33 nhóm đã dùng/xem hoặc biến thể, lớn hơn mục tiêu 30 phát triển. Đề xuất 40/40, chưa được xác nhận.",
+    "Nếu giữ bộ 80 hiện tại và đưa hết nhóm đã xem vào phát triển, kiểm tra Điều 11 chỉ còn clarify, không có answer mới về Điều 11.",
+    "Đề xuất thêm một clarify và một out_of_scope vào phát triển để cả hai tập có đủ năm loại khi có thể; danh sách bổ sung hiện có 5 nhóm, không phải kết quả chia.",
+    "Lịch sử dùng để điều chỉnh chưa xác minh; các câu mới được người dùng chỉ ra là đã dùng phải bổ sung nhóm bắt buộc phát triển.",
+    "review_status approved hiện có là kết quả đối chiếu được giao ở buổi trước; chưa thay cho yêu cầu người dùng xác nhận nhãn/đáp án và phương án ở buổi 3.4."
+  ],
+  "split_created": false,
+  "retrieval_run": false,
+  "review_items": [
+    {
+      "id": "EV001",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Ngoại lệ đúng cho nhận trực tiếp từ ném biên; không suy rộng sang đường chuyền sau đó.",
+      "prior_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ]
+    },
+    {
+      "id": "EV002",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Thu gọn ý đáp án về đúng hai kết quả cần hỏi: không bàn và phát bóng cầu môn.",
+      "prior_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ]
+    },
+    {
+      "id": "EV003",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đủ dữ kiện bóng trong cuộc, tiếp xúc giữa sân và liều lĩnh; đúng phạt trực tiếp, thẻ vàng.",
+      "prior_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ]
+    },
+    {
+      "id": "EV004",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ hỏi thêm vô tình/cố ý, bàn thắng, thủ môn; bổ sung hỏi bộ phận chạm lại nếu cố ý.",
+      "prior_evidence": [
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ]
+    },
+    {
+      "id": "EV005",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ cả nửa sân, so với bóng và đối phương thứ hai, bộ phận cơ thể và ngang hàng.",
+      "prior_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "edition": "2026/27",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ]
+    },
+    {
+      "id": "EV006",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Mốc tiếp xúc đầu, ngoại lệ thủ môn ném dùng tiếp xúc cuối được giữ.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV007",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Dấu hiệu kiểm soát dùng khi phù hợp, không coi chuyền hỏng tự xóa chủ động chơi bóng.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV008",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng phạt gián tiếp tại nơi hành vi xảy ra, kể cả nửa sân người phạm.",
+      "prior_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ]
+    },
+    {
+      "id": "EV009",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đủ ba ngoại lệ phát bóng cầu môn, ném biên, phạt góc; cùng điều kiện nhận trực tiếp.",
+      "prior_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ]
+    },
+    {
+      "id": "EV010",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Ngang hàng đối phương thứ hai thì không ở vị trí việt vị, không chỉ xét nửa sân.",
+      "prior_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "edition": "2026/27",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ]
+    },
+    {
+      "id": "EV011",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Không xét tay/cánh tay; giữ ranh giới ngang đáy nách.",
+      "prior_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "edition": "2026/27",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        }
+      ]
+    },
+    {
+      "id": "EV012",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Không chạm bóng vẫn có thể phạt khi che rõ tầm nhìn và cản khả năng chơi bóng.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV013",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chủ động chuyền hỏng khác đổi hướng/cứu thua; ngoại lệ cứu thua vẫn được giữ.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV014",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ hai mốc chấm dứt quy ước hậu vệ ngoài sân và cảnh cáo nếu cố ý rời sân.",
+      "prior_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ]
+    },
+    {
+      "id": "EV015",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Phạt góc nhận trực tiếp là ngoại lệ; không suy sang bóng đồng đội chuyền tiếp.",
+      "prior_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ]
+    },
+    {
+      "id": "EV016",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Phát bóng cầu môn nhận trực tiếp là ngoại lệ, không phải mọi lần thủ môn đưa bóng lên.",
+      "prior_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ]
+    },
+    {
+      "id": "EV017",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng điểm tiếp xúc cuối khi thủ môn ném bóng.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV018",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đứng yên trong cầu môn không tự là lỗi; giữ ngoại lệ việt vị/lỗi Điều 12.",
+      "prior_evidence": [
+        {
+          "id": "law11-004",
+          "section": "11.4",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25ea695fe5815cf3f9a84c3e08dc804be90fed488d26a2215c832a64a2954bcc"
+        }
+      ]
+    },
+    {
+      "id": "EV019",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cùng tình huống và điều kiện với EV001, giữ chung nhóm.",
+      "prior_evidence": [
+        {
+          "id": "law11-003",
+          "section": "11.3",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#no-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "1f9ea1163584c370b993245edfb845b08bf57b53c697a218fd7fe807473d11b9"
+        }
+      ]
+    },
+    {
+      "id": "EV020",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Thiếu so sánh với bóng/đối phương thứ hai và tham gia tích cực, phải hỏi thêm.",
+      "prior_evidence": [
+        {
+          "id": "law11-001",
+          "section": "11.1",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-position",
+          "edition": "2026/27",
+          "original_text_sha256": "dcec00031f0822a06921ddc3c35f5a944ff7cb2e7332b6a59501549ae43a9570"
+        },
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV021",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chạm hậu vệ chưa đủ kết luận; hỏi chủ động chơi, đổi hướng, cứu thua và mốc việt vị.",
+      "prior_evidence": [
+        {
+          "id": "law11-002",
+          "section": "11.2",
+          "source_url": "https://www.theifab.com/laws/latest/offside/#offside-offence",
+          "edition": "2026/27",
+          "original_text_sha256": "089253e8b57422f86531a1121bd5e4d1a5ecca36a7cf84ef4e1b35da4487792b"
+        }
+      ]
+    },
+    {
+      "id": "EV022",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Phân biệt bất cẩn không kỷ luật riêng, liều lĩnh thẻ vàng, lực quá mức thẻ đỏ.",
+      "prior_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ]
+    },
+    {
+      "id": "EV023",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ vị trí trong khu phạt đền, đồng đội cố ý đá về và ngoại lệ rõ ràng cố đá.",
+      "prior_evidence": [
+        {
+          "id": "law12-010",
+          "section": "12.2",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8f29ab4ac9d16dc204a693d90e439c2656912c763c6e2d0076077ef1c7f0aa18"
+        }
+      ]
+    },
+    {
+      "id": "EV024",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng quá tám giây/phạt góc; bỏ tham chiếu luật cũ không cần thiết, phân biệt đếm năm giây cuối.",
+      "prior_evidence": [
+        {
+          "id": "law12-011",
+          "section": "12.3",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#corner-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "bea9f212851b8fb7b2d3ae0d060c288480563a449cf43cf0975e2a3fd0e8545d"
+        }
+      ]
+    },
+    {
+      "id": "EV025",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Các hành vi ăn mừng thẻ vàng và điều kiện bàn bị từ chối/rời sân được giữ.",
+      "prior_evidence": [
+        {
+          "id": "law12-018",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "bebaa397dfec60b12005350fe7c8da8d24881e3a7019fbef67e33c20bcca1030"
+        }
+      ]
+    },
+    {
+      "id": "EV026",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giày đang cầm là đồ vật, không là bàn chân; quả phạt trực tiếp hoặc phạt đền theo trường hợp.",
+      "prior_evidence": [
+        {
+          "id": "law12-030",
+          "section": "12.5",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct",
+          "edition": "2026/27",
+          "original_text_sha256": "9c46fe26cc9f18da7966ed2c2a372bc69710a08fe0fa505059bea2be41f78319"
+        }
+      ]
+    },
+    {
+      "id": "EV027",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chạm tay không tự thành lỗi; giữ tư thế, chuyển động và ngoại lệ ghi bàn từ tay chính mình.",
+      "prior_evidence": [
+        {
+          "id": "law12-004",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "d8c7a142c7777f1b8b7fba2cb066525018effdef42246d908b3c962f917bdc97"
+        }
+      ]
+    },
+    {
+      "id": "EV028",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đá cắt kéo chỉ được phép nếu không nguy hiểm; phân biệt lỗi có/không tiếp xúc.",
+      "prior_evidence": [
+        {
+          "id": "law12-006",
+          "section": "12.2",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "d445c6ec3bf9c95276d3774f2a82d85d56f04a9355663d036ff1a459f07302c3"
+        }
+      ]
+    },
+    {
+      "id": "EV029",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Thẻ vàng vì lời nói gây mất tập trung, không suy mọi lời nói đều vi phạm.",
+      "prior_evidence": [
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        }
+      ]
+    },
+    {
+      "id": "EV030",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Mang bóng đi trì hoãn quá mức đúng diện cảnh cáo; không dùng phần ví dụ bị gạch bỏ.",
+      "prior_evidence": [
+        {
+          "id": "law12-016",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "a78c79b060d92b49af8968a9b63e3ff92833d604dc73258690738a53662482bd"
+        }
+      ]
+    },
+    {
+      "id": "EV031",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng thả bóng khi cầu thủ trong sân phạm lỗi với tác nhân ngoài cuộc, không tự áp ngoại lệ rời sân.",
+      "prior_evidence": [
+        {
+          "id": "law12-028",
+          "section": "12.5",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#restart-of-play-after-fouls-and-misconduct",
+          "edition": "2026/27",
+          "original_text_sha256": "51352f24819b870c032de6091fa1ac1a12605768ba79274a4e79ee4b0c7f9c6a"
+        }
+      ]
+    },
+    {
+      "id": "EV032",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ ngoại lệ rõ ràng cố đá bóng; không áp miễn cho mọi lần chạm lại sau bắt đầu lại.",
+      "prior_evidence": [
+        {
+          "id": "law12-010",
+          "section": "12.2",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#indirect-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8f29ab4ac9d16dc204a693d90e439c2656912c763c6e2d0076077ef1c7f0aa18"
+        }
+      ]
+    },
+    {
+      "id": "EV033",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cởi áo ăn mừng vẫn thẻ vàng khi bàn bị từ chối.",
+      "prior_evidence": [
+        {
+          "id": "law12-018",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "bebaa397dfec60b12005350fe7c8da8d24881e3a7019fbef67e33c20bcca1030"
+        }
+      ]
+    },
+    {
+      "id": "EV034",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ DOGSO cố chơi/tranh bóng, giữ/kéo/đẩy, cố ý và không cố ý dùng tay.",
+      "prior_evidence": [
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        }
+      ]
+    },
+    {
+      "id": "EV035",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ điều kiện lợi thế dẫn đến bàn; không khôi phục cảnh cáo đã bị xóa trong 2026/27.",
+      "prior_evidence": [
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        },
+        {
+          "id": "law12-014",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "666a271c14f343755e2d5400e1462c65f88845400b40b0f6d9e59b50438e40df"
+        }
+      ]
+    },
+    {
+      "id": "EV036",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Lỗi giữ tiếp diễn vào khu phạt đền thì phạt đền, không chỉ xét điểm bắt đầu.",
+      "prior_evidence": [
+        {
+          "id": "law12-015",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "6d920f6fd4924e735c3222ee80d2868bd72242746b339c80bb121fd89df73553"
+        }
+      ]
+    },
+    {
+      "id": "EV037",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cùng tình huống EV003, cùng dữ kiện và kết quả, giữ chung nhóm.",
+      "prior_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        }
+      ]
+    },
+    {
+      "id": "EV038",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Phải hỏi vị trí, người chạm, bóng trong cuộc, tư thế và nhánh ghi bàn khi liên quan.",
+      "prior_evidence": [
+        {
+          "id": "law12-004",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "d8c7a142c7777f1b8b7fba2cb066525018effdef42246d908b3c962f917bdc97"
+        }
+      ]
+    },
+    {
+      "id": "EV039",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bổ sung mục đích chiến thuật, lợi thế/phạt đền và căn cứ 12.4, tránh chỉ phân loại mức độ xoạc.",
+      "prior_evidence": [
+        {
+          "id": "law12-002",
+          "section": "12.1",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#direct-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "8394f6e289635c14e662244c884da9be28afa791b2fce91a7c1a7648a161cd26"
+        },
+        {
+          "id": "law12-017",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "490bb65b8d990fbbd90df93f18957593c6ccb29c6d595fdc5fdc6b2ef601892a"
+        },
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        },
+        {
+          "id": "law12-014",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "666a271c14f343755e2d5400e1462c65f88845400b40b0f6d9e59b50438e40df"
+        }
+      ]
+    },
+    {
+      "id": "EV040",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ tính chất giao tiếp và tùy chọn giải đấu; không tự phạt đỏ mọi lần che miệng.",
+      "prior_evidence": [
+        {
+          "id": "law12-019",
+          "section": "12.4",
+          "source_url": "https://www.theifab.com/laws/latest/fouls-and-misconduct/#disciplinary-action",
+          "edition": "2026/27",
+          "original_text_sha256": "940576dd7ff34863147f8f4f4a5bb9c0e419f3339665085b2b1f9b8331291900"
+        }
+      ]
+    },
+    {
+      "id": "EV041",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng giơ tay qua đầu và các mốc kết thúc tín hiệu.",
+      "prior_evidence": [
+        {
+          "id": "law13-002",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "a8865dbcab1a3be310f4413897ab29b426e47c5b641b781b4a0c0b89f10c55e5"
+        }
+      ]
+    },
+    {
+      "id": "EV042",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đủ vị trí thông thường, khu cầu môn, ra/vào sân, đường biên và ngoại lệ phạt đền.",
+      "prior_evidence": [
+        {
+          "id": "law13-004",
+          "section": "13.2",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "b9f0b627bb84a84c5aeac73542f9786faf74a45d28878b27fb60b3fbfd96b065"
+        }
+      ]
+    },
+    {
+      "id": "EV043",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bóng đứng yên, được đá và di chuyển rõ; giữ điều kiện không chạm lại.",
+      "prior_evidence": [
+        {
+          "id": "law13-005",
+          "section": "13.2",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "cffb1345da92fe3d9f340576519b0bcf7dd250424791aa7b896d85978dd530c5"
+        }
+      ]
+    },
+    {
+      "id": "EV044",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Hàng rào ít nhất ba người, 1 m đến bóng vào cuộc và chế tài đúng.",
+      "prior_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ]
+    },
+    {
+      "id": "EV045",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Quả phạt trực tiếp hợp lệ vào cầu môn đối phương thì công nhận bàn.",
+      "prior_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ]
+    },
+    {
+      "id": "EV046",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bóng đi thẳng vào cầu môn mình từ quả phạt thì đối phương phạt góc.",
+      "prior_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ]
+    },
+    {
+      "id": "EV047",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bốn người hàng rào, cầu thủ tấn công dưới 1 m lúc đá: phạt gián tiếp.",
+      "prior_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ]
+    },
+    {
+      "id": "EV048",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chạm lại bằng chân sau vào cuộc, trước cầu thủ khác: phạt gián tiếp, chỉ chấm bắt đầu lại.",
+      "prior_evidence": [
+        {
+          "id": "law13-011",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "29cdc37d1213cc44f26bdf6d11030c7751b2851ad305526fe74497bf3a0609a3"
+        }
+      ]
+    },
+    {
+      "id": "EV049",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bốc bóng đồng thời bằng hai chân được phép khi quả phạt đúng cách.",
+      "prior_evidence": [
+        {
+          "id": "law13-008",
+          "section": "13.2",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "03d07f657b0c5f8418328f5d1b107c8382a24f18bf80e63f2435263d76a45b6e"
+        }
+      ]
+    },
+    {
+      "id": "EV050",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cùng tình huống EV002, không bàn và phát bóng cầu môn; giữ chung nhóm.",
+      "prior_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ]
+    },
+    {
+      "id": "EV051",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ ngoại lệ đối phương đứng trên đường cầu môn mình giữa hai cột, không bắt buộc 9,15 m.",
+      "prior_evidence": [
+        {
+          "id": "law13-006",
+          "section": "13.2",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "867e906a82ce507c42a4bbb0306b8d79beb6fd66a50842507441c2da591c5adc"
+        }
+      ]
+    },
+    {
+      "id": "EV052",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chủ động đá nhanh bị chặn khác cố ý ngăn đá nhanh, kết quả tiếp tục đúng.",
+      "prior_evidence": [
+        {
+          "id": "law13-009",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "8b09d698173da4c202ddb921c4d93ccd09f9080e859c38fdd6a6ab2f6d947375"
+        }
+      ]
+    },
+    {
+      "id": "EV053",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đối phương chưa kịp rời khu phạt đền, không chạm/tranh trước vào cuộc: cho tiếp tục.",
+      "prior_evidence": [
+        {
+          "id": "law13-010",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "057176f53d68286e598e117cabd2e76dffc4bed6dd0775d866e33b566238305d"
+        }
+      ]
+    },
+    {
+      "id": "EV054",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cần hỏi loại quả phạt, cầu môn nào, chạm cầu thủ khác và lỗi khác liên quan.",
+      "prior_evidence": [
+        {
+          "id": "law13-003",
+          "section": "13.1",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#types-of-free-kick",
+          "edition": "2026/27",
+          "original_text_sha256": "3d7c2cd676fd196237511c8a4e2c7adb0762cc9854c0c1098d97c25d187720e6"
+        }
+      ]
+    },
+    {
+      "id": "EV055",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cần hỏi số người hàng rào, khoảng cách và mốc vào cuộc, không suy từ gần.",
+      "prior_evidence": [
+        {
+          "id": "law13-007",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "fee08bb0180db408f086decb26423a32947e076f75193c385f55dd0df8a8b9c1"
+        }
+      ]
+    },
+    {
+      "id": "EV056",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cần hỏi đã vào cuộc/chạm cầu thủ khác, bộ phận và vị trí lỗi, có phải thủ môn.",
+      "prior_evidence": [
+        {
+          "id": "law13-011",
+          "section": "13.3",
+          "source_url": "https://www.theifab.com/laws/latest/free-kicks/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "29cdc37d1213cc44f26bdf6d11030c7751b2851ad305526fe74497bf3a0609a3"
+        }
+      ]
+    },
+    {
+      "id": "EV057",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đủ bốn điều kiện vị trí cầu thủ khác và tín hiệu trọng tài.",
+      "prior_evidence": [
+        {
+          "id": "law14-004",
+          "section": "14.1",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "bb4906e270bb28085b8047400db01bb934eadbc6ed3f75b5ba3610692172bafe"
+        }
+      ]
+    },
+    {
+      "id": "EV058",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ít nhất một phần một bàn chân tại lúc đá, không đòi cả hai chân phải chạm vạch.",
+      "prior_evidence": [
+        {
+          "id": "law14-003",
+          "section": "14.1",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "f337ae876c8caf91abba65c0c20f1bd2806022c603117ca6e4d42de701ca44a7"
+        }
+      ]
+    },
+    {
+      "id": "EV059",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bóng đứng yên, một phần chạm/nhô trên tâm, cầu môn/lưới đứng yên, rõ người sút.",
+      "prior_evidence": [
+        {
+          "id": "law14-002",
+          "section": "14.1",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "82899cbc2b44c9c418de839ec6d651266db1b63b80f7dccdd056ceecfb8293e0"
+        }
+      ]
+    },
+    {
+      "id": "EV060",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giữ quy trình thêm thời gian riêng và mốc kết thúc, cùng điều kiện đá lại.",
+      "prior_evidence": [
+        {
+          "id": "law14-006",
+          "section": "14.1",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "2c7c6fd3d2a5b26b50f3e1abe72dbe1335b6f825cd41a9369165ea4663c8e992"
+        }
+      ]
+    },
+    {
+      "id": "EV061",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Sửa câu nêu rõ vô tình hai chân đồng thời và bóng vào trực tiếp, tránh suy từ hai chạm chung.",
+      "prior_evidence": [
+        {
+          "id": "law14-008",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "35f93fac13e169e24c65f0ea0629299c3e72bf49425401f04de86cd0db82c03c"
+        },
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ]
+    },
+    {
+      "id": "EV062",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Vào sớm bên tấn công có tác động thủ môn và bóng vào: đá lại, cả hai ID đủ căn cứ riêng.",
+      "prior_evidence": [
+        {
+          "id": "law14-016",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "9d1ec9945f0eede93a72fed2fc9ec4faa3463f93578df6d72230f9e4fe144c81"
+        },
+        {
+          "id": "law14-009",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "8f9834d7c028a8ef127e181548559a3eca3f6213d8df8d2d6c9c2efb81303a5e"
+        }
+      ]
+    },
+    {
+      "id": "EV063",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cả hai bên vào sớm đều có tác động, không lỗi nghiêm trọng hơn: đá lại.",
+      "prior_evidence": [
+        {
+          "id": "law14-018",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "97aab3f51d7d9d85db5fdd91b599a7a007bffe6ad0287052e60a4e481e2e029d"
+        }
+      ]
+    },
+    {
+      "id": "EV064",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Giả sút sau chạy đà: không bàn, phạt gián tiếp và thẻ vàng, cả hai ID đều đủ.",
+      "prior_evidence": [
+        {
+          "id": "law14-023",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "d5bb1fcc0d47a8924e6795d53a9e5ab3818b6a0f65efe24ce192216e4f2037eb"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ]
+    },
+    {
+      "id": "EV065",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Sai người sút: không bàn, phạt gián tiếp, vàng cho người thực sự sút sai.",
+      "prior_evidence": [
+        {
+          "id": "law14-024",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "8329d11d64e6f996c8047c3ee9a6a59e89304d6c716ef56c304a8e6328dd41a6"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ]
+    },
+    {
+      "id": "EV066",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đá ngược: phạt gián tiếp, không tự thêm thẻ vàng.",
+      "prior_evidence": [
+        {
+          "id": "law14-022",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "b635fc55f97f21f64621446526bee4172fe871dabb5854b60718775fde4d405a"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ]
+    },
+    {
+      "id": "EV067",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Vô tình hai chạm không bàn và thủ môn cùng vi phạm: giữ ngoại lệ đá lại của bảng.",
+      "prior_evidence": [
+        {
+          "id": "law14-021",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "c5e3ad3dc2c6728ec0d4c00d15b482c0f6f778a515ae745e3aecb4a50240be4b"
+        }
+      ]
+    },
+    {
+      "id": "EV068",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Thủ môn vi phạm nhưng sút hỏng không tác động rõ: không đá lại vì lỗi thủ môn.",
+      "prior_evidence": [
+        {
+          "id": "law14-019",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "f540c3ec099abd425af85bf65dda0d52d7753aba0bd2973510e0ed94b653df43"
+        },
+        {
+          "id": "law14-012",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "6f97dfbe1490b4d556a6a9916af4c06e8d83b462c1905e49913cad2717e3952b"
+        }
+      ]
+    },
+    {
+      "id": "EV069",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Chỉ tấn công vào sớm không tác động, bóng vào trực tiếp: công nhận bàn.",
+      "prior_evidence": [
+        {
+          "id": "law14-016",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "9d1ec9945f0eede93a72fed2fc9ec4faa3463f93578df6d72230f9e4fe144c81"
+        }
+      ]
+    },
+    {
+      "id": "EV070",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Cần hỏi bên nào vào sớm, tác động, bàn thắng và lỗi nghiêm trọng hơn.",
+      "prior_evidence": [
+        {
+          "id": "law14-018",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "97aab3f51d7d9d85db5fdd91b599a7a007bffe6ad0287052e60a4e481e2e029d"
+        }
+      ]
+    },
+    {
+      "id": "EV071",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Bổ sung mốc vị trí chân lúc đá và ID quy trình; giữ kết quả cú sút/tác động/lịch sử lỗi.",
+      "prior_evidence": [
+        {
+          "id": "law14-003",
+          "section": "14.1",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#procedure",
+          "edition": "2026/27",
+          "original_text_sha256": "f337ae876c8caf91abba65c0c20f1bd2806022c603117ca6e4d42de701ca44a7"
+        },
+        {
+          "id": "law14-019",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "f540c3ec099abd425af85bf65dda0d52d7753aba0bd2973510e0ed94b653df43"
+        },
+        {
+          "id": "law14-012",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "6f97dfbe1490b4d556a6a9916af4c06e8d83b462c1905e49913cad2717e3952b"
+        }
+      ]
+    },
+    {
+      "id": "EV072",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Phải hỏi giả động tác trong hay sau chạy đà, không tự kết luận từ động tác giả.",
+      "prior_evidence": [
+        {
+          "id": "law14-023",
+          "section": "14.3",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#summary-table",
+          "edition": "2026/27",
+          "original_text_sha256": "d5bb1fcc0d47a8924e6795d53a9e5ab3818b6a0f65efe24ce192216e4f2037eb"
+        },
+        {
+          "id": "law14-011",
+          "section": "14.2",
+          "source_url": "https://www.theifab.com/laws/latest/the-penalty-kick/#offences-and-sanctions",
+          "edition": "2026/27",
+          "original_text_sha256": "25510db08586be3a6d1b2a2959f9b663edc89fffec54812eef29d87b9fa104a3"
+        }
+      ]
+    },
+    {
+      "id": "EV073",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ngoài phạm vi: kích thước sân Điều 1, không tự cung cấp thông số.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV074",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ngoài phạm vi: thông số bóng Điều 2, không tự bịa khối lượng.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV075",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ngoài phạm vi: số/lượt thay Điều 3 và điều lệ giải, không nhầm với kỷ luật Điều 12.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV076",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ngoài phạm vi: thời lượng hiệp Điều 7, không suy từ thêm thời gian phạt đền Điều 14.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV077",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Đúng ngoài phạm vi: thứ tự loạt luân lưu Điều 10, phân biệt quả phạt đền Điều 14.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV078",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Kỹ thuật ném biên Điều 15 ngoài phạm vi, khác ngoại lệ nhận bóng trực tiếp Điều 11.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV079",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Vị trí đặt bóng phạt góc Điều 17 ngoài phạm vi, khác các ngoại lệ nhắc phạt góc trong tập.",
+      "prior_evidence": []
+    },
+    {
+      "id": "EV080",
+      "status": "pending_user_confirmation",
+      "existing_source_status": "approved",
+      "prior_content_note": "Thu gọn phản hồi về dự đoán ngoài phạm vi; không yêu cầu nguồn IFAB để dự đoán kết quả.",
+      "prior_evidence": []
+    }
+  ],
+  "scaffold_checks": {
+    "question_validator": {
+      "exit_code": 0,
+      "stdout": "Tổng số câu: 80\nTrạng thái duyệt: {'approved': 80}\nTheo nhóm: {'exception': 15, 'knowledge': 20, 'application': 25, 'insufficient_information': 12, 'out_of_scope': 8}\nTheo hành vi: {'answer': 60, 'clarify': 12, 'out_of_scope': 8}\nTheo điều luật từ ID căn cứ: {11: 18, 12: 20, 13: 17, 14: 17}\nKhông xác định được điều từ ID: 8\nSố nhóm tình huống: 77\nHợp lệ theo kiểm tra cấu trúc và tham chiếu; chưa xác nhận nội dung hoặc tự duyệt câu hỏi.\n",
+      "stderr": ""
+    },
+    "inspect": {
+      "exit_code": 0,
+      "stdout": "Nguồn: 80 câu; 33 nhóm/35 câu bắt buộc phát triển.\nMục tiêu đang đề xuất: {'development': 40, 'test_final': 40}\nĐã xác nhận nhãn buổi 3.4: 0 câu.\nChỉ rà soát; chưa chia dữ liệu hoặc chạy tìm kiếm.\n",
+      "stderr": ""
+    },
+    "unfinished_exercise": {
+      "exit_code": 2,
+      "stdout": "Nguồn: 80 câu; 33 nhóm/35 câu bắt buộc phát triển.\nMục tiêu đang đề xuất: {'development': 40, 'test_final': 40}\nĐã xác nhận nhãn buổi 3.4: 0 câu.\nBÀI TẬP CHƯA HOÀN THÀNH: TODO 1: gom câu hỏi theo group_id.\n",
+      "stderr": ""
+    },
+    "unfinished_write": {
+      "exit_code": 2,
+      "stdout": "Nguồn: 80 câu; 33 nhóm/35 câu bắt buộc phát triển.\nMục tiêu đang đề xuất: {'development': 40, 'test_final': 40}\nĐã xác nhận nhãn buổi 3.4: 0 câu.\nBÀI TẬP CHƯA HOÀN THÀNH: TODO 1: gom câu hỏi theo group_id.\n",
+      "stderr": ""
+    },
+    "no_split_no_dev_run": {
+      "exit_code": 1,
+      "stdout": "Chưa chạy được tập phát triển: [Errno 2] No such file or directory: 'D:\\\\football-rules-chatbot\\\\data\\\\evaluation\\\\splits\\\\session_3_4_v1\\\\split_manifest.json'\n",
+      "stderr": ""
+    }
+  },
+  "syntax_compile_exit": 0,
+  "protected_file_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "evaluate_retrieval.py": "764e8d0edd7cec9b1a840dce6bc3715dc85410e3856c07688ed28e3b5f4ce42d"
+  },
+  "student_TODOs_completed": false,
+  "split_algorithm_tests_run": false,
+  "development_retrieval_run": false,
+  "test_retrieval_run": false
+}

@@ -1,0 +1,185 @@
+{
+  "source_report": "docs/results/development/session_3_4_dev_20261130_223635_065436.json",
+  "source_report_sha256": "69f4d47e8cc10907df5ca97bb6b9b8acb09e6d583890597ef3cc1b91e0fbbb9f",
+  "independent_row_checks": "passed",
+  "rows_checked": 37,
+  "results_checked": 111,
+  "per_law_answer": {
+    "11": {
+      "total": 16,
+      "hits": 15
+    },
+    "12": {
+      "total": 15,
+      "hits": 15
+    },
+    "13": {
+      "total": 3,
+      "hits": 3
+    },
+    "14": {
+      "total": 3,
+      "hits": 3
+    }
+  },
+  "failed_question_id": "EV008",
+  "diagnostic_question_role": "development",
+  "diagnostic_question": "Lỗi việt vị bị xử phạt bằng quả phạt nào và tại vị trí nào?",
+  "diagnostic_computation": "Tạo lại cùng chỉ mục không thay đổi cấu hình, tính đóng góp từng từ cho riêng EV008. Không chạy câu ngoài tập phát triển.",
+  "diagnostic_analysis": [
+    {
+      "id": "law11-001",
+      "rank": 1,
+      "score": 0.43579995271778177,
+      "top_shared_features": [
+        {
+          "token": "vị",
+          "contribution": 0.22990257868876846
+        },
+        {
+          "token": "việt",
+          "contribution": 0.10511654375188006
+        },
+        {
+          "token": "trí",
+          "contribution": 0.06091877979596053
+        },
+        {
+          "token": "nào",
+          "contribution": 0.03195961043588681
+        },
+        {
+          "token": "và",
+          "contribution": 0.004624680058767009
+        },
+        {
+          "token": "lỗi",
+          "contribution": 0.003277759986518926
+        }
+      ]
+    },
+    {
+      "id": "law13-004",
+      "rank": 2,
+      "score": 0.36446594455403164,
+      "top_shared_features": [
+        {
+          "token": "vị",
+          "contribution": 0.10585587513809229
+        },
+        {
+          "token": "tại",
+          "contribution": 0.06366517141293355
+        },
+        {
+          "token": "trí",
+          "contribution": 0.056098637818029616
+        },
+        {
+          "token": "phạt",
+          "contribution": 0.05072674291952055
+        },
+        {
+          "token": "nào",
+          "contribution": 0.0490513931460103
+        },
+        {
+          "token": "quả",
+          "contribution": 0.016878145228095307
+        },
+        {
+          "token": "lỗi",
+          "contribution": 0.015092051330807155
+        },
+        {
+          "token": "và",
+          "contribution": 0.007097927560542873
+        }
+      ]
+    },
+    {
+      "id": "law11-002",
+      "rank": 3,
+      "score": 0.36248078338207024,
+      "top_shared_features": [
+        {
+          "token": "vị",
+          "contribution": 0.14650784564139252
+        },
+        {
+          "token": "việt",
+          "contribution": 0.08373328419254857
+        },
+        {
+          "token": "nào",
+          "contribution": 0.03818737347797437
+        },
+        {
+          "token": "trí",
+          "contribution": 0.029115851716122756
+        },
+        {
+          "token": "xử",
+          "contribution": 0.011896878140018167
+        },
+        {
+          "token": "bằng",
+          "contribution": 0.01057040408279196
+        },
+        {
+          "token": "lỗi",
+          "contribution": 0.009138443820022917
+        },
+        {
+          "token": "phạt",
+          "contribution": 0.008227429746587139
+        }
+      ]
+    },
+    {
+      "id": "law11-004",
+      "rank": 4,
+      "score": 0.34604014009719364,
+      "top_shared_features": [
+        {
+          "token": "vị",
+          "contribution": 0.14111199549081316
+        },
+        {
+          "token": "việt",
+          "contribution": 0.11290916931823514
+        },
+        {
+          "token": "phạt",
+          "contribution": 0.01901859697769045
+        },
+        {
+          "token": "lỗi",
+          "contribution": 0.01508893207317326
+        },
+        {
+          "token": "và",
+          "contribution": 0.010644690818409228
+        },
+        {
+          "token": "tại",
+          "contribution": 0.010608668826392399
+        },
+        {
+          "token": "trí",
+          "contribution": 0.00934784053848173
+        },
+        {
+          "token": "bị",
+          "contribution": 0.009071118798310877
+        }
+      ]
+    }
+  ],
+  "index_shape": [
+    71,
+    618
+  ],
+  "retrieval_algorithm_or_corpus_changed": false,
+  "test_final_queried": false
+}

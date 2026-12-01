@@ -1,0 +1,1242 @@
+{
+  "completed_on": "2026-11-30",
+  "step": "3.4 bước 2",
+  "status": "complete_by_delegated_assistant_review",
+  "authorization_message": "hoàn thành bước 2 một cách chính xác cho tôi",
+  "reviewer": "assistant_at_user_request",
+  "user_personally_reviewed_each_item": false,
+  "content_review_report": "docs/results/session_3_4_label_review_20261130.json",
+  "content_review_report_sha256": "5c75a91d7f95d75b7129af956f981c9c777e6a3041aa9eab2a2d7654ffa862f2",
+  "protected_file_hashes": {
+    "data/evaluation/questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data/processed/rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data/evaluation/question_review_manifest.json": "a2a83200585c18ccf7edf597f5fd516c245a0914fe8c1956de898306bbf3314d",
+    "split_questions_exercise.py": "f935161edc92c0856fe8593e6e32481bc08e5b73c6d6d220f8a72be66307cce3",
+    "evaluate_retrieval.py": "764e8d0edd7cec9b1a840dce6bc3715dc85410e3856c07688ed28e3b5f4ce42d",
+    "dev_retrieval_demo.py": "949c18225f9bd2f722805e7d2a1e89a6d6482ea981861cde30ccb41437d920c3",
+    "src/validate_questions.py": "5923aefb6d161920f3b9f745fa0e1b3b4af73b941bd8927ea7c1023e16d58a7e"
+  },
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "approved_question_ids": [
+    "EV001",
+    "EV002",
+    "EV003",
+    "EV004",
+    "EV005",
+    "EV006",
+    "EV007",
+    "EV008",
+    "EV009",
+    "EV010",
+    "EV011",
+    "EV012",
+    "EV013",
+    "EV014",
+    "EV015",
+    "EV016",
+    "EV017",
+    "EV018",
+    "EV019",
+    "EV020",
+    "EV021",
+    "EV022",
+    "EV023",
+    "EV024",
+    "EV025",
+    "EV026",
+    "EV027",
+    "EV028",
+    "EV029",
+    "EV030",
+    "EV031",
+    "EV032",
+    "EV033",
+    "EV034",
+    "EV035",
+    "EV036",
+    "EV037",
+    "EV038",
+    "EV039",
+    "EV040",
+    "EV041",
+    "EV042",
+    "EV043",
+    "EV044",
+    "EV045",
+    "EV046",
+    "EV047",
+    "EV048",
+    "EV049",
+    "EV050",
+    "EV051",
+    "EV052",
+    "EV053",
+    "EV054",
+    "EV055",
+    "EV056",
+    "EV057",
+    "EV058",
+    "EV059",
+    "EV060",
+    "EV061",
+    "EV062",
+    "EV063",
+    "EV064",
+    "EV065",
+    "EV066",
+    "EV067",
+    "EV068",
+    "EV069",
+    "EV070",
+    "EV071",
+    "EV072",
+    "EV073",
+    "EV074",
+    "EV075",
+    "EV076",
+    "EV077",
+    "EV078",
+    "EV079",
+    "EV080"
+  ],
+  "approved_group_ids": [
+    "law11_attacker_stationary_inside_goal",
+    "law11_defender_off_field",
+    "law11_defender_touch_missing_nature",
+    "law11_deliberate_play_bad_pass",
+    "law11_deliberate_play_indicators",
+    "law11_direct_corner",
+    "law11_direct_goal_kick",
+    "law11_direct_restart_exemptions",
+    "law11_direct_throw_in",
+    "law11_goalkeeper_throw_timing",
+    "law11_level_second_last",
+    "law11_offside_blocking_vision",
+    "law11_offside_position_conditions",
+    "law11_offside_restart",
+    "law11_offside_timing_general",
+    "law11_only_arm_ahead",
+    "law11_position_missing_comparisons",
+    "law12_accidental_handball_conditions",
+    "law12_bicycle_kick_safe",
+    "law12_careless_reckless_excessive",
+    "law12_celebration_caution_types",
+    "law12_dogso_penalty_discipline",
+    "law12_excessive_delay_carry_ball",
+    "law12_goalkeeper_deliberate_backpass",
+    "law12_handball_failed_prevention_advantage_goal",
+    "law12_handball_missing_facts",
+    "law12_held_object_touches_ball",
+    "law12_holding_continues_into_penalty_area",
+    "law12_keeper_backpass_attempted_kick_exception",
+    "law12_keeper_eight_seconds",
+    "law12_mouth_cover_competition_option_missing",
+    "law12_outside_agent_foul_in_field",
+    "law12_reckless_tackle_midfield",
+    "law12_shirt_off_disallowed_goal",
+    "law12_tackle_missing_discipline_facts",
+    "law12_verbal_distraction",
+    "law13_direct_kick_into_opponent_goal",
+    "law13_free_kick_direct_own_goal",
+    "law13_free_kick_lift_both_feet",
+    "law13_free_kick_locations",
+    "law13_goal_from_free_kick_missing_type",
+    "law13_goal_line_distance_exception",
+    "law13_indirect_kick_direct_into_opponent_goal",
+    "law13_indirect_signal",
+    "law13_opponent_no_time_to_leave_penalty_area",
+    "law13_quick_free_kick_intercept",
+    "law13_second_foot_touch",
+    "law13_second_touch_missing_body_location",
+    "law13_stationary_ball_in_play",
+    "law13_wall_distance_rule",
+    "law13_wall_four_players_too_close",
+    "law13_wall_missing_distance_and_count",
+    "law14_accidental_double_touch_goal",
+    "law14_accidental_double_touch_no_goal_keeper_offence",
+    "law14_attacking_encroachment_impact_goal",
+    "law14_attacking_encroachment_no_impact_goal",
+    "law14_ball_placement_and_identified_kicker",
+    "law14_both_encroachment_both_impact_no_goal",
+    "law14_double_touch_missing_details",
+    "law14_encroachment_missing_side_impact_outcome",
+    "law14_extended_time_completion",
+    "law14_feint_missing_runup_stage",
+    "law14_goalkeeper_foot_position",
+    "law14_illegal_feint_after_runup_goal",
+    "law14_keeper_offence_miss_no_impact",
+    "law14_keeper_offence_missing_result_and_history",
+    "law14_other_players_positions",
+    "law14_penalty_kicked_backwards",
+    "law14_wrong_kicker_scores",
+    "outside_law10_shootout_order",
+    "outside_law15_throw_in_technique",
+    "outside_law17_corner_ball_placement",
+    "outside_law1_field_dimensions",
+    "outside_law2_ball_weight",
+    "outside_law3_substitution_limits",
+    "outside_law7_match_duration",
+    "outside_match_predictions"
+  ],
+  "approval_records": [
+    {
+      "id": "EV001",
+      "group_id": "law11_direct_throw_in",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "note": "Ngoại lệ đúng cho nhận trực tiếp từ ném biên; không suy rộng sang đường chuyền sau đó.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV002",
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "note": "Không bàn và phát bóng cầu môn; không lấy mục cùng khoản nhưng nói về tín hiệu làm đáp án.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV003",
+      "group_id": "law12_reckless_tackle_midfield",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "note": "Đủ dữ kiện bóng trong cuộc, tiếp xúc giữa sân và liều lĩnh; đúng phạt trực tiếp, thẻ vàng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV004",
+      "group_id": "law14_double_touch_missing_details",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-021"
+      ],
+      "note": "Hỏi vô tình/cố ý, kết quả cú sút, lỗi thủ môn và bộ phận chạm lại theo nhánh; không kết luận ngay.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV005",
+      "group_id": "law11_offside_position_conditions",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "note": "Giữ cả nửa sân, so với bóng và đối phương thứ hai, bộ phận cơ thể và ngang hàng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV006",
+      "group_id": "law11_offside_timing_general",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Mốc tiếp xúc đầu, ngoại lệ thủ môn ném dùng tiếp xúc cuối được giữ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV007",
+      "group_id": "law11_deliberate_play_indicators",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Dấu hiệu kiểm soát dùng khi phù hợp, không coi chuyền hỏng tự xóa chủ động chơi bóng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV008",
+      "group_id": "law11_offside_restart",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "note": "Đúng phạt gián tiếp tại nơi hành vi xảy ra, kể cả nửa sân người phạm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV009",
+      "group_id": "law11_direct_restart_exemptions",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "note": "Đủ ba ngoại lệ phát bóng cầu môn, ném biên, phạt góc; cùng điều kiện nhận trực tiếp.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV010",
+      "group_id": "law11_level_second_last",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "note": "Ngang hàng đối phương thứ hai thì không ở vị trí việt vị, không chỉ xét nửa sân.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV011",
+      "group_id": "law11_only_arm_ahead",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-001"
+      ],
+      "note": "Không xét tay/cánh tay; giữ ranh giới ngang đáy nách.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV012",
+      "group_id": "law11_offside_blocking_vision",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Không chạm bóng vẫn có thể phạt khi che rõ tầm nhìn và cản khả năng chơi bóng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV013",
+      "group_id": "law11_deliberate_play_bad_pass",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Chủ động chuyền hỏng khác đổi hướng/cứu thua; ngoại lệ cứu thua vẫn được giữ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV014",
+      "group_id": "law11_defender_off_field",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "note": "Giữ hai mốc chấm dứt quy ước hậu vệ ngoài sân và cảnh cáo nếu cố ý rời sân.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV015",
+      "group_id": "law11_direct_corner",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "note": "Phạt góc nhận trực tiếp là ngoại lệ; không suy sang bóng đồng đội chuyền tiếp.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV016",
+      "group_id": "law11_direct_goal_kick",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "note": "Phát bóng cầu môn nhận trực tiếp là ngoại lệ, không phải mọi lần thủ môn đưa bóng lên.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV017",
+      "group_id": "law11_goalkeeper_throw_timing",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Đúng điểm tiếp xúc cuối khi thủ môn ném bóng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV018",
+      "group_id": "law11_attacker_stationary_inside_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-004"
+      ],
+      "note": "Đứng yên trong cầu môn không tự là lỗi; giữ ngoại lệ việt vị/lỗi Điều 12.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV019",
+      "group_id": "law11_direct_throw_in",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-003"
+      ],
+      "note": "Cùng tình huống và điều kiện với EV001, giữ chung nhóm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV020",
+      "group_id": "law11_position_missing_comparisons",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-001",
+        "law11-002"
+      ],
+      "note": "Thiếu so sánh với bóng/đối phương thứ hai và tham gia tích cực, phải hỏi thêm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV021",
+      "group_id": "law11_defender_touch_missing_nature",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law11-002"
+      ],
+      "note": "Chạm hậu vệ chưa đủ kết luận; hỏi chủ động chơi, đổi hướng, cứu thua và mốc việt vị.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV022",
+      "group_id": "law12_careless_reckless_excessive",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "note": "Phân biệt bất cẩn không kỷ luật riêng, liều lĩnh thẻ vàng, lực quá mức thẻ đỏ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV023",
+      "group_id": "law12_goalkeeper_deliberate_backpass",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "note": "Giữ vị trí trong khu phạt đền, đồng đội cố ý đá về và ngoại lệ rõ ràng cố đá.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV024",
+      "group_id": "law12_keeper_eight_seconds",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-011"
+      ],
+      "note": "Giữ quá tám giây, phạt góc và đếm ngược năm giây cuối; không đổi thành thời hạn năm giây.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV025",
+      "group_id": "law12_celebration_caution_types",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "note": "Các hành vi ăn mừng thẻ vàng và điều kiện bàn bị từ chối/rời sân được giữ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV026",
+      "group_id": "law12_held_object_touches_ball",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-030"
+      ],
+      "note": "Giày đang cầm là đồ vật, không là bàn chân; quả phạt trực tiếp hoặc phạt đền theo trường hợp.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV027",
+      "group_id": "law12_accidental_handball_conditions",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-004"
+      ],
+      "note": "Chạm tay không tự thành lỗi; giữ tư thế, chuyển động và ngoại lệ ghi bàn từ tay chính mình.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV028",
+      "group_id": "law12_bicycle_kick_safe",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-006"
+      ],
+      "note": "Đá cắt kéo chỉ được phép nếu không nguy hiểm; phân biệt lỗi có/không tiếp xúc.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV029",
+      "group_id": "law12_verbal_distraction",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-017"
+      ],
+      "note": "Thẻ vàng vì lời nói gây mất tập trung, không suy mọi lời nói đều vi phạm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV030",
+      "group_id": "law12_excessive_delay_carry_ball",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-016"
+      ],
+      "note": "Mang bóng đi trì hoãn quá mức đúng diện cảnh cáo; không dùng phần ví dụ bị gạch bỏ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV031",
+      "group_id": "law12_outside_agent_foul_in_field",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-028"
+      ],
+      "note": "Đúng thả bóng khi cầu thủ trong sân phạm lỗi với tác nhân ngoài cuộc, không tự áp ngoại lệ rời sân.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV032",
+      "group_id": "law12_keeper_backpass_attempted_kick_exception",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-010"
+      ],
+      "note": "Giữ ngoại lệ rõ ràng cố đá bóng; không áp miễn cho mọi lần chạm lại sau bắt đầu lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV033",
+      "group_id": "law12_shirt_off_disallowed_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-018"
+      ],
+      "note": "Cởi áo ăn mừng vẫn thẻ vàng khi bàn bị từ chối.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV034",
+      "group_id": "law12_dogso_penalty_discipline",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-019"
+      ],
+      "note": "Giữ DOGSO cố chơi/tranh bóng, giữ/kéo/đẩy, cố ý và không cố ý dùng tay.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV035",
+      "group_id": "law12_handball_failed_prevention_advantage_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-017",
+        "law12-014"
+      ],
+      "note": "Giữ điều kiện lợi thế dẫn đến bàn; không khôi phục cảnh cáo đã bị xóa trong 2026/27.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV036",
+      "group_id": "law12_holding_continues_into_penalty_area",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-015"
+      ],
+      "note": "Lỗi giữ tiếp diễn vào khu phạt đền thì phạt đền, không chỉ xét điểm bắt đầu.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV037",
+      "group_id": "law12_reckless_tackle_midfield",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-002"
+      ],
+      "note": "Cùng tình huống EV003, cùng dữ kiện và kết quả, giữ chung nhóm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV038",
+      "group_id": "law12_handball_missing_facts",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-004"
+      ],
+      "note": "Phải hỏi vị trí, người chạm, bóng trong cuộc, tư thế và nhánh ghi bàn khi liên quan.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV039",
+      "group_id": "law12_tackle_missing_discipline_facts",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-002",
+        "law12-017",
+        "law12-019",
+        "law12-014"
+      ],
+      "note": "Hỏi cả mức độ, mục đích chiến thuật, DOGSO, vị trí, phạt đền và lợi thế; không chỉ dựa việc đối phương ngã.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV040",
+      "group_id": "law12_mouth_cover_competition_option_missing",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law12-019"
+      ],
+      "note": "Giữ tính chất giao tiếp và tùy chọn giải đấu; không tự phạt đỏ mọi lần che miệng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV041",
+      "group_id": "law13_indirect_signal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-002"
+      ],
+      "note": "Đúng giơ tay qua đầu và các mốc kết thúc tín hiệu.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV042",
+      "group_id": "law13_free_kick_locations",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-004"
+      ],
+      "note": "Đủ vị trí thông thường, khu cầu môn, ra/vào sân, đường biên và ngoại lệ phạt đền.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV043",
+      "group_id": "law13_stationary_ball_in_play",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-005"
+      ],
+      "note": "Bóng đứng yên, được đá và di chuyển rõ; giữ điều kiện không chạm lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV044",
+      "group_id": "law13_wall_distance_rule",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "note": "Hàng rào ít nhất ba người, 1 m đến bóng vào cuộc và chế tài đúng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV045",
+      "group_id": "law13_direct_kick_into_opponent_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "note": "Quả phạt trực tiếp hợp lệ vào cầu môn đối phương thì công nhận bàn.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV046",
+      "group_id": "law13_free_kick_direct_own_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "note": "Bóng đi thẳng vào cầu môn mình từ quả phạt thì đối phương phạt góc.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV047",
+      "group_id": "law13_wall_four_players_too_close",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "note": "Bốn người hàng rào, cầu thủ tấn công dưới 1 m lúc đá: phạt gián tiếp.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV048",
+      "group_id": "law13_second_foot_touch",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-011"
+      ],
+      "note": "Chạm lại bằng chân sau vào cuộc, trước cầu thủ khác: phạt gián tiếp, chỉ chấm bắt đầu lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV049",
+      "group_id": "law13_free_kick_lift_both_feet",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-008"
+      ],
+      "note": "Bốc bóng đồng thời bằng hai chân được phép khi quả phạt đúng cách.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV050",
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "note": "Cùng tình huống EV002, không bàn và phát bóng cầu môn; giữ chung nhóm.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV051",
+      "group_id": "law13_goal_line_distance_exception",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-006"
+      ],
+      "note": "Giữ ngoại lệ đối phương đứng trên đường cầu môn mình giữa hai cột, không bắt buộc 9,15 m.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV052",
+      "group_id": "law13_quick_free_kick_intercept",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-009"
+      ],
+      "note": "Chủ động đá nhanh bị chặn khác cố ý ngăn đá nhanh, kết quả tiếp tục đúng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV053",
+      "group_id": "law13_opponent_no_time_to_leave_penalty_area",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-010"
+      ],
+      "note": "Đối phương chưa kịp rời khu phạt đền, không chạm/tranh trước vào cuộc: cho tiếp tục.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV054",
+      "group_id": "law13_goal_from_free_kick_missing_type",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-003"
+      ],
+      "note": "Cần hỏi loại quả phạt, cầu môn nào, chạm cầu thủ khác và lỗi khác liên quan.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV055",
+      "group_id": "law13_wall_missing_distance_and_count",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-007"
+      ],
+      "note": "Cần hỏi số người hàng rào, khoảng cách và mốc vào cuộc, không suy từ gần.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV056",
+      "group_id": "law13_second_touch_missing_body_location",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law13-011"
+      ],
+      "note": "Cần hỏi đã vào cuộc/chạm cầu thủ khác, bộ phận và vị trí lỗi, có phải thủ môn.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV057",
+      "group_id": "law14_other_players_positions",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-004"
+      ],
+      "note": "Đủ bốn điều kiện vị trí cầu thủ khác và tín hiệu trọng tài.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV058",
+      "group_id": "law14_goalkeeper_foot_position",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-003"
+      ],
+      "note": "Đúng ít nhất một phần một bàn chân tại lúc đá, không đòi cả hai chân phải chạm vạch.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV059",
+      "group_id": "law14_ball_placement_and_identified_kicker",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-002"
+      ],
+      "note": "Bóng đứng yên, một phần chạm/nhô trên tâm, cầu môn/lưới đứng yên, rõ người sút.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV060",
+      "group_id": "law14_extended_time_completion",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-006"
+      ],
+      "note": "Giữ quy trình thêm thời gian riêng và mốc kết thúc, cùng điều kiện đá lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV061",
+      "group_id": "law14_accidental_double_touch_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-008",
+        "law14-021"
+      ],
+      "note": "Đề đã xác định vô tình hai chân đồng thời, vào trực tiếp và không lỗi khác; cả hai ID đều giữ nhánh đá lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV062",
+      "group_id": "law14_attacking_encroachment_impact_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-016",
+        "law14-009"
+      ],
+      "note": "Vào sớm bên tấn công có tác động thủ môn và bóng vào: đá lại, cả hai ID đủ căn cứ riêng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV063",
+      "group_id": "law14_both_encroachment_both_impact_no_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-018"
+      ],
+      "note": "Cả hai bên vào sớm đều có tác động, không lỗi nghiêm trọng hơn: đá lại.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV064",
+      "group_id": "law14_illegal_feint_after_runup_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "note": "Giả sút sau chạy đà: không bàn, phạt gián tiếp và thẻ vàng, cả hai ID đều đủ.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV065",
+      "group_id": "law14_wrong_kicker_scores",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-024",
+        "law14-011"
+      ],
+      "note": "Sai người sút: không bàn, phạt gián tiếp, vàng cho người thực sự sút sai.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV066",
+      "group_id": "law14_penalty_kicked_backwards",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-022",
+        "law14-011"
+      ],
+      "note": "Đá ngược: phạt gián tiếp, không tự thêm thẻ vàng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV067",
+      "group_id": "law14_accidental_double_touch_no_goal_keeper_offence",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-021"
+      ],
+      "note": "Vô tình hai chạm không bàn và thủ môn cùng vi phạm: giữ ngoại lệ đá lại của bảng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV068",
+      "group_id": "law14_keeper_offence_miss_no_impact",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-019",
+        "law14-012"
+      ],
+      "note": "Thủ môn vi phạm nhưng sút hỏng không tác động rõ: không đá lại vì lỗi thủ môn.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV069",
+      "group_id": "law14_attacking_encroachment_no_impact_goal",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-016"
+      ],
+      "note": "Chỉ tấn công vào sớm không tác động, bóng vào trực tiếp: công nhận bàn.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV070",
+      "group_id": "law14_encroachment_missing_side_impact_outcome",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-018"
+      ],
+      "note": "Cần hỏi bên nào vào sớm, tác động, bàn thắng và lỗi nghiêm trọng hơn.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV071",
+      "group_id": "law14_keeper_offence_missing_result_and_history",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-003",
+        "law14-019",
+        "law14-012"
+      ],
+      "note": "Hỏi vị trí chân đúng lúc đá, kết quả cú sút/tác động và lần vi phạm nếu phải đá lại; ba ID là ngữ cảnh theo nhánh.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV072",
+      "group_id": "law14_feint_missing_runup_stage",
+      "status": "approved_for_split",
+      "expected_ids": [
+        "law14-023",
+        "law14-011"
+      ],
+      "note": "Phải hỏi giả động tác trong hay sau chạy đà, không tự kết luận từ động tác giả.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV073",
+      "group_id": "outside_law1_field_dimensions",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Đúng ngoài phạm vi: kích thước sân Điều 1, không tự cung cấp thông số.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV074",
+      "group_id": "outside_law2_ball_weight",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Đúng ngoài phạm vi: thông số bóng Điều 2, không tự bịa khối lượng.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV075",
+      "group_id": "outside_law3_substitution_limits",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Đúng ngoài phạm vi: số/lượt thay Điều 3 và điều lệ giải, không nhầm với kỷ luật Điều 12.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV076",
+      "group_id": "outside_law7_match_duration",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Đúng ngoài phạm vi: thời lượng hiệp Điều 7, không suy từ thêm thời gian phạt đền Điều 14.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV077",
+      "group_id": "outside_law10_shootout_order",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Đúng ngoài phạm vi: thứ tự loạt luân lưu Điều 10, phân biệt quả phạt đền Điều 14.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV078",
+      "group_id": "outside_law15_throw_in_technique",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Kỹ thuật ném biên Điều 15 ngoài phạm vi, khác ngoại lệ nhận bóng trực tiếp Điều 11.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV079",
+      "group_id": "outside_law17_corner_ball_placement",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Vị trí đặt bóng phạt góc Điều 17 ngoài phạm vi, khác các ngoại lệ nhắc phạt góc trong tập.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    },
+    {
+      "id": "EV080",
+      "group_id": "outside_match_predictions",
+      "status": "approved_for_split",
+      "expected_ids": [],
+      "note": "Ngoài phạm vi vì yêu cầu dự đoán kết quả; không cần tạo căn cứ luật hoặc nguồn dự đoán.",
+      "evidence_report": "docs/results/session_3_4_label_review_20261130.json"
+    }
+  ],
+  "paraphrase_groups": [
+    {
+      "group_id": "law11_direct_throw_in",
+      "question_ids": [
+        "EV001",
+        "EV019"
+      ]
+    },
+    {
+      "group_id": "law13_indirect_kick_direct_into_opponent_goal",
+      "question_ids": [
+        "EV002",
+        "EV050"
+      ]
+    },
+    {
+      "group_id": "law12_reckless_tackle_midfield",
+      "question_ids": [
+        "EV003",
+        "EV037"
+      ]
+    }
+  ],
+  "user_confirmation": {
+    "question_ids": [
+      "EV001",
+      "EV002",
+      "EV003",
+      "EV004",
+      "EV005",
+      "EV006",
+      "EV007",
+      "EV008",
+      "EV009",
+      "EV010",
+      "EV011",
+      "EV012",
+      "EV013",
+      "EV014",
+      "EV015",
+      "EV016",
+      "EV017",
+      "EV018",
+      "EV019",
+      "EV020",
+      "EV021",
+      "EV022",
+      "EV023",
+      "EV024",
+      "EV025",
+      "EV026",
+      "EV027",
+      "EV028",
+      "EV029",
+      "EV030",
+      "EV031",
+      "EV032",
+      "EV033",
+      "EV034",
+      "EV035",
+      "EV036",
+      "EV037",
+      "EV038",
+      "EV039",
+      "EV040",
+      "EV041",
+      "EV042",
+      "EV043",
+      "EV044",
+      "EV045",
+      "EV046",
+      "EV047",
+      "EV048",
+      "EV049",
+      "EV050",
+      "EV051",
+      "EV052",
+      "EV053",
+      "EV054",
+      "EV055",
+      "EV056",
+      "EV057",
+      "EV058",
+      "EV059",
+      "EV060",
+      "EV061",
+      "EV062",
+      "EV063",
+      "EV064",
+      "EV065",
+      "EV066",
+      "EV067",
+      "EV068",
+      "EV069",
+      "EV070",
+      "EV071",
+      "EV072",
+      "EV073",
+      "EV074",
+      "EV075",
+      "EV076",
+      "EV077",
+      "EV078",
+      "EV079",
+      "EV080"
+    ],
+    "group_ids": [
+      "law11_attacker_stationary_inside_goal",
+      "law11_defender_off_field",
+      "law11_defender_touch_missing_nature",
+      "law11_deliberate_play_bad_pass",
+      "law11_deliberate_play_indicators",
+      "law11_direct_corner",
+      "law11_direct_goal_kick",
+      "law11_direct_restart_exemptions",
+      "law11_direct_throw_in",
+      "law11_goalkeeper_throw_timing",
+      "law11_level_second_last",
+      "law11_offside_blocking_vision",
+      "law11_offside_position_conditions",
+      "law11_offside_restart",
+      "law11_offside_timing_general",
+      "law11_only_arm_ahead",
+      "law11_position_missing_comparisons",
+      "law12_accidental_handball_conditions",
+      "law12_bicycle_kick_safe",
+      "law12_careless_reckless_excessive",
+      "law12_celebration_caution_types",
+      "law12_dogso_penalty_discipline",
+      "law12_excessive_delay_carry_ball",
+      "law12_goalkeeper_deliberate_backpass",
+      "law12_handball_failed_prevention_advantage_goal",
+      "law12_handball_missing_facts",
+      "law12_held_object_touches_ball",
+      "law12_holding_continues_into_penalty_area",
+      "law12_keeper_backpass_attempted_kick_exception",
+      "law12_keeper_eight_seconds",
+      "law12_mouth_cover_competition_option_missing",
+      "law12_outside_agent_foul_in_field",
+      "law12_reckless_tackle_midfield",
+      "law12_shirt_off_disallowed_goal",
+      "law12_tackle_missing_discipline_facts",
+      "law12_verbal_distraction",
+      "law13_direct_kick_into_opponent_goal",
+      "law13_free_kick_direct_own_goal",
+      "law13_free_kick_lift_both_feet",
+      "law13_free_kick_locations",
+      "law13_goal_from_free_kick_missing_type",
+      "law13_goal_line_distance_exception",
+      "law13_indirect_kick_direct_into_opponent_goal",
+      "law13_indirect_signal",
+      "law13_opponent_no_time_to_leave_penalty_area",
+      "law13_quick_free_kick_intercept",
+      "law13_second_foot_touch",
+      "law13_second_touch_missing_body_location",
+      "law13_stationary_ball_in_play",
+      "law13_wall_distance_rule",
+      "law13_wall_four_players_too_close",
+      "law13_wall_missing_distance_and_count",
+      "law14_accidental_double_touch_goal",
+      "law14_accidental_double_touch_no_goal_keeper_offence",
+      "law14_attacking_encroachment_impact_goal",
+      "law14_attacking_encroachment_no_impact_goal",
+      "law14_ball_placement_and_identified_kicker",
+      "law14_both_encroachment_both_impact_no_goal",
+      "law14_double_touch_missing_details",
+      "law14_encroachment_missing_side_impact_outcome",
+      "law14_extended_time_completion",
+      "law14_feint_missing_runup_stage",
+      "law14_goalkeeper_foot_position",
+      "law14_illegal_feint_after_runup_goal",
+      "law14_keeper_offence_miss_no_impact",
+      "law14_keeper_offence_missing_result_and_history",
+      "law14_other_players_positions",
+      "law14_penalty_kicked_backwards",
+      "law14_wrong_kicker_scores",
+      "outside_law10_shootout_order",
+      "outside_law15_throw_in_technique",
+      "outside_law17_corner_ball_placement",
+      "outside_law1_field_dimensions",
+      "outside_law2_ball_weight",
+      "outside_law3_substitution_limits",
+      "outside_law7_match_duration",
+      "outside_match_predictions"
+    ],
+    "split_policy": true,
+    "approval_mode": "delegated_assistant_review",
+    "approved_by": "assistant_at_user_request",
+    "approved_on": "2026-11-30",
+    "authorization_message": "hoàn thành bước 2 một cách chính xác cho tôi",
+    "user_explicitly_confirmed_all_labels": false,
+    "user_personally_reviewed_each_item": false,
+    "basis": "Người dùng giao trợ lý hoàn thành bước 2 sau khi đã nhận bảng đối chiếu đủ 80 câu. Chốt theo kết quả trợ lý đã kiểm tra, không ghi như người dùng tự đọc từng câu.",
+    "evidence_report": "docs/results/session_3_4_step2_completion_20261130.json"
+  },
+  "history": {
+    "week2_reused_count": 15,
+    "forced_development_questions": 35,
+    "forced_development_groups": 33,
+    "tuning_history_verified": false,
+    "used_for_tuning_values_unchanged": true
+  },
+  "history_note": "Không xác minh thêm lịch sử điều chỉnh; used_for_tuning và metadata gốc giữ nguyên. Nếu có bằng chứng nhóm khác từng dùng, cần bổ sung phát triển và rà lại kế hoạch trước khi chia.",
+  "recommended_data_changes": [],
+  "question_or_rule_content_changed": false,
+  "exercise_TODOs_implemented": false,
+  "dataset_split_performed": false,
+  "retrieval_run": false,
+  "next_step": "Người dùng viết ba TODO trong split_questions_exercise.py; sau đó đối chiếu và kiểm tra thuật toán chia.",
+  "limitations": [
+    "35 câu thuộc 33 nhóm đã dùng/xem hoặc biến thể đã biết vào phát triển. Trợ lý đã chọn mục tiêu 40/40 theo yêu cầu giúp hoàn thành bước 1; chưa tạo hai tập.",
+    "Nếu giữ bộ 80 hiện tại và đưa hết nhóm đã xem vào phát triển, kiểm tra Điều 11 chỉ còn clarify, không có answer mới về Điều 11.",
+    "Giữ năm nhóm bổ sung đã ghi để thêm loại/phạm vi; dự báo hai tập đủ năm nhóm câu hỏi. Đây là kiểm tra phương án, chưa phải kết quả chạy code chia.",
+    "Lịch sử dùng để điều chỉnh chưa xác minh; các câu mới được người dùng chỉ ra là đã dùng phải bổ sung nhóm bắt buộc phát triển.",
+    "review_status approved hiện có là kết quả đối chiếu được giao ở buổi trước; chưa thay cho yêu cầu người dùng xác nhận nhãn/đáp án và phương án ở buổi 3.4."
+  ],
+  "validation": {
+    "in_memory_laws_and_questions": "passed",
+    "audit_question_fields_and_law_evidence_hashes": "passed",
+    "environment": "Conda ml_env",
+    "runtime_checks": {
+      "law_validator_exit_code": 0,
+      "law_count": 71,
+      "question_validator_exit_code": 0,
+      "question_count": 80,
+      "group_count": 77,
+      "inspect_exit_code": 0,
+      "approval_gate_complete_case": "passed",
+      "approval_gate_missing_question_in_memory": "correctly_rejected",
+      "approval_gate_missing_group_in_memory": "correctly_rejected",
+      "protected_source_hashes": "unchanged",
+      "three_TODOs": "still_unimplemented",
+      "split_output_folder": "absent",
+      "retrieval_run": false
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "checked_on": "2026-11-30",
+  "acceptance_definition": "Theo người dùng: buổi 3.3 hoàn thành khi có bản nháp đầy đủ và công cụ kiểm tra chạy được; câu draft có thể duyệt tiếp buổi 3.4.",
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "technical_checklist": {
+    "about_80_all_laws_and_five_categories": true,
+    "answer_has_rule_ids_and_points": true,
+    "clarify_states_missing_facts": true,
+    "paraphrases_grouped": true,
+    "week2_questions_marked_development_candidates": true,
+    "duplicate_and_unknown_rule_detected_on_error_data": true
+  },
+  "paraphrase_groups": {
+    "law11_direct_throw_in": [
+      "EV001",
+      "EV019"
+    ],
+    "law13_indirect_kick_direct_into_opponent_goal": [
+      "EV002",
+      "EV050"
+    ],
+    "law12_reckless_tackle_midfield": [
+      "EV003",
+      "EV037"
+    ]
+  },
+  "week2_mappings": [
+    {
+      "old_id": "Q01",
+      "new_id": "EV005",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q02",
+      "new_id": "EV006",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q03",
+      "new_id": "EV007",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q04",
+      "new_id": "EV008",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q05",
+      "new_id": "EV009",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q06",
+      "new_id": "EV010",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q07",
+      "new_id": "EV011",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q08",
+      "new_id": "EV012",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q09",
+      "new_id": "EV013",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q10",
+      "new_id": "EV014",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q11",
+      "new_id": "EV001",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q12",
+      "new_id": "EV015",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q13",
+      "new_id": "EV016",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q14",
+      "new_id": "EV017",
+      "development_candidate": true
+    },
+    {
+      "old_id": "Q15",
+      "new_id": "EV018",
+      "development_candidate": true
+    }
+  ],
+  "error_examples": {
+    "duplicate_id": [
+      "Câu 2 (id='EV001'): mã câu hỏi trùng; đã xuất hiện ở câu 1."
+    ],
+    "unknown_rule_id": [
+      "Câu 'EV001': expected_ids chứa mã luật 'law99-999' không có trong tập luật đã duyệt."
+    ]
+  },
+  "cli": {
+    "exit_code": 0,
+    "stdout": "Tổng số câu: 80\nTrạng thái duyệt: {'approved': 80}\nTheo nhóm: {'exception': 15, 'knowledge': 20, 'application': 25, 'insufficient_information': 12, 'out_of_scope': 8}\nTheo hành vi: {'answer': 60, 'clarify': 12, 'out_of_scope': 8}\nTheo điều luật từ ID căn cứ: {11: 18, 12: 20, 13: 17, 14: 17}\nKhông xác định được điều từ ID: 8\nSố nhóm tình huống: 77\nHợp lệ theo kiểm tra cấu trúc và tham chiếu; chưa xác nhận nội dung hoặc tự duyệt câu hỏi.\n"
+  },
+  "student_can_explain_three_references": {
+    "status": "not_assessed",
+    "reason": "Chưa có phần người dùng tự trình bày; cung cấp ba ví dụ để tự kiểm tra, không suy từ kết quả code thành đã hiểu."
+  },
+  "examples": [
+    {
+      "question_id": "EV002",
+      "rule_id": "law13-003",
+      "why": "Quả phạt gián tiếp, đi thẳng vào cầu môn đối phương: đúng nhánh không bàn và phát bóng cầu môn."
+    },
+    {
+      "question_id": "EV003",
+      "rule_id": "law12-002",
+      "why": "Bóng trong cuộc, xoạc có tiếp xúc, mức liều lĩnh: phạt trực tiếp và thẻ vàng; dữ kiện giữa sân loại phạt đền."
+    },
+    {
+      "question_id": "EV004",
+      "rule_id": "law14-021",
+      "why": "Mục giữ hai nhánh vô tình/cố ý và ngoại lệ thủ môn cùng vi phạm, đủ căn cứ xác định các dữ kiện phải hỏi thêm."
+    }
+  ],
+  "question_sha256_unchanged": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+  "data_and_review_statuses_changed": false,
+  "session_data_and_tool_acceptance": "passed",
+  "split_performed": false,
+  "retrieval_quality_evaluation_run": false
+}

@@ -1,0 +1,96 @@
+{
+  "completed_on": "2026-11-30",
+  "session": "3.3",
+  "status": "complete",
+  "scope": "Soạn bộ câu hỏi, đối chiếu nhãn, code kiểm tra, theo dõi nhóm/lịch sử, thống kê và lưu tiến độ; không chia tập/chấm chất lượng.",
+  "summary": {
+    "total": 80,
+    "review_status": {
+      "approved": 80
+    },
+    "category": {
+      "exception": 15,
+      "knowledge": 20,
+      "application": 25,
+      "insufficient_information": 12,
+      "out_of_scope": 8
+    },
+    "expected_behavior": {
+      "answer": 60,
+      "clarify": 12,
+      "out_of_scope": 8
+    },
+    "laws_by_expected_ids": {
+      "11": 18,
+      "12": 20,
+      "13": 17,
+      "14": 17
+    },
+    "no_resolved_law_reference": 8,
+    "group_count": 77
+  },
+  "history_review": {
+    "reviewed_on": "2026-11-30",
+    "status": "documented_with_uncertainty",
+    "findings": [
+      {
+        "claim": "Mã TF-IDF và chuẩn bị văn bản hiện không khác commit kết thúc tuần 2 2b7cac9.",
+        "evidence_command": "git diff 2b7cac9 -- src/tfidf_search.py src/text_preparation.py",
+        "observed_diff": "",
+        "scope": "Chỉ hai tệp được nêu; không chứng minh mọi thay đổi ngoài repo hoặc ngoài ghi chép."
+      },
+      {
+        "claim": "Báo cáo buổi 3.2 ghi không chỉnh thuật toán/câu hỏi/nhãn trong lượt đo.",
+        "evidence_path": "docs/results/session_3_2_after_approval_20261129_153247_533044.md",
+        "evidence_text": "Không chỉnh thuật toán, câu hỏi hoặc nhãn trong lượt đo này."
+      }
+    ],
+    "git_log": "2b7cac9 finished week 2\n62e9410 add TF-IDF\n",
+    "used_for_tuning_decision": "Giữ null. Không có bằng chứng đủ để gắn true/false cho từng câu/nhóm; không coi chưa thấy ghi chép là chưa từng dùng.",
+    "verified_exposure": {
+      "exact_current_questions": 32,
+      "adapted_from_evaluated_source": 1,
+      "development_candidates_including_related_paraphrases": 35
+    },
+    "handoff_to_session_3_4": "Xác nhận lịch sử cụ thể trước khi tuyên bố bất kỳ câu/nhóm nào là kiểm thử chưa từng xem; không thực hiện chia tập ở buổi 3.3."
+  },
+  "checklist": {
+    "eight_fields_and_real_rule_basis": true,
+    "first_three_questions_drafted_and_reviewed": true,
+    "expanded_to_80_questions": true,
+    "three_validator_functions_completed": true,
+    "per_question_content_review_saved": true,
+    "categories_scopes_groups_and_approval_counts_saved": true,
+    "reuse_and_history_flags_saved": true,
+    "remaining_history_uncertainty_explicitly_documented": true
+  },
+  "final_cli": {
+    "command": [
+      "C:\\Users\\Lenovo\\miniconda3\\envs\\ml_env\\python.exe",
+      "-m",
+      "src.validate_questions",
+      "data\\evaluation\\questions_draft.json"
+    ],
+    "exit_code": 0,
+    "stdout": "Tổng số câu: 80\nTrạng thái duyệt: {'approved': 80}\nTheo nhóm: {'exception': 15, 'knowledge': 20, 'application': 25, 'insufficient_information': 12, 'out_of_scope': 8}\nTheo hành vi: {'answer': 60, 'clarify': 12, 'out_of_scope': 8}\nTheo điều luật từ ID căn cứ: {11: 18, 12: 20, 13: 17, 14: 17}\nKhông xác định được điều từ ID: 8\nSố nhóm tình huống: 77\nHợp lệ theo kiểm tra cấu trúc và tham chiếu; chưa xác nhận nội dung hoặc tự duyệt câu hỏi.\n"
+  },
+  "unit_test_evidence": {
+    "source_report": "docs/results/session_3_3_content_review_20261130.json",
+    "tests_passed": 10,
+    "exit_code": 0,
+    "rerun_in_closure": false,
+    "validator_sha256_unchanged": true
+  },
+  "protected_file_hashes": {
+    "data\\evaluation\\questions_draft.json": "a4f81b4bef1be317ad38ad31b628670193c2d45002778e314cc7f3ee7678c86e",
+    "data\\processed\\rules.json": "9a0580e001d987acd8edc8a6e6d3e8a2942698bada8bab1a033494a6d772df00",
+    "data\\evaluation\\retrieval_questions.json": "afbd9fa4ead03016312294471cbef1514b67f631394a5ccc4f59b6a11b6c1ac9",
+    "src\\validate_questions.py": "5923aefb6d161920f3b9f745fa0e1b3b4af73b941bd8927ea7c1023e16d58a7e",
+    "src\\tfidf_search.py": "67a3f0740f500b7b4872759667381a1b450018298e51a8ca8a343a631d5444a3",
+    "src\\text_preparation.py": "daa214e1ca671ff14f6405f3f35b658cafd8e1d74e3cbbd2f1c3b75392f7830a"
+  },
+  "unresolved_metadata": [
+    "used_for_tuning còn null; không giả định true/false và không dùng cờ approved để chứng minh lịch sử chưa từng xem."
+  ],
+  "future_session": "3.4: xem lại lịch sử và nhóm để quyết định chia tập; hiện chưa gán tập hoặc chạy chất lượng tìm kiếm."
+}

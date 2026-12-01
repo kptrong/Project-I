@@ -82,6 +82,24 @@ VS Code hiện được cấu hình dùng Conda. Dùng **Python: Select Interpre
 
 ## Bước tiếp theo
 
+Đang thực hiện **buổi 3.4**: [hướng dẫn](docs/SESSION_3_4.md), [bảng 80 câu để người dùng xác nhận](docs/SESSION_3_4_REVIEW.md), [kế hoạch chia](data/evaluation/split_plan.json). Bước 1 đã chọn giữ 80 câu với mục tiêu 40/40 theo yêu cầu người dùng: 35 câu thuộc nhóm đã dùng/xem hoặc biến thể vào phát triển, thêm năm nhóm để bổ sung phân bố. [Quyết định bước 1](docs/SESSION_3_4_POLICY.md) ghi rõ kiểm tra còn thiếu answer Điều 11 mới. **Bước 2 đã hoàn thành theo yêu cầu người dùng giao trợ lý chốt: 80 nhãn/ý đáp án và 77 nhóm được duyệt, có ghi nguồn ủy quyền trong kế hoạch** theo [bảng kết luận bước 2](docs/SESSION_3_4_LABEL_REVIEW.md). **Bước 3 đã hoàn thiện ba hàm theo yêu cầu người dùng, 13 kiểm tra đạt; chạy chia thử trong bộ nhớ được 40/40, không mất/lặp câu hoặc trùng nhóm.** **Bước 4 đã lưu và kiểm tra bộ tệp v1: 40/40 câu, đủ 80 câu approved, không mất/lặp câu hoặc trùng nhóm.** Xem [bản chia đã lưu và cách kiểm tra](docs/SESSION_3_4_SAVED_SPLIT.md). **Bước 5 đã hoàn thành: Hit@3 phát triển 36/37 = 97,30% trên các câu answer; EV008 chưa đạt.** Ba câu clarify/ngoài phạm vi chưa chấm hành vi, tập cuối kỳ chưa truy vấn. Xem [bản chốt buổi 3.4 và bảng kết quả](docs/SESSION_3_4_COMPLETION.md).
+
+```powershell
+python split_questions_exercise.py --inspect
+python split_questions_exercise.py
+```
+
+Lệnh đầu rà nguồn và kế hoạch; lệnh thứ hai chạy chia thử trong bộ nhớ và kiểm tra toàn bộ 80 câu, mã thoát 0. Kiểm tra bản đã lưu bằng `python split_questions_exercise.py --verify`; chạy kiểm tra phần chia/lưu bằng `python -m unittest discover -s tests -p test_split_questions.py -v` (17 kiểm tra đạt). Bản v1 đã tồn tại, không chạy --write để ghi đè. Kế hoạch đã cố định để mã băm khớp manifest. Đã chạy bước 5 bằng `python dev_retrieval_demo.py`, chỉ dùng tập phát triển; bạn có thể chạy lại và nhận báo cáo mới trong docs/results/development. **Buổi 3.4 đã hoàn thành.** Đây là kết quả truy hồi phát triển, chưa đo chất lượng giải thích hay khả năng hỏi thêm/từ chối. Tập cuối kỳ dành tuần 7.
+
+**Buổi 3.3 đã hoàn thành ngày 30/11/2026.** [Bản chốt và lệnh chạy](docs/SESSION_3_3_COMPLETION.md) ghi đủ các đầu ra: 80 câu approved, 0 draft, 77 nhóm, bộ kiểm tra hoàn thiện, báo cáo đối chiếu từng câu và thống kê. Phạm vi gồm 18 câu Điều 11, 20 Điều 12, 17 Điều 13, 17 Điều 14 và 8 ngoài phạm vi. [Bộ câu hỏi](data/evaluation/questions_draft.json), [bảng theo dõi](docs/QUESTION_SET_REVIEW.md), [hướng dẫn](docs/SESSION_3_3.md). Lịch sử sử dụng đã được rà soát và ghi rõ phần chưa xác minh; giữ 35 cờ ứng viên phát triển để bàn ở buổi 3.4. Chưa chia tập hoặc đánh giá chất lượng. Bước tiếp theo là buổi 3.4.
+
+```powershell
+python -m src.validate_questions data/evaluation/questions_draft.json --summary-only
+python -m src.validate_questions data/evaluation/questions_draft.json
+```
+
+Lệnh đầu chỉ thống kê, không xác nhận bộ câu hỏi hợp lệ đầy đủ. Lệnh thứ hai kiểm tra dạng trường, mã trùng, căn cứ luật đã duyệt và các ý đáp án của câu answer; hiện 80 câu đều hợp lệ, mã thoát 0. Validator không tự duyệt nội dung; trạng thái approved hiện có là kết quả đợt trợ lý đối chiếu theo yêu cầu người dùng. Bộ `retrieval_questions.json` cũ và lệnh đánh giá cũ giữ nguyên, chưa chuyển sang dùng bản nháp này. Chạy kiểm tra hồi quy phần mới: `python -m unittest discover -s tests -p test_validate_questions.py -v`.
+
 **Buổi 3.2 hoàn thành ngày 29/11/2026:** hai TODO đã được kiểm tra; dữ liệu Điều 13–14 đã đối chiếu và duyệt; ứng dụng đã tạo chỉ mục từ 71 mục và chạy năm câu Điều 13/14/11. Cả năm câu đạt top 3, bốn câu đúng ở vị trí đầu. Câu hỏi vị trí chân thủ môn có law14-003 ở hạng 3, cần cải thiện xếp hạng sau này. Xem [kết quả thực tế](docs/results/session_3_2_after_approval_20261129_153247_533044.md) và [hướng dẫn chạy lại](docs/SESSION_3_2.md). Bộ năm câu chỉ là kiểm tra nhỏ, chưa đại diện chất lượng tổng thể.
 
 ```powershell
